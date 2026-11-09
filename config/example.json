@@ -1,0 +1,20 @@
+{
+  "start_year": 2030,
+  "death_year": 2034,
+  "owner_birth_year": 1956,
+  "heir_birth_year": 1986,
+  "owner_status": "single",
+  "heir_status": "single",
+  "traditional": 1500000,
+  "roth": 150000,
+  "taxable_cash": 250000,
+  "first_roth_year": 2020,
+  "owner_income": 60000,
+  "heir_income": 180000,
+  "ira_return": 0.05,
+  "roth_return": 0.05,
+  "cash_return_net": 0.035,
+  "bracket_indexing": 0.0,
+  "tax_file": "tax_2026.json",
+  "description": "Single owner, adult non-disabled non-EDB child. December 31 death after owner RMD and conversion. Cash-like taxable account, returns net of all investment taxes; no estate exposure modeled."
+}

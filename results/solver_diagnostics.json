@@ -1,0 +1,17 @@
+{
+  "solver": "scipy.optimize.linprog / highs",
+  "presolve": true,
+  "success": true,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "iterations": 52,
+  "dollar_scale": 1.5,
+  "max_bound_violation_dollars": 0.0,
+  "max_constraint_violation_dollars": 9.313225746154785e-10,
+  "primal_dual_gap_dollars": 0.0,
+  "stationarity_residual": 2.220446049250313e-16,
+  "dual_sign_violation": 0.0,
+  "complementarity_residual_dollars": 6.586716570921635e-10,
+  "max_tax_epigraph_slack_dollars": 5.820766091346741e-11,
+  "simulation_objective_difference_dollars": 9.313225746154785e-10,
+  "lp_terminal_wealth": 3054393.5960597396
+}

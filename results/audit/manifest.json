@@ -1,0 +1,28 @@
+{
+  "python": "3.11.0",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1",
+    "openpyxl": "3.1.5",
+    "pytest": "9.2.0"
+  },
+  "sha256": {
+    "config/example.json": "576ff18c9c6c632d5cf7c243542fc44bd9fbbd747d6a1d4ae5eaaffba067d0e9",
+    "config/rmd_tables.json": "5700a6b48263f0eb909fbb342a62184a59e2213994b8c5863e9e69e15fd1bd40",
+    "config/tax_2026.json": "0309e958082f0d4157d01c89707f53c54aa855d37117c8110820cabb258bec02",
+    "data/Columbia_Roth_Project_Model_Variables.xlsx": "dc0a03165bea751c3bca27289f25ebc4e357d58fd2a0571497c56f2c3520ce30",
+    "scripts/build_registry.py": "957d2f934d6b9c4ec4ff900569135ffb71e34ce4b1ed0db0ab9d48cf784d46e7",
+    "scripts/run_example.py": "5fae857d09028ee86213a841dc8cdafe582df0ab3c43e6debadd122cc33c27e7",
+    "scripts/run_sensitivity.py": "fd82793e6d3473ef549c6dd3e09e6910a759f79c2d4a7e958f34e717ee219a06",
+    "scripts/validate_v1.py": "bc7a950f5fc496773048e159c2eef225060920af532e7c6589957ebe28a81d19",
+    "src/rothopt/__init__.py": "c5592ed008a7568105cf52c4bc98a95308ead597f4a25b6f82d60ba4cda3e10f",
+    "src/rothopt/benchmarks.py": "9b1101d98702a4169fafb9bb68300f636769d3426322c643da3dde72c004062e",
+    "src/rothopt/model.py": "24b388f5b4958bc673cc2e1a8d53a1235486c6c6ec4e33ff22056428ef514fd8",
+    "src/rothopt/optimize.py": "074423c80ffd1ae9aa1a1562811e9e69005dd302777663910b64f67dd486c5c1",
+    "src/rothopt/tax.py": "99e7199578b8dce51d86044f94b5b9b2573a7c7c357ad977579aaa09ad9109c2",
+    "src/rothopt/validation.py": "33346b5e4cab253d96b88165f93e7eccb43138b8f6f724ac2b49c24511c50343",
+    "tests/test_audit.py": "d52fe37b915b1ae00a12fe851257139b4ee05b1c39bfa9ffd8ef84b90409a209",
+    "tests/test_model.py": "216fbe38a2d25d707728a7b48732897000285ce51e4c94de05e8cc38c996099b"
+  }
+}

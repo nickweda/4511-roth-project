@@ -1,0 +1,15 @@
+{
+  "scenario_count": 15,
+  "ledger_count": 75,
+  "all_ledger_checks_passed": true,
+  "maximum_balance_error_dollars": 4.656612873077393e-10,
+  "maximum_tax_error_dollars": 4.656612873077393e-10,
+  "maximum_conservation_error_dollars": 0.000244140625,
+  "maximum_feasibility_violation_dollars": 0.0006076854770071805,
+  "solver_variant_wealth_spread_dollars": 9.313225746154785e-10,
+  "before_rbd": {
+    "status": "explicitly rejected; not implemented",
+    "reason": "V1 requires birth >= 1951 and start age strictly above cohort RMD age"
+  },
+  "note": "High-balance cases are numerical stress tests. Estate and other omitted taxes are not modeled."
+}

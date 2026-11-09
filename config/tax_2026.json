@@ -1,0 +1,13 @@
+{
+  "tax_year": 2026,
+  "verified": true,
+  "verified_on": "2026-11-09",
+  "source": "https://www.irs.gov/irb/2025-45_IRB",
+  "sections": "Rev. Proc. 2025-32 sections 4.01 and 4.14",
+  "rates": [0.10, 0.12, 0.22, 0.24, 0.32, 0.35, 0.37],
+  "statuses": {
+    "single": {"thresholds": [12400, 50400, 105700, 201775, 256225, 640600], "standard_deduction": 16100, "aged_additional": 2050},
+    "mfj": {"thresholds": [24800, 100800, 211400, 403550, 512450, 768700], "standard_deduction": 32200, "aged_additional": 1650}
+  },
+  "projection": "Frozen 2026 tables unless scenario bracket_indexing is nonzero; projections are assumptions, not published future law. Temporary senior deduction is unsupported; scenarios before 2029 are rejected."
+}
