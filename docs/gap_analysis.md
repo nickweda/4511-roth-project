@@ -1,3 +1,5 @@
+> Historical V1 reference. The active requirements and priorities are in [V2 gap analysis](v2_gap_analysis.md).
+
 # Workbook coverage (generated)
 
 Partial coverage is not full Core compliance. Deferred includes workbook Core variables intentionally postponed by the requested V1.

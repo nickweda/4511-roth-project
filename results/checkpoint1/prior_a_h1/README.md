@@ -1,0 +1,1 @@
+Original A-H1-only checkpoint artifacts, preserved before the Household A audit. Current results are in the parent directory. Current rejected schedules and search counts are in search_diagnostics.json.

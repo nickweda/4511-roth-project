@@ -1,0 +1,413 @@
+{
+  "H1": [
+    {
+      "check": 1,
+      "name": "Household A 2026 hand calculation",
+      "status": "PASS",
+      "federal_actual": 0.0,
+      "federal_manual": 0.0,
+      "manual_sale": 163194.3059353386,
+      "manual_realized_gains": 73386.11870677177,
+      "manual_taxable_gains": 33536.11870677177,
+      "zero_rate_gains_ceiling": 98900,
+      "state_actual": 3194.305935338636,
+      "state_manual": 3194.305935338605
+    },
+    {
+      "check": 2,
+      "name": "Zero-tax equivalence",
+      "status": "PASS",
+      "max_difference_dollars": 1.862645149230957e-08,
+      "results": [
+        {
+          "policy": "hold_even",
+          "nominal": 22714164.57367528
+        },
+        {
+          "policy": "convert_22%_even",
+          "nominal": 22714164.573675282
+        },
+        {
+          "policy": "gift_capped_10.0%_even",
+          "nominal": 22714164.573675267
+        },
+        {
+          "policy": "gift_uncapped_2.5%_even",
+          "nominal": 22714164.573675264
+        },
+        {
+          "policy": "hold_rmd_lump",
+          "nominal": 22714164.573675267
+        },
+        {
+          "policy": "convert_22%_rmd_lump",
+          "nominal": 22714164.573675282
+        },
+        {
+          "policy": "gift_capped_10.0%_rmd_lump",
+          "nominal": 22714164.573675267
+        },
+        {
+          "policy": "gift_uncapped_2.5%_rmd_lump",
+          "nominal": 22714164.573675264
+        }
+      ],
+      "controls": "All income/capital-gain/estate/gift/IRMAA taxes zero; identical 6% account returns; same spending; feasible gift schedules; no transaction costs."
+    },
+    {
+      "check": 3,
+      "name": "Flat-tax equivalence",
+      "status": "PASS",
+      "hold": 142372.39187515693,
+      "convert": 142372.39187515693,
+      "independent_formula": 142372.39187515696,
+      "gross_conversion": 106000.0,
+      "controls": "25% owner/heir tax; conversion withholding from gross IRA; no spending, SS, RMDs, estate, gift, gains tax or IRMAA; death before RBD; 6% common return. Flat validation taxes ordinary income only; gains are zero in this experiment."
+    },
+    {
+      "check": 4,
+      "name": "Required beginning date and ten-year liquidation",
+      "status": "PASS",
+      "results": [
+        {
+          "death_age": 74,
+          "death_year": 2035,
+          "after_rbd": false,
+          "years_1_to_9_required": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_ira": 0.0,
+          "passed": true
+        },
+        {
+          "death_age": 75,
+          "death_year": 2036,
+          "after_rbd": false,
+          "years_1_to_9_required": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_ira": 0.0,
+          "passed": true
+        },
+        {
+          "death_age": 76,
+          "death_year": 2037,
+          "after_rbd": true,
+          "years_1_to_9_required": [
+            11910.28559448751,
+            12643.708444253321,
+            13422.834261899203,
+            14250.575708049655,
+            15130.039808889293,
+            16064.542267673633,
+            17057.623062402545,
+            18113.063489388707,
+            19234.904840989555
+          ],
+          "terminal_ira": 0.0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "check": 5,
+      "name": "Independent annual balance reconciliation",
+      "status": "PASS",
+      "ledger_years": 156,
+      "max_family_residual": 3.725290298461914e-09,
+      "max_owner_residual": 2.7939677238464355e-09,
+      "max_continuity_error": 0.0,
+      "tolerance_dollars": 0.01
+    }
+  ],
+  "H2": [
+    {
+      "check": 1,
+      "name": "Household A 2026 hand calculation",
+      "status": "PASS",
+      "federal_actual": 0.0,
+      "federal_manual": 0.0,
+      "manual_sale": 163194.3059353386,
+      "manual_realized_gains": 73386.11870677177,
+      "manual_taxable_gains": 33536.11870677177,
+      "zero_rate_gains_ceiling": 98900,
+      "state_actual": 3194.305935338636,
+      "state_manual": 3194.305935338605
+    },
+    {
+      "check": 2,
+      "name": "Zero-tax equivalence",
+      "status": "PASS",
+      "max_difference_dollars": 1.862645149230957e-08,
+      "results": [
+        {
+          "policy": "hold_even",
+          "nominal": 22714164.57367528
+        },
+        {
+          "policy": "convert_22%_even",
+          "nominal": 22714164.573675282
+        },
+        {
+          "policy": "gift_capped_10.0%_even",
+          "nominal": 22714164.573675267
+        },
+        {
+          "policy": "gift_uncapped_2.5%_even",
+          "nominal": 22714164.573675264
+        },
+        {
+          "policy": "hold_rmd_lump",
+          "nominal": 22714164.573675267
+        },
+        {
+          "policy": "convert_22%_rmd_lump",
+          "nominal": 22714164.573675282
+        },
+        {
+          "policy": "gift_capped_10.0%_rmd_lump",
+          "nominal": 22714164.573675267
+        },
+        {
+          "policy": "gift_uncapped_2.5%_rmd_lump",
+          "nominal": 22714164.573675264
+        }
+      ],
+      "controls": "All income/capital-gain/estate/gift/IRMAA taxes zero; identical 6% account returns; same spending; feasible gift schedules; no transaction costs."
+    },
+    {
+      "check": 3,
+      "name": "Flat-tax equivalence",
+      "status": "PASS",
+      "hold": 142372.39187515693,
+      "convert": 142372.39187515693,
+      "independent_formula": 142372.39187515696,
+      "gross_conversion": 106000.0,
+      "controls": "25% owner/heir tax; conversion withholding from gross IRA; no spending, SS, RMDs, estate, gift, gains tax or IRMAA; death before RBD; 6% common return. Flat validation taxes ordinary income only; gains are zero in this experiment."
+    },
+    {
+      "check": 4,
+      "name": "Required beginning date and ten-year liquidation",
+      "status": "PASS",
+      "results": [
+        {
+          "death_age": 74,
+          "death_year": 2035,
+          "after_rbd": false,
+          "years_1_to_9_required": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_ira": 0.0,
+          "passed": true
+        },
+        {
+          "death_age": 75,
+          "death_year": 2036,
+          "after_rbd": false,
+          "years_1_to_9_required": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_ira": 0.0,
+          "passed": true
+        },
+        {
+          "death_age": 76,
+          "death_year": 2037,
+          "after_rbd": true,
+          "years_1_to_9_required": [
+            11910.28559448751,
+            12643.708444253321,
+            13422.834261899203,
+            14250.575708049655,
+            15130.039808889293,
+            16064.542267673633,
+            17057.623062402545,
+            18113.063489388707,
+            19234.904840989555
+          ],
+          "terminal_ira": 0.0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "check": 5,
+      "name": "Independent annual balance reconciliation",
+      "status": "PASS",
+      "ledger_years": 156,
+      "max_family_residual": 3.725290298461914e-09,
+      "max_owner_residual": 2.7939677238464355e-09,
+      "max_continuity_error": 0.0,
+      "tolerance_dollars": 0.01
+    }
+  ],
+  "H3": [
+    {
+      "check": 1,
+      "name": "Household A 2026 hand calculation",
+      "status": "PASS",
+      "federal_actual": 0.0,
+      "federal_manual": 0.0,
+      "manual_sale": 163194.3059353386,
+      "manual_realized_gains": 73386.11870677177,
+      "manual_taxable_gains": 33536.11870677177,
+      "zero_rate_gains_ceiling": 98900,
+      "state_actual": 3194.305935338636,
+      "state_manual": 3194.305935338605
+    },
+    {
+      "check": 2,
+      "name": "Zero-tax equivalence",
+      "status": "PASS",
+      "max_difference_dollars": 1.862645149230957e-08,
+      "results": [
+        {
+          "policy": "hold_even",
+          "nominal": 22714164.57367528
+        },
+        {
+          "policy": "convert_22%_even",
+          "nominal": 22714164.573675282
+        },
+        {
+          "policy": "gift_capped_10.0%_even",
+          "nominal": 22714164.573675267
+        },
+        {
+          "policy": "gift_uncapped_2.5%_even",
+          "nominal": 22714164.573675264
+        },
+        {
+          "policy": "hold_rmd_lump",
+          "nominal": 22714164.573675267
+        },
+        {
+          "policy": "convert_22%_rmd_lump",
+          "nominal": 22714164.573675282
+        },
+        {
+          "policy": "gift_capped_10.0%_rmd_lump",
+          "nominal": 22714164.573675267
+        },
+        {
+          "policy": "gift_uncapped_2.5%_rmd_lump",
+          "nominal": 22714164.573675264
+        }
+      ],
+      "controls": "All income/capital-gain/estate/gift/IRMAA taxes zero; identical 6% account returns; same spending; feasible gift schedules; no transaction costs."
+    },
+    {
+      "check": 3,
+      "name": "Flat-tax equivalence",
+      "status": "PASS",
+      "hold": 142372.39187515693,
+      "convert": 142372.39187515693,
+      "independent_formula": 142372.39187515696,
+      "gross_conversion": 106000.0,
+      "controls": "25% owner/heir tax; conversion withholding from gross IRA; no spending, SS, RMDs, estate, gift, gains tax or IRMAA; death before RBD; 6% common return. Flat validation taxes ordinary income only; gains are zero in this experiment."
+    },
+    {
+      "check": 4,
+      "name": "Required beginning date and ten-year liquidation",
+      "status": "PASS",
+      "results": [
+        {
+          "death_age": 74,
+          "death_year": 2035,
+          "after_rbd": false,
+          "years_1_to_9_required": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_ira": 0.0,
+          "passed": true
+        },
+        {
+          "death_age": 75,
+          "death_year": 2036,
+          "after_rbd": false,
+          "years_1_to_9_required": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_ira": 0.0,
+          "passed": true
+        },
+        {
+          "death_age": 76,
+          "death_year": 2037,
+          "after_rbd": true,
+          "years_1_to_9_required": [
+            11910.28559448751,
+            12643.708444253321,
+            13422.834261899203,
+            14250.575708049655,
+            15130.039808889293,
+            16064.542267673633,
+            17057.623062402545,
+            18113.063489388707,
+            19234.904840989555
+          ],
+          "terminal_ira": 0.0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "check": 5,
+      "name": "Independent annual balance reconciliation",
+      "status": "PASS",
+      "ledger_years": 156,
+      "max_family_residual": 3.725290298461914e-09,
+      "max_owner_residual": 2.7939677238464355e-09,
+      "max_continuity_error": 0.0,
+      "tolerance_dollars": 0.01
+    }
+  ]
+}

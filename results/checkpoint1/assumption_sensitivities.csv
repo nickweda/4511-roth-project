@@ -1,0 +1,28 @@
+case,assumption,hold,convert,gift,convert_margin_dollars,convert_margin_percent,note
+A-H1,Base,6335065.217679656,6462152.119307956,6204324.957416591,127086.90162829962,2.006086713576849,Same main-case schedules replayed; NOT reoptimized. {}
+A-H1,No estate tax,6753039.184586385,6846275.240741906,6255435.098411263,93236.05615552049,1.380653267469989,Same main-case schedules replayed; NOT reoptimized. {}
+A-H1,No IRMAA,6335065.217679656,6466498.264213139,6222588.82297967,131433.04653348308,2.0746912938904627,Same main-case schedules replayed; NOT reoptimized. {}
+A-H1,Fixed nominal MA exemptions/estate amounts,6072329.991131448,6207836.208517794,6064816.66917829,135506.21738634538,2.2315357957201076,Same main-case schedules replayed; NOT reoptimized. {}
+A-H1,Annual taxable gain realization,6228975.665900781,6446850.48984958,5871035.151279486,217874.82394879963,3.4977632862094765,Same main-case schedules replayed; NOT reoptimized. {}
+A-H1,IRA first for spending and taxes,6318856.765817696,6127183.506304946,6216045.9056935115,-191673.25951275043,-3.0333534469339507,Same main-case schedules replayed; NOT reoptimized. {}
+A-H1,Starting taxable basis equals market value,6342801.928085603,6557028.915770995,6292047.102475595,214226.9876853926,3.3774819096400677,Same main-case schedules replayed; NOT reoptimized. {}
+A-H1,No starting external taxable portfolio,2692676.1517726984,2270358.7184085874,,-422317.433364111,-15.683929650659334,"Same main-case schedules replayed; NOT reoptimized. {""gift"": ""2051: policy cannot fund identical owner spending""}"
+A-H1,Even inherited Roth distributions,6318779.140939682,6244936.04144168,6188038.880676618,-73843.09949800186,-1.1686292217363392,"Same main schedules, Roth timing only; not reoptimized"
+A-H2,Base,6124070.080207033,6423462.88092184,5816938.410804938,299392.80071480665,4.888787959537599,Same main-case schedules replayed; NOT reoptimized. {}
+A-H2,No estate tax,6526458.643483932,6794575.42587334,5979717.565239374,268116.782389408,4.108151097488344,Same main-case schedules replayed; NOT reoptimized. {}
+A-H2,No IRMAA,6124070.080207033,6427835.304099993,5857146.773307994,303765.22389295977,4.960185300209541,Same main-case schedules replayed; NOT reoptimized. {}
+A-H2,Fixed nominal MA exemptions/estate amounts,5870605.983988252,6177339.140555395,5641509.06614079,306733.1565671433,5.224897692056674,Same main-case schedules replayed; NOT reoptimized. {}
+A-H2,Annual taxable gain realization,5987203.199225205,6392357.434555803,5535141.636226123,405154.2353305984,6.767003254257831,Same main-case schedules replayed; NOT reoptimized. {}
+A-H2,IRA first for spending and taxes,6110013.832247806,6069641.68076281,6013616.383157295,-40372.15148499608,-0.6607538475922548,Same main-case schedules replayed; NOT reoptimized. {}
+A-H2,Starting taxable basis equals market value,6128704.3133382825,6527919.784973189,5868102.335129905,399215.4716349067,6.513864125669588,Same main-case schedules replayed; NOT reoptimized. {}
+A-H2,No starting external taxable portfolio,2609120.543012929,2255345.7601224966,,-353774.7828904325,-13.559158231988189,"Same main-case schedules replayed; NOT reoptimized. {""gift"": ""2054: policy cannot fund identical owner spending""}"
+A-H2,Even inherited Roth distributions,6102206.022183616,6116691.983153006,5795074.352781519,14485.960969390348,0.23738891995335187,"Same main schedules, Roth timing only; not reoptimized"
+A-H3,Base,6019652.775274072,6405869.773509124,5521792.826199689,386216.99823505245,6.415934816397573,Same main-case schedules replayed; NOT reoptimized. {}
+A-H3,No estate tax,6303546.6926238425,6767961.901241299,5521792.826199689,464415.20861745626,7.367522305512497,Same main-case schedules replayed; NOT reoptimized. {}
+A-H3,No IRMAA,5985583.336344838,6410254.227029676,5535113.6316552255,424670.8906848375,7.094895632079989,Same main-case schedules replayed; NOT reoptimized. {}
+A-H3,Fixed nominal MA exemptions/estate amounts,5764545.174180896,6165573.761568339,5444051.01998846,401028.5873874426,6.9568122942921695,Same main-case schedules replayed; NOT reoptimized. {}
+A-H3,Annual taxable gain realization,5864578.201533525,6382719.8906938005,5033759.988491901,518141.6891602753,8.835105805644927,Same main-case schedules replayed; NOT reoptimized. {}
+A-H3,IRA first for spending and taxes,5943466.154249257,6005738.570898529,5498342.672009448,62272.416649271734,1.0477457940052393,Same main-case schedules replayed; NOT reoptimized. {}
+A-H3,Starting taxable basis equals market value,5992947.410769963,6492473.394139857,5625064.9758023275,499525.9833698943,8.335230549031557,Same main-case schedules replayed; NOT reoptimized. {}
+A-H3,No starting external taxable portfolio,2517918.0081234793,2198716.0371806175,,-319201.97094286187,-12.67721863511959,"Same main-case schedules replayed; NOT reoptimized. {""gift"": ""2043: policy cannot fund identical owner spending""}"
+A-H3,Even inherited Roth distributions,5877801.484911417,6079178.485862711,5497648.717432672,201377.0009512948,3.42605992169418,"Same main schedules, Roth timing only; not reoptimized"

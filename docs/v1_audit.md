@@ -1,3 +1,5 @@
+> Historical V1 reference. The active requirements and priorities are in [V2 gap analysis](v2_gap_analysis.md).
+
 # V1 validation and audit
 
 Audit date: November 9, 2026. Scope: the existing deterministic V1 only. No V2 financial features were implemented.

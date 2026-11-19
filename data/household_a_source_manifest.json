@@ -1,0 +1,34 @@
+[
+  {
+    "url": "https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf",
+    "publication_year": "2026",
+    "sections": "2-4, 10",
+    "retrieved_on": "2026-11-19",
+    "sha256": "c5476fba20126277bb3556def5655293b3dfa42f7d8ee04c92732b51bbf1823f",
+    "size_bytes": 393296
+  },
+  {
+    "url": "https://www.mass.gov/doc/form-m-706-massachusetts-estate-tax-return-for-decedents-who-died-on-or-after-8125/download",
+    "publication_year": "Deaths on/after 2025-08-01",
+    "sections": "2-3, 6",
+    "retrieved_on": "2026-11-19",
+    "sha256": "41db6968865e65289e8ea7c3fc8ce86f2eb4de4d5b24709572fae272eefb6abb",
+    "size_bytes": 2582917
+  },
+  {
+    "url": "https://www.irs.gov/publications/p590b",
+    "publication_year": "2025 edition",
+    "sections": "Appendix B, Tables I and III",
+    "retrieved_on": "2026-11-19",
+    "sha256": "294a12fec759f3cdad388dce82e749876f8612d6a856fb4134077c7f09d628b8",
+    "size_bytes": 997784
+  },
+  {
+    "url": "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles",
+    "publication_year": "2026",
+    "sections": "Part B/D IRMAA tables",
+    "retrieved_on": "2026-11-19",
+    "sha256": "2392abca87a17df760e4a63f4ba66ad34611acf90c232a16d45e63fca178a45f",
+    "size_bytes": 66697
+  }
+]

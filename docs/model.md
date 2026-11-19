@@ -1,3 +1,5 @@
+> Historical V1 reference. The active requirements and priorities are in [V2 gap analysis](v2_gap_analysis.md).
+
 # V1 formulation and timing
 
 The workbook specifies 90 variables in ten modules: owner household (19), beneficiaries (10), federal income tax (10), state/local tax (5), Medicare (2), retirement rules (11), gift/estate tax (10), markets (7), policy decisions (8), and outputs (8). Priorities are 67 Core, 12 Phase 2, and 11 Optional. Only eight rows in module I describe policy decisions; other rows include states, inputs, constraints, and outputs. Row 71 also allows an asset-location decision. V1 does not optimize all spreadsheet rows.

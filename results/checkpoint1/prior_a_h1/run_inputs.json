@@ -1,0 +1,71 @@
+{
+  "workbook": "/Users/nick/Documents/GitHub Repos/4511-roth-project/data/ProjectC_Scope_and_Sample_Data_v2.xlsx",
+  "sha256": "97fee645bbd89ce6bb7ea25144d5e7f25a48758469c701443b5183017c85eead",
+  "household": {
+    "key": "A",
+    "description": "Couple 65/63, typical client, estate under federal exemption",
+    "state": "MA",
+    "status": "mfj",
+    "people": [
+      {
+        "birth": 1961,
+        "death_age": 88,
+        "ira": 2000000,
+        "ss": 48000,
+        "claim_age": 70
+      },
+      {
+        "birth": 1963,
+        "death_age": 91,
+        "ira": 500000,
+        "ss": 30000,
+        "claim_age": 67
+      }
+    ],
+    "roth": 100000,
+    "taxable": 1200000,
+    "basis": 700000,
+    "other": 1000000,
+    "spending": 160000
+  },
+  "heirs": {
+    "key": "H1",
+    "income": 70000,
+    "status": "single",
+    "state": "FL",
+    "count": 2,
+    "age_gap": 30
+  },
+  "start_year": 2026,
+  "nominal_return": 0.06,
+  "inflation": 0.025,
+  "real_base": "January 1, 2026",
+  "policies": {
+    "hold": {
+      "strategy": "hold",
+      "bracket": 0.22,
+      "capped": true,
+      "fraction": 0.1,
+      "pattern": "even",
+      "targets": null
+    },
+    "convert": {
+      "strategy": "convert",
+      "bracket": 0.12,
+      "capped": true,
+      "fraction": 0.1,
+      "pattern": "rmd_lump",
+      "targets": null
+    },
+    "gift": {
+      "strategy": "gift",
+      "bracket": 0.22,
+      "capped": true,
+      "fraction": 0.025,
+      "pattern": "even",
+      "targets": null
+    }
+  },
+  "optimization": "Finite policy comparison plus one annual bracket-coordinate sweep; no global optimum certificate",
+  "status": "A-H1 checkpoint only; A-H2/A-H3 and full 12-case analysis pending NY/PA rules and review"
+}

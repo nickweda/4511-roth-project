@@ -1,0 +1,925 @@
+{
+  "Read Me": [
+    [
+      "Project C \u2013 Core Model Scope & Sample Data"
+    ],
+    [
+      "Wedmont Private Capital for the Columbia Project C team. This replaces the 90-variable list as the required scope for the semester."
+    ],
+    [
+      null
+    ],
+    [
+      "What to build"
+    ],
+    [
+      "A deterministic, year-by-year model that compares three pathways for each household: (1) Hold the traditional IRA, (2) Roth conversions during life, (3) lifetime gifts funded by IRA distributions. Run it on the 4 households \u00d7 3 heir profiles = 12 base cases on the 'Base Cases' tab."
+    ],
+    [
+      null
+    ],
+    [
+      "Objective"
+    ],
+    [
+      "Heirs' total after-tax wealth, in today's dollars, at the end of the heir's 10-year withdrawal window. Owner spending is the same in every pathway, so this is a fair comparison of total tax burden across owner, estate and heirs."
+    ],
+    [
+      null
+    ],
+    [
+      "How to use this workbook"
+    ],
+    [
+      "1. 'Core Variables' \u2013 the ~20 inputs and 3 decisions the model must include. Everything else is out of scope (see 'Out of Scope')."
+    ],
+    [
+      "2. 'Tax Rules' \u2013 rules the team looks up and implements from primary sources."
+    ],
+    [
+      "3. 'Sample Households' and 'Heir Profiles' \u2013 the sample dataset. Blue numbers are inputs."
+    ],
+    [
+      "4. 'Base Cases' \u2013 the 12 runs to deliver, with expected direction where we have one."
+    ],
+    [
+      "5. 'Validation Checks' \u2013 tests the model must pass before checkpoint 1."
+    ],
+    [
+      "6. 'Assumptions Log' \u2013 record every judgment call here and keep moving."
+    ],
+    [
+      null
+    ],
+    [
+      "Important"
+    ],
+    [
+      "All households are fictional and illustrative. They are not Wedmont client data. Expected directions are hypotheses, not answers; if your model disagrees, explain why."
+    ]
+  ],
+  "Core Variables": [
+    [
+      "#",
+      "Group",
+      "Variable",
+      "Units",
+      "Notes / simplification allowed"
+    ],
+    [
+      1,
+      "Owner",
+      "Birth year (each spouse)",
+      "year",
+      "Drives RMD start age (73 or 75) and Medicare age."
+    ],
+    [
+      2,
+      "Owner",
+      "Assumed death age (each spouse)",
+      "age",
+      "Fixed, not random. Sensitivity: \u00b15 years."
+    ],
+    [
+      3,
+      "Owner",
+      "Filing status",
+      "MFJ / Single",
+      "Survivor switches to Single the year after first death."
+    ],
+    [
+      4,
+      "Owner",
+      "Traditional IRA balance (each spouse)",
+      "$",
+      "Spouse rolls over at first death."
+    ],
+    [
+      5,
+      "Owner",
+      "Roth IRA balance",
+      "$",
+      null
+    ],
+    [
+      6,
+      "Owner",
+      "Taxable account balance",
+      "$",
+      "Pays conversion tax and spending gaps."
+    ],
+    [
+      7,
+      "Owner",
+      "Taxable account cost basis",
+      "$",
+      "Needed to tax gains when assets are sold."
+    ],
+    [
+      8,
+      "Owner",
+      "Social Security benefit and claiming age (each spouse)",
+      "$/yr, age",
+      "In today's $; survivor keeps the larger benefit."
+    ],
+    [
+      9,
+      "Owner",
+      "Annual spending (after tax)",
+      "$/yr",
+      "Today's $, grows with inflation."
+    ],
+    [
+      10,
+      "Owner",
+      "Other estate assets (home, etc.)",
+      "$",
+      "Only matters for estate tax."
+    ],
+    [
+      11,
+      "Owner",
+      "State of residence",
+      "state",
+      "Use FL, MA, NY or PA only."
+    ],
+    [
+      12,
+      "Heir",
+      "Heir age",
+      "age",
+      "Owner age minus 30 unless a case says otherwise."
+    ],
+    [
+      13,
+      "Heir",
+      "Heir income (excluding inheritance)",
+      "$/yr",
+      "Today's $; hold flat in real terms."
+    ],
+    [
+      14,
+      "Heir",
+      "Heir filing status",
+      "MFJ / Single",
+      null
+    ],
+    [
+      15,
+      "Heir",
+      "Heir state of residence",
+      "state",
+      "FL or NY."
+    ],
+    [
+      16,
+      "Heir",
+      "Number of heirs",
+      "count",
+      "Equal split. Use 2."
+    ],
+    [
+      17,
+      "Market",
+      "Nominal investment return",
+      "%",
+      "6.0%. Same for every account."
+    ],
+    [
+      18,
+      "Market",
+      "Inflation",
+      "%",
+      "2.5%. Also indexes brackets and exemptions."
+    ],
+    [
+      19,
+      "Decision",
+      "Annual Roth conversion amount",
+      "$/yr",
+      "At minimum test 'fill to top of 12% / 22% / 24% / 32%'."
+    ],
+    [
+      20,
+      "Decision",
+      "Annual IRA distribution gifted to heirs",
+      "$/yr",
+      "Test gifts capped at the annual exclusion and uncapped."
+    ],
+    [
+      21,
+      "Decision",
+      "Heir withdrawal pattern in the 10-year window",
+      "rule",
+      "At minimum: even withdrawals vs. RMDs then lump sum in year 10."
+    ]
+  ],
+  "Tax Rules": [
+    [
+      "Rule",
+      "What to implement",
+      "Primary source to use"
+    ],
+    [
+      "Federal ordinary income brackets & standard deduction",
+      "2026 MFJ and Single brackets, indexed with inflation after 2026.",
+      "IRS annual inflation-adjustment Revenue Procedure"
+    ],
+    [
+      "Capital gains / qualified dividend brackets",
+      "0/15/20% stacked on top of ordinary income.",
+      "Same IRS Revenue Procedure"
+    ],
+    [
+      "Owner RMDs",
+      "Start at 73 (born 1951\u20131959) or 75 (born 1960+); Uniform Lifetime Table.",
+      "IRS Pub 590-B"
+    ],
+    [
+      "Inherited IRA \u2013 10-year rule",
+      "Account empty by end of year 10. If the owner died on or after the Required Beginning Date (April 1 after RMD-age year), heir also takes annual RMDs in years 1\u20139 using the Single Life Table.",
+      "Final SECURE regulations (2024); IRS Pub 590-B"
+    ],
+    [
+      "Inherited Roth IRA",
+      "No annual RMDs; empty by end of year 10. Withdrawals tax-free.",
+      "IRS Pub 590-B"
+    ],
+    [
+      "Medicare IRMAA",
+      "Surcharge tiers based on MAGI from 2 years earlier; applies per person age 65+. Model as step cliffs.",
+      "CMS annual Part B/D premium fact sheet"
+    ],
+    [
+      "Federal estate & gift tax",
+      "Basic exclusion, 40% rate, annual gift exclusion, portability to surviving spouse, lifetime gifts added back at death.",
+      "IRS estate and gift tax pages"
+    ],
+    [
+      "State income tax",
+      "FL none; MA flat rate (+ surtax on very high income); NY graduated; PA flat with retirement income exclusion for owners.",
+      "State revenue department publications"
+    ],
+    [
+      "State estate / inheritance tax",
+      "MA estate tax (low exemption); NY estate tax (cliff); PA inheritance tax; FL none.",
+      "State revenue department publications"
+    ]
+  ],
+  "Sample Households": [
+    [
+      "Field",
+      "Units",
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    [
+      "Description",
+      null,
+      "Couple 65/63, typical client, estate under federal exemption",
+      "Couple 70/68, federally estate-taxable",
+      "Widow(er) 74, single filer",
+      "Couple 72/70, modest IRA"
+    ],
+    [
+      "Purpose",
+      null,
+      "Core case; conversion expected to matter",
+      "Tests the gifting pathway",
+      "Single brackets; PA retirement-income exclusion",
+      "Control case; holding may win"
+    ],
+    [
+      "Owner state",
+      null,
+      "MA",
+      "MA",
+      "PA",
+      "NY"
+    ],
+    [
+      "Filing status",
+      null,
+      "MFJ",
+      "MFJ",
+      "Single",
+      "MFJ"
+    ],
+    [
+      "Spouse 1 birth year",
+      "year",
+      1961,
+      1956,
+      1952,
+      1954
+    ],
+    [
+      "Spouse 1 assumed death age",
+      "age",
+      88,
+      88,
+      89,
+      86
+    ],
+    [
+      "Spouse 1 traditional IRA",
+      "$",
+      2000000,
+      4500000,
+      3000000,
+      1200000
+    ],
+    [
+      "Spouse 1 Social Security benefit (today's $)",
+      "$/yr",
+      48000,
+      55000,
+      52000,
+      40000
+    ],
+    [
+      "Spouse 1 SS claiming age",
+      "age",
+      70,
+      70,
+      70,
+      67
+    ],
+    [
+      "Spouse 2 birth year",
+      "year",
+      1963,
+      1958,
+      "n/a",
+      1956
+    ],
+    [
+      "Spouse 2 assumed death age",
+      "age",
+      91,
+      91,
+      "n/a",
+      90
+    ],
+    [
+      "Spouse 2 traditional IRA",
+      "$",
+      500000,
+      1500000,
+      "n/a",
+      300000
+    ],
+    [
+      "Spouse 2 Social Security benefit (today's $)",
+      "$/yr",
+      30000,
+      35000,
+      "n/a",
+      25000
+    ],
+    [
+      "Spouse 2 SS claiming age",
+      "age",
+      67,
+      67,
+      "n/a",
+      67
+    ],
+    [
+      "Roth IRA (household)",
+      "$",
+      100000,
+      300000,
+      0,
+      50000
+    ],
+    [
+      "Taxable account",
+      "$",
+      1200000,
+      14000000,
+      1500000,
+      500000
+    ],
+    [
+      "Taxable account cost basis",
+      "$",
+      700000,
+      6000000,
+      900000,
+      300000
+    ],
+    [
+      "Other estate assets (home, etc.)",
+      "$",
+      1000000,
+      18000000,
+      800000,
+      900000
+    ],
+    [
+      "Annual spending, after tax (today's $)",
+      "$/yr",
+      160000,
+      450000,
+      140000,
+      110000
+    ],
+    [
+      "Total household balance sheet",
+      "$",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "All households are fictional and illustrative, not client data. Blue = input. Total row is a formula.",
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "Heir Profiles": [
+    [
+      "Profile",
+      "Heir income (today's $)",
+      "Filing status",
+      "Heir state",
+      "Number of heirs",
+      "Heir age",
+      "Purpose"
+    ],
+    [
+      "H1 Lower bracket",
+      70000,
+      "Single",
+      "FL",
+      2,
+      "Owner age \u2212 30",
+      "Heir in a lower bracket than owner"
+    ],
+    [
+      "H2 Similar bracket",
+      220000,
+      "MFJ",
+      "NY",
+      2,
+      "Owner age \u2212 30",
+      "Heir in a similar bracket"
+    ],
+    [
+      "H3 Higher bracket",
+      750000,
+      "MFJ",
+      "NY",
+      2,
+      "Owner age \u2212 30",
+      "Heir in a higher bracket than owner"
+    ]
+  ],
+  "Base Cases": [
+    [
+      "Case",
+      "Household",
+      "Heir profile",
+      "Expected direction (hypothesis)",
+      "Hold \u2013 heir wealth (today's $)",
+      "Best conversion \u2013 heir wealth",
+      "Best gift \u2013 heir wealth",
+      "Winning pathway",
+      "Margin vs. Hold",
+      "Team notes"
+    ],
+    [
+      "A-H1",
+      "A",
+      "H1 Lower bracket",
+      "Holding competitive; conversion gain small",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "A-H2",
+      "A",
+      "H2 Similar bracket",
+      "Conversion likely favored",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "A-H3",
+      "A",
+      "H3 Higher bracket",
+      "Conversion clearly favored",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "B-H1",
+      "B",
+      "H1 Lower bracket",
+      "Gifting likely favored (estate tax)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "B-H2",
+      "B",
+      "H2 Similar bracket",
+      "Gifting likely favored (estate tax)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "B-H3",
+      "B",
+      "H3 Higher bracket",
+      "Gifting or hybrid favored",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "C-H1",
+      "C",
+      "H1 Lower bracket",
+      "Holding competitive",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "C-H2",
+      "C",
+      "H2 Similar bracket",
+      "Conversion likely favored (PA owner state tax advantage)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "C-H3",
+      "C",
+      "H3 Higher bracket",
+      "Conversion clearly favored",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "D-H1",
+      "D",
+      "H1 Lower bracket",
+      "Holding likely favored",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "D-H2",
+      "D",
+      "H2 Similar bracket",
+      "Small conversion gain at most",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "D-H3",
+      "D",
+      "H3 Higher bracket",
+      "Conversion likely favored",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Yellow cells are for the team to fill in. Expected directions are hypotheses; if results disagree, explain why in Team notes.",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "Validation Checks": [
+    [
+      "#",
+      "Check",
+      "Pass condition",
+      "Status"
+    ],
+    [
+      1,
+      "Hand calculation",
+      "Household A, 2026 federal tax with no conversion matches a manual calculation to the dollar.",
+      "Not run"
+    ],
+    [
+      2,
+      "Zero-tax world",
+      "With all tax rates at 0%, Hold, Convert and Gift leave heirs identical wealth.",
+      "Not run"
+    ],
+    [
+      3,
+      "Flat-tax equivalence",
+      "Same flat rate for owner and heir, tax paid from the IRA, no other frictions: converting equals holding exactly.",
+      "Not run"
+    ],
+    [
+      4,
+      "RBD logic",
+      "Owner dies before RBD: no heir RMDs in years 1\u20139. Dies after RBD: annual heir RMDs. Account empty at year 10 in both.",
+      "Not run"
+    ],
+    [
+      5,
+      "Balance check",
+      "Every year: beginning balances + income + growth \u2212 spending \u2212 taxes \u2212 gifts = ending balances.",
+      "Not run"
+    ]
+  ],
+  "Out of Scope": [
+    [
+      "Item",
+      "Status"
+    ],
+    [
+      "Monte Carlo / random returns or mortality",
+      "Out of scope \u2013 list under 'Extensions' in the paper"
+    ],
+    [
+      "AMT, QBI deduction",
+      "Out of scope \u2013 list under 'Extensions' in the paper"
+    ],
+    [
+      "ACA premium subsidies, Medicaid",
+      "Out of scope \u2013 list under 'Extensions' in the paper"
+    ],
+    [
+      "QCDs and charitable planning",
+      "Out of scope \u2013 list under 'Extensions' in the paper"
+    ],
+    [
+      "Trusts as IRA beneficiaries",
+      "Out of scope \u2013 list under 'Extensions' in the paper"
+    ],
+    [
+      "Recharacterization, Roth 5-year rules, age-59\u00bd penalty",
+      "Out of scope \u2013 list under 'Extensions' in the paper"
+    ],
+    [
+      "Pensions and wages (all owners retired)",
+      "Out of scope \u2013 list under 'Extensions' in the paper"
+    ],
+    [
+      "States other than FL, MA, NY, PA",
+      "Out of scope \u2013 list under 'Extensions' in the paper"
+    ],
+    [
+      "Social Security taxation and NIIT (add only if time allows)",
+      "Out of scope \u2013 list under 'Extensions' in the paper"
+    ]
+  ],
+  "Assumptions Log": [
+    [
+      "Date",
+      "Question / ambiguity",
+      "Assumption made",
+      "Why",
+      "Impact on results (H/M/L)",
+      "Wedmont reviewed?"
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ]
+}

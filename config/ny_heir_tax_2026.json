@@ -1,0 +1,19 @@
+{
+  "tax_year": 2026,
+  "source": "https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf",
+  "pages": "2-4, 10; MFJ only, published rounded base tax and four-decimal recapture ratios",
+  "verified_on": "2026-11-19",
+  "standard_deduction": 16050,
+  "lower": [0, 17150, 23600, 27900, 161550, 323200, 2155350, 5000000, 25000000],
+  "base_tax": [0, 669, 953, 1174, 8391, 17928, 143430, 417939, 2477939],
+  "rates": [0.039, 0.044, 0.0515, 0.054, 0.059, 0.0685, 0.0965, 0.103, 0.109],
+  "recapture_base": [333, 1140, 4211, 64561],
+  "incremental_benefit": [807, 3071, 60350, 32500],
+  "recapture_starts": [161550, 323200, 2155350, 5000000],
+  "phase_width": 50000,
+  "first_phase_start": 107650,
+  "flat_top_agi": 25000000,
+  "inherited_pension_exclusion": 20000,
+  "pension_source": "https://www.tax.ny.gov/pit/file/information_for_seniors.htm",
+  "projection": "2026 rates held constant; dollar thresholds and exclusions indexed at workbook inflation; outside NYC/Yonkers; no dependents/itemization or baseline private pension income."
+}

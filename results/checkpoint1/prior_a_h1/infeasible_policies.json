@@ -1,0 +1,42 @@
+[
+  {
+    "policy": "gift_uncapped_5.0%_even",
+    "reason": "2054: policy cannot fund identical owner spending"
+  },
+  {
+    "policy": "gift_uncapped_10.0%_even",
+    "reason": "2044: policy cannot fund identical owner spending"
+  },
+  {
+    "policy": "gift_uncapped_20.0%_even",
+    "reason": "2037: policy cannot fund identical owner spending"
+  },
+  {
+    "policy": "gift_uncapped_50.0%_even",
+    "reason": "2030: policy cannot fund identical owner spending"
+  },
+  {
+    "policy": "gift_uncapped_100.0%_even",
+    "reason": "2026: policy cannot fund identical owner spending"
+  },
+  {
+    "policy": "gift_uncapped_5.0%_rmd_lump",
+    "reason": "2054: policy cannot fund identical owner spending"
+  },
+  {
+    "policy": "gift_uncapped_10.0%_rmd_lump",
+    "reason": "2044: policy cannot fund identical owner spending"
+  },
+  {
+    "policy": "gift_uncapped_20.0%_rmd_lump",
+    "reason": "2037: policy cannot fund identical owner spending"
+  },
+  {
+    "policy": "gift_uncapped_50.0%_rmd_lump",
+    "reason": "2030: policy cannot fund identical owner spending"
+  },
+  {
+    "policy": "gift_uncapped_100.0%_rmd_lump",
+    "reason": "2026: policy cannot fund identical owner spending"
+  }
+]

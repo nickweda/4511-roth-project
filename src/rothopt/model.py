@@ -1,4 +1,8 @@
-"""Independent annual cash-flow simulation and feasibility validation."""
+"""Historical V1 simulator; employer V2 uses :mod:`rothopt.engine_v2`.
+
+Kept for reproducible V1 results and solver regression tests. Its single-owner
+restrictions are not the active V2 scope. See docs/v2_gap_analysis.md.
+"""
 from dataclasses import dataclass
 from pathlib import Path
 import json

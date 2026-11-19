@@ -1,0 +1,18 @@
+[
+  {
+    "variant": "Base",
+    "terminal_real": 6019652.775274072,
+    "terminal_ny_agi_2026_units": 2170514.484563091,
+    "terminal_ny_taxable_2026_units": 2154464.484563091,
+    "worksheet": 3,
+    "terminal_incremental_ny_tax_nominal": 497362.59292716556
+  },
+  {
+    "variant": "No IRMAA",
+    "terminal_real": 5985583.336344838,
+    "terminal_ny_agi_2026_units": 2171592.7847717917,
+    "terminal_ny_taxable_2026_units": 2155542.7847717917,
+    "worksheet": 4,
+    "terminal_incremental_ny_tax_nominal": 597988.5068290966
+  }
+]
