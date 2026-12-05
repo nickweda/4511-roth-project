@@ -1,0 +1,837 @@
+{
+  "employer_checks": {
+    "H1": [
+      {
+        "check": 1,
+        "name": "Household A 2026 hand calculation",
+        "status": "PASS",
+        "federal_actual": 0.0,
+        "federal_manual": 0.0,
+        "manual_sale": 163194.3059353386,
+        "manual_realized_gains": 73386.11870677177,
+        "manual_taxable_gains": 33536.11870677177,
+        "zero_rate_gains_ceiling": 98900,
+        "state_actual": 3194.305935338636,
+        "state_manual": 3194.305935338605
+      },
+      {
+        "check": 2,
+        "name": "Zero-tax equivalence",
+        "status": "PASS",
+        "max_difference_dollars": 1.862645149230957e-08,
+        "results": [
+          {
+            "policy": "hold_even",
+            "nominal": 22714164.57367528
+          },
+          {
+            "policy": "convert_22%_even",
+            "nominal": 22714164.573675282
+          },
+          {
+            "policy": "gift_capped_10.0%_even",
+            "nominal": 22714164.573675267
+          },
+          {
+            "policy": "gift_uncapped_2.5%_even",
+            "nominal": 22714164.573675264
+          },
+          {
+            "policy": "hold_rmd_lump",
+            "nominal": 22714164.573675267
+          },
+          {
+            "policy": "convert_22%_rmd_lump",
+            "nominal": 22714164.573675282
+          },
+          {
+            "policy": "gift_capped_10.0%_rmd_lump",
+            "nominal": 22714164.573675267
+          },
+          {
+            "policy": "gift_uncapped_2.5%_rmd_lump",
+            "nominal": 22714164.573675264
+          }
+        ],
+        "controls": "All income/capital-gain/estate/gift/IRMAA taxes zero; identical 6% account returns; same spending; feasible gift schedules; no transaction costs."
+      },
+      {
+        "check": 3,
+        "name": "Flat-tax equivalence",
+        "status": "PASS",
+        "hold": 142372.39187515693,
+        "convert": 142372.39187515693,
+        "independent_formula": 142372.39187515696,
+        "gross_conversion": 106000.0,
+        "controls": "25% owner/heir tax; conversion withholding from gross IRA; no spending, SS, RMDs, estate, gift, gains tax or IRMAA; death before RBD; 6% common return. Flat validation taxes ordinary income only; gains are zero in this experiment."
+      },
+      {
+        "check": 4,
+        "name": "Required beginning date and ten-year liquidation",
+        "status": "PASS",
+        "results": [
+          {
+            "death_age": 74,
+            "death_year": 2035,
+            "after_rbd": false,
+            "years_1_to_9_required": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "terminal_ira": 0.0,
+            "passed": true
+          },
+          {
+            "death_age": 75,
+            "death_year": 2036,
+            "after_rbd": false,
+            "years_1_to_9_required": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "terminal_ira": 0.0,
+            "passed": true
+          },
+          {
+            "death_age": 76,
+            "death_year": 2037,
+            "after_rbd": true,
+            "years_1_to_9_required": [
+              11910.28559448751,
+              12643.708444253321,
+              13422.834261899203,
+              14250.575708049655,
+              15130.039808889293,
+              16064.542267673633,
+              17057.623062402545,
+              18113.063489388707,
+              19234.904840989555
+            ],
+            "terminal_ira": 0.0,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "check": 5,
+        "name": "Independent annual balance reconciliation",
+        "status": "PASS",
+        "ledger_years": 156,
+        "max_family_residual": 3.725290298461914e-09,
+        "max_owner_residual": 2.7939677238464355e-09,
+        "max_continuity_error": 0.0,
+        "tolerance_dollars": 0.01
+      }
+    ],
+    "H2": [
+      {
+        "check": 1,
+        "name": "Household A 2026 hand calculation",
+        "status": "PASS",
+        "federal_actual": 0.0,
+        "federal_manual": 0.0,
+        "manual_sale": 163194.3059353386,
+        "manual_realized_gains": 73386.11870677177,
+        "manual_taxable_gains": 33536.11870677177,
+        "zero_rate_gains_ceiling": 98900,
+        "state_actual": 3194.305935338636,
+        "state_manual": 3194.305935338605
+      },
+      {
+        "check": 2,
+        "name": "Zero-tax equivalence",
+        "status": "PASS",
+        "max_difference_dollars": 1.862645149230957e-08,
+        "results": [
+          {
+            "policy": "hold_even",
+            "nominal": 22714164.57367528
+          },
+          {
+            "policy": "convert_22%_even",
+            "nominal": 22714164.573675282
+          },
+          {
+            "policy": "gift_capped_10.0%_even",
+            "nominal": 22714164.573675267
+          },
+          {
+            "policy": "gift_uncapped_2.5%_even",
+            "nominal": 22714164.573675264
+          },
+          {
+            "policy": "hold_rmd_lump",
+            "nominal": 22714164.573675267
+          },
+          {
+            "policy": "convert_22%_rmd_lump",
+            "nominal": 22714164.573675282
+          },
+          {
+            "policy": "gift_capped_10.0%_rmd_lump",
+            "nominal": 22714164.573675267
+          },
+          {
+            "policy": "gift_uncapped_2.5%_rmd_lump",
+            "nominal": 22714164.573675264
+          }
+        ],
+        "controls": "All income/capital-gain/estate/gift/IRMAA taxes zero; identical 6% account returns; same spending; feasible gift schedules; no transaction costs."
+      },
+      {
+        "check": 3,
+        "name": "Flat-tax equivalence",
+        "status": "PASS",
+        "hold": 142372.39187515693,
+        "convert": 142372.39187515693,
+        "independent_formula": 142372.39187515696,
+        "gross_conversion": 106000.0,
+        "controls": "25% owner/heir tax; conversion withholding from gross IRA; no spending, SS, RMDs, estate, gift, gains tax or IRMAA; death before RBD; 6% common return. Flat validation taxes ordinary income only; gains are zero in this experiment."
+      },
+      {
+        "check": 4,
+        "name": "Required beginning date and ten-year liquidation",
+        "status": "PASS",
+        "results": [
+          {
+            "death_age": 74,
+            "death_year": 2035,
+            "after_rbd": false,
+            "years_1_to_9_required": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "terminal_ira": 0.0,
+            "passed": true
+          },
+          {
+            "death_age": 75,
+            "death_year": 2036,
+            "after_rbd": false,
+            "years_1_to_9_required": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "terminal_ira": 0.0,
+            "passed": true
+          },
+          {
+            "death_age": 76,
+            "death_year": 2037,
+            "after_rbd": true,
+            "years_1_to_9_required": [
+              11910.28559448751,
+              12643.708444253321,
+              13422.834261899203,
+              14250.575708049655,
+              15130.039808889293,
+              16064.542267673633,
+              17057.623062402545,
+              18113.063489388707,
+              19234.904840989555
+            ],
+            "terminal_ira": 0.0,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "check": 5,
+        "name": "Independent annual balance reconciliation",
+        "status": "PASS",
+        "ledger_years": 156,
+        "max_family_residual": 3.725290298461914e-09,
+        "max_owner_residual": 2.7939677238464355e-09,
+        "max_continuity_error": 0.0,
+        "tolerance_dollars": 0.01
+      }
+    ],
+    "H3": [
+      {
+        "check": 1,
+        "name": "Household A 2026 hand calculation",
+        "status": "PASS",
+        "federal_actual": 0.0,
+        "federal_manual": 0.0,
+        "manual_sale": 163194.3059353386,
+        "manual_realized_gains": 73386.11870677177,
+        "manual_taxable_gains": 33536.11870677177,
+        "zero_rate_gains_ceiling": 98900,
+        "state_actual": 3194.305935338636,
+        "state_manual": 3194.305935338605
+      },
+      {
+        "check": 2,
+        "name": "Zero-tax equivalence",
+        "status": "PASS",
+        "max_difference_dollars": 1.862645149230957e-08,
+        "results": [
+          {
+            "policy": "hold_even",
+            "nominal": 22714164.57367528
+          },
+          {
+            "policy": "convert_22%_even",
+            "nominal": 22714164.573675282
+          },
+          {
+            "policy": "gift_capped_10.0%_even",
+            "nominal": 22714164.573675267
+          },
+          {
+            "policy": "gift_uncapped_2.5%_even",
+            "nominal": 22714164.573675264
+          },
+          {
+            "policy": "hold_rmd_lump",
+            "nominal": 22714164.573675267
+          },
+          {
+            "policy": "convert_22%_rmd_lump",
+            "nominal": 22714164.573675282
+          },
+          {
+            "policy": "gift_capped_10.0%_rmd_lump",
+            "nominal": 22714164.573675267
+          },
+          {
+            "policy": "gift_uncapped_2.5%_rmd_lump",
+            "nominal": 22714164.573675264
+          }
+        ],
+        "controls": "All income/capital-gain/estate/gift/IRMAA taxes zero; identical 6% account returns; same spending; feasible gift schedules; no transaction costs."
+      },
+      {
+        "check": 3,
+        "name": "Flat-tax equivalence",
+        "status": "PASS",
+        "hold": 142372.39187515693,
+        "convert": 142372.39187515693,
+        "independent_formula": 142372.39187515696,
+        "gross_conversion": 106000.0,
+        "controls": "25% owner/heir tax; conversion withholding from gross IRA; no spending, SS, RMDs, estate, gift, gains tax or IRMAA; death before RBD; 6% common return. Flat validation taxes ordinary income only; gains are zero in this experiment."
+      },
+      {
+        "check": 4,
+        "name": "Required beginning date and ten-year liquidation",
+        "status": "PASS",
+        "results": [
+          {
+            "death_age": 74,
+            "death_year": 2035,
+            "after_rbd": false,
+            "years_1_to_9_required": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "terminal_ira": 0.0,
+            "passed": true
+          },
+          {
+            "death_age": 75,
+            "death_year": 2036,
+            "after_rbd": false,
+            "years_1_to_9_required": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "terminal_ira": 0.0,
+            "passed": true
+          },
+          {
+            "death_age": 76,
+            "death_year": 2037,
+            "after_rbd": true,
+            "years_1_to_9_required": [
+              11910.28559448751,
+              12643.708444253321,
+              13422.834261899203,
+              14250.575708049655,
+              15130.039808889293,
+              16064.542267673633,
+              17057.623062402545,
+              18113.063489388707,
+              19234.904840989555
+            ],
+            "terminal_ira": 0.0,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "check": 5,
+        "name": "Independent annual balance reconciliation",
+        "status": "PASS",
+        "ledger_years": 156,
+        "max_family_residual": 3.725290298461914e-09,
+        "max_owner_residual": 2.7939677238464355e-09,
+        "max_continuity_error": 0.0,
+        "tolerance_dollars": 0.01
+      }
+    ]
+  },
+  "independent_audits": {
+    "H1_hold_rmd_only": {
+      "status": "PASS",
+      "years": 39,
+      "max_error_dollars": 7.450580596923828e-09,
+      "field_maxima": {
+        "opening_traditional": 9.313225746154785e-10,
+        "opening_roth": 0.0,
+        "opening_taxable": 9.313225746154785e-10,
+        "opening_other": 0.0,
+        "opening_heir_taxable": 5.587935447692871e-09,
+        "ss": 0.0,
+        "spending": 0.0,
+        "rmd": 5.820766091346741e-11,
+        "realized_gains": 4.6566128730773926e-09,
+        "federal_income_tax": 6.984919309616089e-10,
+        "state_income_tax": 0.0,
+        "irmaa": 3.637978807091713e-12,
+        "traditional": 9.313225746154785e-10,
+        "roth": 0.0,
+        "taxable": 9.313225746154785e-10,
+        "taxable_basis": 9.313225746154785e-10,
+        "other": 0.0,
+        "heir_taxable": 7.450580596923828e-09,
+        "heir_basis": 3.725290298461914e-09,
+        "rollover": 0.0,
+        "state_estate_tax": 1.1641532182693481e-10,
+        "federal_estate_tax": 0.0,
+        "terminal liquidation": 7.450580596923828e-09
+      },
+      "errors": [],
+      "reference_terminal_nominal": 15277237.76517291,
+      "reference_terminal_real": 5831953.9689946035,
+      "implementation": "Separate replay, independently sliced federal tax / explicit NY worksheets / MA table-base formula / fresh IRS RMD tables",
+      "professional_review": false
+    },
+    "H1_hold": {
+      "status": "PASS",
+      "years": 39,
+      "max_error_dollars": 1.1175870895385742e-08,
+      "field_maxima": {
+        "opening_traditional": 2.0081643015146255e-09,
+        "opening_roth": 0.0,
+        "opening_taxable": 0.0,
+        "opening_other": 0.0,
+        "opening_heir_taxable": 9.313225746154785e-09,
+        "ss": 0.0,
+        "spending": 0.0,
+        "rmd": 1.2005330063402653e-10,
+        "realized_gains": 7.450580596923828e-09,
+        "federal_income_tax": 1.862645149230957e-09,
+        "state_income_tax": 0.0,
+        "irmaa": 0.0,
+        "traditional": 2.128654159605503e-09,
+        "roth": 0.0,
+        "taxable": 0.0,
+        "taxable_basis": 0.0,
+        "other": 0.0,
+        "heir_taxable": 9.313225746154785e-09,
+        "heir_basis": 5.587935447692871e-09,
+        "rollover": 5.238689482212067e-10,
+        "state_estate_tax": 2.3283064365386963e-10,
+        "federal_estate_tax": 0.0,
+        "terminal liquidation": 1.1175870895385742e-08
+      },
+      "errors": [],
+      "reference_terminal_nominal": 16595175.151057266,
+      "reference_terminal_real": 6335065.21767966,
+      "implementation": "Separate replay, independently sliced federal tax / explicit NY worksheets / MA table-base formula / fresh IRS RMD tables",
+      "professional_review": false
+    },
+    "H1_convert": {
+      "status": "PASS",
+      "years": 39,
+      "max_error_dollars": 6.984919309616089e-10,
+      "field_maxima": {
+        "opening_traditional": 4.656612873077393e-10,
+        "opening_roth": 0.0,
+        "opening_taxable": 4.656612873077393e-10,
+        "opening_other": 0.0,
+        "opening_heir_taxable": 6.984919309616089e-10,
+        "ss": 0.0,
+        "spending": 0.0,
+        "rmd": 2.9103830456733704e-11,
+        "realized_gains": 4.656612873077393e-10,
+        "federal_income_tax": 8.731149137020111e-11,
+        "state_income_tax": 3.637978807091713e-12,
+        "irmaa": 0.0,
+        "traditional": 4.656612873077393e-10,
+        "roth": 0.0,
+        "taxable": 4.656612873077393e-10,
+        "taxable_basis": 4.656612873077393e-10,
+        "other": 0.0,
+        "heir_taxable": 6.984919309616089e-10,
+        "heir_basis": 4.656612873077393e-10,
+        "rollover": 2.3283064365386963e-10,
+        "state_estate_tax": 2.3283064365386963e-10,
+        "federal_estate_tax": 0.0,
+        "terminal liquidation": 0.0
+      },
+      "errors": [],
+      "reference_terminal_nominal": 16928088.75485742,
+      "reference_terminal_real": 6462152.119307956,
+      "implementation": "Separate replay, independently sliced federal tax / explicit NY worksheets / MA table-base formula / fresh IRS RMD tables",
+      "professional_review": false
+    },
+    "H1_gift": {
+      "status": "PASS",
+      "years": 39,
+      "max_error_dollars": 1.4901161193847656e-08,
+      "field_maxima": {
+        "opening_traditional": 2.3283064365386963e-10,
+        "opening_roth": 0.0,
+        "opening_taxable": 3.4924596548080444e-10,
+        "opening_other": 0.0,
+        "opening_heir_taxable": 1.30385160446167e-08,
+        "ss": 0.0,
+        "spending": 0.0,
+        "rmd": 1.4551915228366852e-11,
+        "realized_gains": 7.450580596923828e-09,
+        "federal_income_tax": 1.3969838619232178e-09,
+        "state_income_tax": 2.7284841053187847e-12,
+        "irmaa": 9.094947017729282e-13,
+        "traditional": 2.3283064365386963e-10,
+        "roth": 0.0,
+        "taxable": 3.4924596548080444e-10,
+        "taxable_basis": 2.0372681319713593e-10,
+        "other": 0.0,
+        "heir_taxable": 1.30385160446167e-08,
+        "heir_basis": 7.450580596923828e-09,
+        "rollover": 0.0,
+        "state_estate_tax": 8.731149137020111e-11,
+        "federal_estate_tax": 0.0,
+        "terminal liquidation": 1.4901161193847656e-08
+      },
+      "errors": [],
+      "reference_terminal_nominal": 16252691.302224051,
+      "reference_terminal_real": 6204324.957416596,
+      "implementation": "Separate replay, independently sliced federal tax / explicit NY worksheets / MA table-base formula / fresh IRS RMD tables",
+      "professional_review": false
+    },
+    "H2_hold_rmd_only": {
+      "status": "PASS",
+      "years": 39,
+      "max_error_dollars": 7.450580596923828e-09,
+      "field_maxima": {
+        "opening_traditional": 9.313225746154785e-10,
+        "opening_roth": 0.0,
+        "opening_taxable": 9.313225746154785e-10,
+        "opening_other": 0.0,
+        "opening_heir_taxable": 5.587935447692871e-09,
+        "ss": 0.0,
+        "spending": 0.0,
+        "rmd": 5.820766091346741e-11,
+        "realized_gains": 4.6566128730773926e-09,
+        "federal_income_tax": 9.313225746154785e-10,
+        "state_income_tax": 4.0745362639427185e-10,
+        "irmaa": 3.637978807091713e-12,
+        "traditional": 9.313225746154785e-10,
+        "roth": 0.0,
+        "taxable": 9.313225746154785e-10,
+        "taxable_basis": 9.313225746154785e-10,
+        "other": 0.0,
+        "heir_taxable": 5.587935447692871e-09,
+        "heir_basis": 1.862645149230957e-09,
+        "rollover": 0.0,
+        "state_estate_tax": 1.1641532182693481e-10,
+        "federal_estate_tax": 0.0,
+        "terminal liquidation": 7.450580596923828e-09
+      },
+      "errors": [],
+      "reference_terminal_nominal": 14470707.38901871,
+      "reference_terminal_real": 5524067.942696711,
+      "implementation": "Separate replay, independently sliced federal tax / explicit NY worksheets / MA table-base formula / fresh IRS RMD tables",
+      "professional_review": false
+    },
+    "H2_hold": {
+      "status": "PASS",
+      "years": 39,
+      "max_error_dollars": 7.450580596923828e-09,
+      "field_maxima": {
+        "opening_traditional": 3.728928277269006e-11,
+        "opening_roth": 0.0,
+        "opening_taxable": 0.0,
+        "opening_other": 0.0,
+        "opening_heir_taxable": 5.587935447692871e-09,
+        "ss": 0.0,
+        "spending": 0.0,
+        "rmd": 1.8189894035458565e-12,
+        "realized_gains": 3.725290298461914e-09,
+        "federal_income_tax": 2.3283064365386963e-10,
+        "state_income_tax": 3.4924596548080444e-10,
+        "irmaa": 0.0,
+        "traditional": 3.956301952712238e-11,
+        "roth": 0.0,
+        "taxable": 0.0,
+        "taxable_basis": 0.0,
+        "other": 0.0,
+        "heir_taxable": 7.450580596923828e-09,
+        "heir_basis": 3.725290298461914e-09,
+        "rollover": 0.0,
+        "state_estate_tax": 1.1641532182693481e-10,
+        "federal_estate_tax": 0.0,
+        "terminal liquidation": 7.450580596923828e-09
+      },
+      "errors": [],
+      "reference_terminal_nominal": 16042457.67427301,
+      "reference_terminal_real": 6124070.080207036,
+      "implementation": "Separate replay, independently sliced federal tax / explicit NY worksheets / MA table-base formula / fresh IRS RMD tables",
+      "professional_review": false
+    },
+    "H2_convert": {
+      "status": "PASS",
+      "years": 39,
+      "max_error_dollars": 3.725290298461914e-09,
+      "field_maxima": {
+        "opening_traditional": 2.3283064365386963e-10,
+        "opening_roth": 0.0,
+        "opening_taxable": 4.656612873077393e-10,
+        "opening_other": 0.0,
+        "opening_heir_taxable": 1.3969838619232178e-09,
+        "ss": 0.0,
+        "spending": 0.0,
+        "rmd": 1.4551915228366852e-11,
+        "realized_gains": 1.6298145055770874e-09,
+        "federal_income_tax": 3.4924596548080444e-10,
+        "state_income_tax": 1.1641532182693481e-10,
+        "irmaa": 0.0,
+        "traditional": 2.3283064365386963e-10,
+        "roth": 0.0,
+        "taxable": 4.656612873077393e-10,
+        "taxable_basis": 4.656612873077393e-10,
+        "other": 0.0,
+        "heir_taxable": 3.725290298461914e-09,
+        "heir_basis": 4.656612873077393e-10,
+        "rollover": 1.1641532182693481e-10,
+        "state_estate_tax": 2.3283064365386963e-10,
+        "federal_estate_tax": 0.0,
+        "terminal liquidation": 1.862645149230957e-09
+      },
+      "errors": [],
+      "reference_terminal_nominal": 16826739.41346678,
+      "reference_terminal_real": 6423462.880921841,
+      "implementation": "Separate replay, independently sliced federal tax / explicit NY worksheets / MA table-base formula / fresh IRS RMD tables",
+      "professional_review": false
+    },
+    "H2_gift": {
+      "status": "PASS",
+      "years": 39,
+      "max_error_dollars": 1.1175870895385742e-08,
+      "field_maxima": {
+        "opening_traditional": 1.5133991837501526e-09,
+        "opening_roth": 0.0,
+        "opening_taxable": 4.656612873077393e-10,
+        "opening_other": 0.0,
+        "opening_heir_taxable": 1.1175870895385742e-08,
+        "ss": 0.0,
+        "spending": 0.0,
+        "rmd": 7.275957614183426e-11,
+        "realized_gains": 7.450580596923828e-09,
+        "federal_income_tax": 9.313225746154785e-10,
+        "state_income_tax": 5.820766091346741e-10,
+        "irmaa": 1.8189894035458565e-12,
+        "traditional": 1.6298145055770874e-09,
+        "roth": 0.0,
+        "taxable": 4.656612873077393e-10,
+        "taxable_basis": 4.656612873077393e-10,
+        "other": 0.0,
+        "heir_taxable": 1.1175870895385742e-08,
+        "heir_basis": 7.450580596923828e-09,
+        "rollover": 0.0,
+        "state_estate_tax": 1.7462298274040222e-10,
+        "federal_estate_tax": 0.0,
+        "terminal liquidation": 1.1175870895385742e-08
+      },
+      "errors": [],
+      "reference_terminal_nominal": 15237903.392189201,
+      "reference_terminal_real": 5816938.410804942,
+      "implementation": "Separate replay, independently sliced federal tax / explicit NY worksheets / MA table-base formula / fresh IRS RMD tables",
+      "professional_review": false
+    },
+    "H3_hold_rmd_only": {
+      "status": "PASS",
+      "years": 39,
+      "max_error_dollars": 3.725290298461914e-09,
+      "field_maxima": {
+        "opening_traditional": 1.862645149230957e-09,
+        "opening_roth": 0.0,
+        "opening_taxable": 9.313225746154785e-10,
+        "opening_other": 0.0,
+        "opening_heir_taxable": 3.725290298461914e-09,
+        "ss": 0.0,
+        "spending": 0.0,
+        "rmd": 1.1641532182693481e-10,
+        "realized_gains": 1.862645149230957e-09,
+        "federal_income_tax": 1.1641532182693481e-10,
+        "state_income_tax": 3.4924596548080444e-10,
+        "irmaa": 1.0913936421275139e-11,
+        "traditional": 1.862645149230957e-09,
+        "roth": 0.0,
+        "taxable": 9.313225746154785e-10,
+        "taxable_basis": 9.313225746154785e-10,
+        "other": 0.0,
+        "heir_taxable": 3.725290298461914e-09,
+        "heir_basis": 1.862645149230957e-09,
+        "rollover": 0.0,
+        "state_estate_tax": 1.1641532182693481e-10,
+        "federal_estate_tax": 0.0,
+        "terminal liquidation": 3.725290298461914e-09
+      },
+      "errors": [],
+      "reference_terminal_nominal": 13636087.9618724,
+      "reference_terminal_real": 5205459.163049244,
+      "implementation": "Separate replay, independently sliced federal tax / explicit NY worksheets / MA table-base formula / fresh IRS RMD tables",
+      "professional_review": false
+    },
+    "H3_hold": {
+      "status": "PASS",
+      "years": 39,
+      "max_error_dollars": 1.1175870895385742e-08,
+      "field_maxima": {
+        "opening_traditional": 9.89530235528946e-10,
+        "opening_roth": 0.0,
+        "opening_taxable": 0.0,
+        "opening_other": 0.0,
+        "opening_heir_taxable": 9.313225746154785e-09,
+        "ss": 0.0,
+        "spending": 0.0,
+        "rmd": 6.184563972055912e-11,
+        "realized_gains": 3.725290298461914e-09,
+        "federal_income_tax": 4.656612873077393e-10,
+        "state_income_tax": 2.3283064365386963e-10,
+        "irmaa": 0.0,
+        "traditional": 1.0477378964424133e-09,
+        "roth": 0.0,
+        "taxable": 0.0,
+        "taxable_basis": 4.656612873077393e-10,
+        "other": 0.0,
+        "heir_taxable": 1.1175870895385742e-08,
+        "heir_basis": 5.587935447692871e-09,
+        "rollover": 2.3283064365386963e-10,
+        "state_estate_tax": 1.1641532182693481e-10,
+        "federal_estate_tax": 0.0,
+        "terminal liquidation": 1.1175870895385742e-08
+      },
+      "errors": [],
+      "reference_terminal_nominal": 15768928.767368007,
+      "reference_terminal_real": 6019652.7752740765,
+      "implementation": "Separate replay, independently sliced federal tax / explicit NY worksheets / MA table-base formula / fresh IRS RMD tables",
+      "professional_review": false
+    },
+    "H3_convert": {
+      "status": "PASS",
+      "years": 39,
+      "max_error_dollars": 3.725290298461914e-09,
+      "field_maxima": {
+        "opening_traditional": 5.708346536057147e-10,
+        "opening_roth": 9.313225746154785e-10,
+        "opening_taxable": 8.184198910384221e-11,
+        "opening_other": 0.0,
+        "opening_heir_taxable": 1.3969838619232178e-09,
+        "ss": 0.0,
+        "spending": 0.0,
+        "rmd": 4.3655745685100555e-11,
+        "realized_gains": 9.313225746154785e-10,
+        "federal_income_tax": 1.4551915228366852e-11,
+        "state_income_tax": 5.820766091346741e-11,
+        "irmaa": 0.0,
+        "traditional": 6.050847328220577e-10,
+        "roth": 9.313225746154785e-10,
+        "taxable": 8.184198910384221e-11,
+        "taxable_basis": 7.762496430054608e-11,
+        "other": 0.0,
+        "heir_taxable": 3.725290298461914e-09,
+        "heir_basis": 0.0,
+        "rollover": 3.4924596548080444e-10,
+        "state_estate_tax": 0.0,
+        "federal_estate_tax": 0.0,
+        "terminal liquidation": 1.862645149230957e-09
+      },
+      "errors": [],
+      "reference_terminal_nominal": 16780652.958326496,
+      "reference_terminal_real": 6405869.773509125,
+      "implementation": "Separate replay, independently sliced federal tax / explicit NY worksheets / MA table-base formula / fresh IRS RMD tables",
+      "professional_review": false
+    },
+    "H3_gift": {
+      "status": "PASS",
+      "years": 39,
+      "max_error_dollars": 1.862645149230957e-08,
+      "field_maxima": {
+        "opening_traditional": 8.440110832452774e-10,
+        "opening_roth": 0.0,
+        "opening_taxable": 4.656612873077393e-10,
+        "opening_other": 0.0,
+        "opening_heir_taxable": 1.862645149230957e-08,
+        "ss": 0.0,
+        "spending": 0.0,
+        "rmd": 5.093170329928398e-11,
+        "realized_gains": 7.450580596923828e-09,
+        "federal_income_tax": 2.3283064365386963e-09,
+        "state_income_tax": 4.656612873077393e-10,
+        "irmaa": 9.094947017729282e-13,
+        "traditional": 9.313225746154785e-10,
+        "roth": 0.0,
+        "taxable": 4.656612873077393e-10,
+        "taxable_basis": 4.656612873077393e-10,
+        "other": 0.0,
+        "heir_taxable": 1.862645149230957e-08,
+        "heir_basis": 1.862645149230957e-09,
+        "rollover": 2.3283064365386963e-10,
+        "state_estate_tax": 0.0,
+        "federal_estate_tax": 0.0,
+        "terminal liquidation": 1.862645149230957e-08
+      },
+      "errors": [],
+      "reference_terminal_nominal": 14464747.551912114,
+      "reference_terminal_real": 5521792.826199695,
+      "implementation": "Separate replay, independently sliced federal tax / explicit NY worksheets / MA table-base formula / fresh IRS RMD tables",
+      "professional_review": false
+    }
+  }
+}
