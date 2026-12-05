@@ -80,9 +80,12 @@ def _settle(tax, year, state, status, ages, ira, cash, basis, ordinary, cash_inc
 
 def simulate(h, heirs, policy=Policy(), tax=None, nominal_return=.06,
              ira_tax_funding=False, funding_order='taxable_first',
-             taxable_realization='terminal', keep_ledger=True):
+             taxable_realization='terminal', keep_ledger=True, hold_rmd_only=False):
 
     tax = tax or Taxes()
+    if hold_rmd_only and (policy.strategy != 'hold' or
+                         any(policy.owner_distribution_amounts or ())):
+        raise ValueError('RMD-only control requires Hold without elective distributions')
     if h.key != 'A' and tax.mode=='normal':
         raise NotImplementedError('This checkpoint is restricted to Household A')
     if h.state not in ('MA','FL') or heirs.state not in ('FL','NY'):
@@ -196,7 +199,7 @@ def simulate(h, heirs, policy=Policy(), tax=None, nominal_return=.06,
             conversion_withholding=conversion*tax.flat_rate if ira_tax_funding else 0.
             trial_roth=R+conversion-conversion_withholding
             try:
-                settlement=_settle(tax,year,h.state,status,ages,sum(T),C,B,
+                settlement=_settle(tax,year,h.state,status,ages,0. if hold_rmd_only else sum(T),C,B,
                     withdrawal+conversion,withdrawal+ss,spending+gift+irmaa+gift_tax,
                     trial_roth,conversion_withholding,funding_order)
             except FundingError:
