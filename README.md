@@ -1,5 +1,22 @@
 # Roth strategy model — Household A checkpoint
 
+## Local employer-baseline review (December 4, 2026)
+
+The November 24 employer email selects RMD-only Hold as the primary baseline;
+elective owner IRA distributions are a sensitivity, not the primary control.
+Run `python scripts/review_household_a.py` to replay the saved controls, enforce
+`simulate(..., hold_rmd_only=True)`, audit all twelve ledgers, and produce the
+updated comparison and wealth-difference decomposition under
+`results/employer_review/`. This is replay, not a new search. Household A's saved
+RMD/spending-only controls already have zero excess owner IRA distributions,
+so enforcing the stricter constraint leaves those results unchanged.
+
+The default simulator remains backward compatible. Use `hold_rmd_only=True`
+explicitly for the employer baseline; otherwise spending-driven IRA withdrawals
+remain possible. The original checkpoint script and results below are historical
+and still use the broader Hold definition. Tax law has not been independently
+revalidated in this local review. Five regression tests cover the new constraint.
+
 The authoritative requirements are [the employer V2 workbook](data/ProjectC_Scope_and_Sample_Data_v2.xlsx), replacing the old 90-variable roadmap. The active checkpoint compares Hold, Convert and Gift for **Household A against H1, H2 and H3**. No B/C/D implementation or analysis was undertaken in the Household A audit.
 
 The model uses one funded annual accounting engine, deterministic 6% nominal returns, fixed death ages, identical owner spending, federal/MA/FL taxes and NY MFJ heir taxes, estate/gift accounting and the common ten-year inherited horizon. A separate replay independently reconstructs accounts, tax, RMDs and terminal values. All five employer checks pass for each heir profile. The full suite currently has **111 passing tests**.
