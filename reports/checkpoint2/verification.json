@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-08",
+  "checks": 621,
+  "passed": 621,
+  "failed": 0,
+  "maximum_error": 5.587935447692871e-09,
+  "scope": "Independent arithmetic/formula replay of selected tax channels; not a full tax audit or professional review",
+  "source_sha256": "7f0b46f30d131d4e6403bf7576e9ea76f2e9fe90e3662e17b937a3dc1a2d4f88"
+}
