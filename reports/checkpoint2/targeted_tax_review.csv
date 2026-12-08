@@ -1,0 +1,622 @@
+case,strategy,year,check,actual,expected,error,passed
+A-H1,hold,2054,MA estate tax reconstructed from post-tax balance,698216.9766081907,698216.9766081908,1.1641532182693481e-10,True
+A-H1,hold,2054,Federal estate tax including gifts and frozen DSUE,0.0,0.0,0.0,True
+A-H1,hold,2055,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,hold,2056,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,hold,2057,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,hold,2058,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,hold,2059,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,hold,2060,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,hold,2061,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,hold,2062,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,hold,2063,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,hold,2064,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,hold,2064,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+A-H1,hold,2064,Saved terminal real wealth,5821507.6846655505,5821507.6846655505,0.0,True
+A-H1,convert,2054,MA estate tax reconstructed from post-tax balance,595033.5031101883,595033.5031101882,1.1641532182693481e-10,True
+A-H1,convert,2054,Federal estate tax including gifts and frozen DSUE,0.0,0.0,0.0,True
+A-H1,convert,2055,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,convert,2056,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,convert,2057,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,convert,2058,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,convert,2059,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,convert,2060,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,convert,2061,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,convert,2062,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,convert,2063,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,convert,2064,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,convert,2064,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+A-H1,convert,2064,Saved terminal real wealth,6367721.439396505,6367721.439396505,0.0,True
+A-H1,gift,2054,MA estate tax reconstructed from post-tax balance,82004.41724879626,82004.41724879635,8.731149137020111e-11,True
+A-H1,gift,2054,Federal estate tax including gifts and frozen DSUE,0.0,0.0,0.0,True
+A-H1,gift,2055,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,gift,2056,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,gift,2057,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,gift,2058,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,gift,2059,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,gift,2060,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,gift,2061,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,gift,2062,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,gift,2063,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,gift,2064,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H1,gift,2064,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+A-H1,gift,2064,Saved terminal real wealth,6189844.896649971,6189844.896649971,0.0,True
+A-H2,hold,2054,MA estate tax reconstructed from post-tax balance,698216.9766081907,698216.9766081908,1.1641532182693481e-10,True
+A-H2,hold,2054,Federal estate tax including gifts and frozen DSUE,0.0,0.0,0.0,True
+A-H2,hold,2055,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,hold,2056,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,hold,2057,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,hold,2058,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,hold,2059,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,hold,2060,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,hold,2061,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,hold,2062,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,hold,2063,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,hold,2064,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,hold,2064,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+A-H2,hold,2064,Saved terminal real wealth,5494985.741411122,5494985.741411122,0.0,True
+A-H2,convert,2054,MA estate tax reconstructed from post-tax balance,582613.994295544,582613.9942955442,2.3283064365386963e-10,True
+A-H2,convert,2054,Federal estate tax including gifts and frozen DSUE,0.0,0.0,0.0,True
+A-H2,convert,2055,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,convert,2056,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,convert,2057,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,convert,2058,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,convert,2059,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,convert,2060,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,convert,2061,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,convert,2062,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,convert,2063,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,convert,2064,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,convert,2064,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+A-H2,convert,2064,Saved terminal real wealth,6323574.366276973,6323574.366276973,0.0,True
+A-H2,gift,2054,MA estate tax reconstructed from post-tax balance,391194.6689627483,391194.6689627485,1.7462298274040222e-10,True
+A-H2,gift,2054,Federal estate tax including gifts and frozen DSUE,0.0,0.0,0.0,True
+A-H2,gift,2055,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,gift,2056,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,gift,2057,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,gift,2058,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,gift,2059,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,gift,2060,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,gift,2061,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,gift,2062,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,gift,2063,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,gift,2064,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H2,gift,2064,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+A-H2,gift,2064,Saved terminal real wealth,5732646.591437755,5732646.591437755,0.0,True
+A-H3,hold,2054,MA estate tax reconstructed from post-tax balance,698216.9766081907,698216.9766081908,1.1641532182693481e-10,True
+A-H3,hold,2054,Federal estate tax including gifts and frozen DSUE,0.0,0.0,0.0,True
+A-H3,hold,2055,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,hold,2056,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,hold,2057,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,hold,2058,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,hold,2059,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,hold,2060,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,hold,2061,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,hold,2062,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,hold,2063,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,hold,2064,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,hold,2064,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+A-H3,hold,2064,Saved terminal real wealth,5152720.71231036,5152720.71231036,0.0,True
+A-H3,convert,2054,MA estate tax reconstructed from post-tax balance,581243.8272465274,581243.8272465274,0.0,True
+A-H3,convert,2054,Federal estate tax including gifts and frozen DSUE,0.0,0.0,0.0,True
+A-H3,convert,2055,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,convert,2056,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,convert,2057,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,convert,2058,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,convert,2059,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,convert,2060,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,convert,2061,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,convert,2062,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,convert,2063,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,convert,2064,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,convert,2064,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+A-H3,convert,2064,Saved terminal real wealth,6297721.706689696,6297721.706689696,0.0,True
+A-H3,gift,2054,MA estate tax reconstructed from post-tax balance,0.0,0.0,0.0,True
+A-H3,gift,2054,Federal estate tax including gifts and frozen DSUE,0.0,0.0,0.0,True
+A-H3,gift,2055,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,gift,2056,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,gift,2057,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,gift,2058,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,gift,2059,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,gift,2060,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,gift,2061,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,gift,2062,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,gift,2063,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,gift,2064,691(c) deduction pool allocation,0.0,0.0,0.0,True
+A-H3,gift,2064,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+A-H3,gift,2064,Saved terminal real wealth,5516165.292343886,5516165.292343886,0.0,True
+B-H1,hold,2049,MA estate tax reconstructed from post-tax balance,12586649.02425848,12586649.024258481,1.862645149230957e-09,True
+B-H1,hold,2049,Federal estate tax including gifts and frozen DSUE,9277960.649332205,9277960.64933221,5.587935447692871e-09,True
+B-H1,hold,2050,691(c) deduction pool allocation,256826.41307132842,256826.41307132898,5.529727786779404e-10,True
+B-H1,hold,2051,691(c) deduction pool allocation,256826.41307132842,256826.413071329,5.820766091346741e-10,True
+B-H1,hold,2052,691(c) deduction pool allocation,256826.41307132842,256826.41307132898,5.529727786779404e-10,True
+B-H1,hold,2053,691(c) deduction pool allocation,256826.41307132842,256826.41307132895,5.238689482212067e-10,True
+B-H1,hold,2054,691(c) deduction pool allocation,256826.41307132845,256826.41307132895,4.94765117764473e-10,True
+B-H1,hold,2055,691(c) deduction pool allocation,256826.41307132842,256826.41307132892,4.94765117764473e-10,True
+B-H1,hold,2056,691(c) deduction pool allocation,256826.41307132845,256826.41307132898,5.238689482212067e-10,True
+B-H1,hold,2057,691(c) deduction pool allocation,256826.41307132842,256826.41307132898,5.529727786779404e-10,True
+B-H1,hold,2058,691(c) deduction pool allocation,256826.41307132848,256826.41307132898,4.94765117764473e-10,True
+B-H1,hold,2059,691(c) deduction pool allocation,256826.41307132848,256826.41307132892,4.3655745685100555e-10,True
+B-H1,hold,2059,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+B-H1,hold,2059,Saved terminal real wealth,44017203.59272178,44017203.59272178,0.0,True
+B-H1,convert,2049,MA estate tax reconstructed from post-tax balance,11904709.14985842,11904709.149858419,1.862645149230957e-09,True
+B-H1,convert,2049,Federal estate tax including gifts and frozen DSUE,7845886.9130920805,7845886.9130920805,0.0,True
+B-H1,convert,2050,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H1,convert,2051,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H1,convert,2052,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H1,convert,2053,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H1,convert,2054,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H1,convert,2055,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H1,convert,2056,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H1,convert,2057,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H1,convert,2058,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H1,convert,2059,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H1,convert,2059,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+B-H1,convert,2059,Saved terminal real wealth,44708896.50844436,44708896.50844436,0.0,True
+B-H1,gift,2049,MA estate tax reconstructed from post-tax balance,7902225.357937876,7902225.357937876,0.0,True
+B-H1,gift,2049,Federal estate tax including gifts and frozen DSUE,1716030.3784551844,1716030.3784551844,0.0,True
+B-H1,gift,2050,691(c) deduction pool allocation,1212.8284450039266,1212.828445003624,3.0263436201494187e-10,True
+B-H1,gift,2051,691(c) deduction pool allocation,1212.8284450039268,1212.828445003624,3.028617356903851e-10,True
+B-H1,gift,2052,691(c) deduction pool allocation,1212.8284450039268,1212.828445003624,3.028617356903851e-10,True
+B-H1,gift,2053,691(c) deduction pool allocation,1212.8284450039268,1212.8284450036238,3.0308910936582834e-10,True
+B-H1,gift,2054,691(c) deduction pool allocation,1212.828445003927,1212.8284450036242,3.028617356903851e-10,True
+B-H1,gift,2055,691(c) deduction pool allocation,1212.8284450039268,1212.8284450036238,3.0308910936582834e-10,True
+B-H1,gift,2056,691(c) deduction pool allocation,1212.8284450039268,1212.828445003624,3.028617356903851e-10,True
+B-H1,gift,2057,691(c) deduction pool allocation,1212.8284450039268,1212.828445003624,3.028617356903851e-10,True
+B-H1,gift,2058,691(c) deduction pool allocation,1212.8284450039268,1212.828445003624,3.028617356903851e-10,True
+B-H1,gift,2059,691(c) deduction pool allocation,1212.8284450039268,1212.828445003624,3.028617356903851e-10,True
+B-H1,gift,2059,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+B-H1,gift,2059,Saved terminal real wealth,47508876.7490253,47508876.7490253,0.0,True
+B-H2,hold,2049,MA estate tax reconstructed from post-tax balance,12586649.02425848,12586649.024258481,1.862645149230957e-09,True
+B-H2,hold,2049,Federal estate tax including gifts and frozen DSUE,9277960.649332205,9277960.64933221,5.587935447692871e-09,True
+B-H2,hold,2050,691(c) deduction pool allocation,256826.41307132842,256826.41307132898,5.529727786779404e-10,True
+B-H2,hold,2051,691(c) deduction pool allocation,256826.41307132842,256826.413071329,5.820766091346741e-10,True
+B-H2,hold,2052,691(c) deduction pool allocation,256826.41307132842,256826.41307132898,5.529727786779404e-10,True
+B-H2,hold,2053,691(c) deduction pool allocation,256826.41307132842,256826.41307132895,5.238689482212067e-10,True
+B-H2,hold,2054,691(c) deduction pool allocation,256826.41307132845,256826.41307132895,4.94765117764473e-10,True
+B-H2,hold,2055,691(c) deduction pool allocation,256826.41307132842,256826.41307132892,4.94765117764473e-10,True
+B-H2,hold,2056,691(c) deduction pool allocation,256826.41307132845,256826.41307132898,5.238689482212067e-10,True
+B-H2,hold,2057,691(c) deduction pool allocation,256826.41307132842,256826.41307132898,5.529727786779404e-10,True
+B-H2,hold,2058,691(c) deduction pool allocation,256826.41307132848,256826.41307132898,4.94765117764473e-10,True
+B-H2,hold,2059,691(c) deduction pool allocation,256826.41307132848,256826.41307132892,4.3655745685100555e-10,True
+B-H2,hold,2059,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+B-H2,hold,2059,Saved terminal real wealth,41530069.06320911,41530069.06320911,0.0,True
+B-H2,convert,2049,MA estate tax reconstructed from post-tax balance,11877869.084279021,11877869.084279018,3.725290298461914e-09,True
+B-H2,convert,2049,Federal estate tax including gifts and frozen DSUE,7789522.775375346,7789522.77537534,5.587935447692871e-09,True
+B-H2,convert,2050,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H2,convert,2051,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H2,convert,2052,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H2,convert,2053,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H2,convert,2054,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H2,convert,2055,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H2,convert,2056,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H2,convert,2057,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H2,convert,2058,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H2,convert,2059,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H2,convert,2059,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+B-H2,convert,2059,Saved terminal real wealth,43158058.42661524,43158058.42661524,0.0,True
+B-H2,gift,2049,MA estate tax reconstructed from post-tax balance,7902225.357937876,7902225.357937876,0.0,True
+B-H2,gift,2049,Federal estate tax including gifts and frozen DSUE,1716030.3784551844,1716030.3784551844,0.0,True
+B-H2,gift,2050,691(c) deduction pool allocation,482.77543388421566,482.7754338840952,1.2045120456605218e-10,True
+B-H2,gift,2051,691(c) deduction pool allocation,483.97926257813367,483.9792625780128,1.2084910849807784e-10,True
+B-H2,gift,2052,691(c) deduction pool allocation,485.2417073983531,485.241707398232,1.2113332559238188e-10,True
+B-H2,gift,2053,691(c) deduction pool allocation,486.5685920234512,486.56859202332976,1.2141754268668592e-10,True
+B-H2,gift,2054,691(c) deduction pool allocation,487.96664371971616,487.96664371959446,1.2170175978098996e-10,True
+B-H2,gift,2055,691(c) deduction pool allocation,489.4436893570476,489.44368935692546,1.2215650713187642e-10,True
+B-H2,gift,2056,691(c) deduction pool allocation,491.0089074234278,491.00890742330523,1.2255441106390208e-10,True
+B-H2,gift,2057,691(c) deduction pool allocation,492.67315634701856,492.67315634689555,1.2300915841478854e-10,True
+B-H2,gift,2058,691(c) deduction pool allocation,494.4494085631478,494.4494085630244,1.234070623468142e-10,True
+B-H2,gift,2059,691(c) deduction pool allocation,7734.177648744758,7734.177648742828,1.9299477571621537e-09,True
+B-H2,gift,2059,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+B-H2,gift,2059,Saved terminal real wealth,44431567.09286016,44431567.09286016,0.0,True
+B-H3,hold,2049,MA estate tax reconstructed from post-tax balance,12586649.02425848,12586649.024258481,1.862645149230957e-09,True
+B-H3,hold,2049,Federal estate tax including gifts and frozen DSUE,9277960.649332205,9277960.64933221,5.587935447692871e-09,True
+B-H3,hold,2050,691(c) deduction pool allocation,102231.67465620907,102231.67465620929,2.1827872842550278e-10,True
+B-H3,hold,2051,691(c) deduction pool allocation,102486.59529785867,102486.59529785889,2.1827872842550278e-10,True
+B-H3,hold,2052,691(c) deduction pool allocation,102753.92838706271,102753.92838706293,2.1827872842550278e-10,True
+B-H3,hold,2053,691(c) deduction pool allocation,103034.90713572846,103034.90713572866,2.0372681319713593e-10,True
+B-H3,hold,2054,691(c) deduction pool allocation,103330.95609790372,103330.95609790391,1.8917489796876907e-10,True
+B-H3,hold,2055,691(c) deduction pool allocation,103643.73267775813,103643.73267775834,2.0372681319713593e-10,True
+B-H3,hold,2056,691(c) deduction pool allocation,103975.18049572347,103975.18049572366,1.8917489796876907e-10,True
+B-H3,hold,2057,691(c) deduction pool allocation,104327.59891340189,104327.59891340208,1.8917489796876907e-10,True
+B-H3,hold,2058,691(c) deduction pool allocation,104703.73495082551,104703.73495082572,2.0372681319713593e-10,True
+B-H3,hold,2059,691(c) deduction pool allocation,1637775.8221008128,1637775.8221008158,3.026798367500305e-09,True
+B-H3,hold,2059,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+B-H3,hold,2059,Saved terminal real wealth,41039035.46929084,41039035.46929084,0.0,True
+B-H3,convert,2049,MA estate tax reconstructed from post-tax balance,11877869.084279021,11877869.084279018,3.725290298461914e-09,True
+B-H3,convert,2049,Federal estate tax including gifts and frozen DSUE,7789522.775375346,7789522.77537534,5.587935447692871e-09,True
+B-H3,convert,2050,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H3,convert,2051,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H3,convert,2052,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H3,convert,2053,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H3,convert,2054,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H3,convert,2055,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H3,convert,2056,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H3,convert,2057,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H3,convert,2058,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H3,convert,2059,691(c) deduction pool allocation,0.0,0.0,0.0,True
+B-H3,convert,2059,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+B-H3,convert,2059,Saved terminal real wealth,43084449.207103044,43084449.207103044,0.0,True
+B-H3,gift,2049,MA estate tax reconstructed from post-tax balance,7902225.357937876,7902225.357937876,0.0,True
+B-H3,gift,2049,Federal estate tax including gifts and frozen DSUE,1716030.3784551844,1716030.3784551844,0.0,True
+B-H3,gift,2050,691(c) deduction pool allocation,482.77543388421566,482.7754338840952,1.2045120456605218e-10,True
+B-H3,gift,2051,691(c) deduction pool allocation,483.97926257813367,483.9792625780128,1.2084910849807784e-10,True
+B-H3,gift,2052,691(c) deduction pool allocation,485.2417073983531,485.241707398232,1.2113332559238188e-10,True
+B-H3,gift,2053,691(c) deduction pool allocation,486.5685920234512,486.56859202332976,1.2141754268668592e-10,True
+B-H3,gift,2054,691(c) deduction pool allocation,487.96664371971616,487.96664371959446,1.2170175978098996e-10,True
+B-H3,gift,2055,691(c) deduction pool allocation,489.4436893570476,489.44368935692546,1.2215650713187642e-10,True
+B-H3,gift,2056,691(c) deduction pool allocation,491.0089074234278,491.00890742330523,1.2255441106390208e-10,True
+B-H3,gift,2057,691(c) deduction pool allocation,492.67315634701856,492.67315634689555,1.2300915841478854e-10,True
+B-H3,gift,2058,691(c) deduction pool allocation,494.4494085631478,494.4494085630244,1.234070623468142e-10,True
+B-H3,gift,2059,691(c) deduction pool allocation,7734.177648744758,7734.177648742828,1.9299477571621537e-09,True
+B-H3,gift,2059,691(c) deduction pool exhausted,0.0,0.0,0.0,True
+B-H3,gift,2059,Saved terminal real wealth,44355315.52409176,44355315.52409176,0.0,True
+C-H1,hold,2026,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2027,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2028,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2029,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2030,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2031,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2032,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2033,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2034,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2035,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2036,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2037,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2038,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2039,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2040,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2041,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,hold,2041,PA descendant inheritance and death-year gift addback,415177.0580581751,415177.0580581751,0.0,True
+C-H1,hold,2051,Saved terminal real wealth,7006600.153281272,7006600.153281272,0.0,True
+C-H1,convert,2026,PA owner gains tax; eligible retirement excluded,164.46799220999762,164.46799220999762,0.0,True
+C-H1,convert,2027,PA owner gains tax; eligible retirement excluded,186.2319246042345,186.2319246042345,0.0,True
+C-H1,convert,2028,PA owner gains tax; eligible retirement excluded,323.8644369178111,323.8644369178111,0.0,True
+C-H1,convert,2029,PA owner gains tax; eligible retirement excluded,375.08204193745706,375.08204193745706,0.0,True
+C-H1,convert,2030,PA owner gains tax; eligible retirement excluded,425.0156802794426,425.0156802794426,0.0,True
+C-H1,convert,2031,PA owner gains tax; eligible retirement excluded,484.33606191768274,484.33606191768274,0.0,True
+C-H1,convert,2032,PA owner gains tax; eligible retirement excluded,555.5055654028396,555.5055654028396,0.0,True
+C-H1,convert,2033,PA owner gains tax; eligible retirement excluded,656.112101356872,656.112101356872,0.0,True
+C-H1,convert,2034,PA owner gains tax; eligible retirement excluded,762.0078569159355,762.0078569159355,0.0,True
+C-H1,convert,2035,PA owner gains tax; eligible retirement excluded,908.096602805977,908.096602805977,0.0,True
+C-H1,convert,2036,PA owner gains tax; eligible retirement excluded,1067.0441177039468,1067.0441177039468,0.0,True
+C-H1,convert,2037,PA owner gains tax; eligible retirement excluded,1281.063317725015,1281.063317725015,0.0,True
+C-H1,convert,2038,PA owner gains tax; eligible retirement excluded,1541.358543488548,1541.358543488548,0.0,True
+C-H1,convert,2039,PA owner gains tax; eligible retirement excluded,1858.2676409018038,1858.2676409018038,0.0,True
+C-H1,convert,2040,PA owner gains tax; eligible retirement excluded,2265.516456352716,2265.516456352716,0.0,True
+C-H1,convert,2041,PA owner gains tax; eligible retirement excluded,2737.412722420211,2737.412722420211,0.0,True
+C-H1,convert,2041,PA descendant inheritance and death-year gift addback,380012.57799005136,380012.5779900515,1.1641532182693481e-10,True
+C-H1,convert,2051,Saved terminal real wealth,7105108.819717469,7105108.819717469,0.0,True
+C-H1,gift,2026,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2027,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2028,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2029,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2030,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2031,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2032,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2033,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2034,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2035,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2036,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2037,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2038,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2039,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2040,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2041,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H1,gift,2041,PA descendant inheritance and death-year gift addback,404405.0805454632,404405.0805454632,0.0,True
+C-H1,gift,2051,Saved terminal real wealth,7006111.284407317,7006111.284407317,0.0,True
+C-H2,hold,2026,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2027,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2028,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2029,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2030,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2031,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2032,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2033,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2034,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2035,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2036,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2037,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2038,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2039,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2040,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2041,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,hold,2041,PA descendant inheritance and death-year gift addback,415177.0580581751,415177.0580581751,0.0,True
+C-H2,hold,2051,Saved terminal real wealth,6626439.771325824,6626439.771325824,0.0,True
+C-H2,convert,2026,PA owner gains tax; eligible retirement excluded,416.3538244224128,416.3538244224128,0.0,True
+C-H2,convert,2027,PA owner gains tax; eligible retirement excluded,499.80687922543854,499.80687922543854,0.0,True
+C-H2,convert,2028,PA owner gains tax; eligible retirement excluded,710.3765107784731,710.3765107784731,0.0,True
+C-H2,convert,2029,PA owner gains tax; eligible retirement excluded,847.0075743290448,847.0075743290448,0.0,True
+C-H2,convert,2030,PA owner gains tax; eligible retirement excluded,997.8479240556054,997.8479240556054,0.0,True
+C-H2,convert,2031,PA owner gains tax; eligible retirement excluded,1175.777473742708,1175.777473742708,0.0,True
+C-H2,convert,2032,PA owner gains tax; eligible retirement excluded,1386.2955777080088,1386.2955777080088,0.0,True
+C-H2,convert,2033,PA owner gains tax; eligible retirement excluded,1200.9801573266495,1200.9801573266495,0.0,True
+C-H2,convert,2034,PA owner gains tax; eligible retirement excluded,1391.0921701961363,1391.0921701961363,0.0,True
+C-H2,convert,2035,PA owner gains tax; eligible retirement excluded,1629.7588855659383,1629.7588855659383,0.0,True
+C-H2,convert,2036,PA owner gains tax; eligible retirement excluded,1899.2124122086711,1899.2124122086711,0.0,True
+C-H2,convert,2037,PA owner gains tax; eligible retirement excluded,2235.0141323800744,2235.0141323800744,0.0,True
+C-H2,convert,2038,PA owner gains tax; eligible retirement excluded,2635.185614010386,2635.185614010386,0.0,True
+C-H2,convert,2039,PA owner gains tax; eligible retirement excluded,3113.40399624778,3113.40399624778,0.0,True
+C-H2,convert,2040,PA owner gains tax; eligible retirement excluded,3697.015362739312,3697.015362739312,0.0,True
+C-H2,convert,2041,PA owner gains tax; eligible retirement excluded,4384.244807374375,4384.244807374375,0.0,True
+C-H2,convert,2041,PA descendant inheritance and death-year gift addback,363364.7932357949,363364.7932357949,0.0,True
+C-H2,convert,2051,Saved terminal real wealth,6963791.050722885,6963791.050722885,0.0,True
+C-H2,gift,2026,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2027,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2028,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2029,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2030,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2031,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2032,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2033,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2034,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2035,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2036,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2037,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2038,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2039,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2040,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2041,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H2,gift,2041,PA descendant inheritance and death-year gift addback,394036.54222866736,394036.5422286674,5.820766091346741e-11,True
+C-H2,gift,2051,Saved terminal real wealth,6634989.582529039,6634989.582529039,0.0,True
+C-H3,hold,2026,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2027,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2028,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2029,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2030,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2031,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2032,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2033,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2034,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2035,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2036,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2037,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2038,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2039,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2040,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2041,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,hold,2041,PA descendant inheritance and death-year gift addback,415177.0580581751,415177.0580581751,0.0,True
+C-H3,hold,2051,Saved terminal real wealth,6164728.959605924,6164728.959605924,0.0,True
+C-H3,convert,2026,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,convert,2027,PA owner gains tax; eligible retirement excluded,126.17166447316566,126.17166447316566,0.0,True
+C-H3,convert,2028,PA owner gains tax; eligible retirement excluded,161.56254797564858,161.56254797564858,0.0,True
+C-H3,convert,2029,PA owner gains tax; eligible retirement excluded,624.1471727407844,624.1471727407844,0.0,True
+C-H3,convert,2030,PA owner gains tax; eligible retirement excluded,738.2993298576889,738.2993298576889,0.0,True
+C-H3,convert,2031,PA owner gains tax; eligible retirement excluded,874.519793956886,874.519793956886,0.0,True
+C-H3,convert,2032,PA owner gains tax; eligible retirement excluded,1037.5271314346885,1037.5271314346885,0.0,True
+C-H3,convert,2033,PA owner gains tax; eligible retirement excluded,1246.798187279224,1246.798187279224,0.0,True
+C-H3,convert,2034,PA owner gains tax; eligible retirement excluded,1482.5240301262706,1482.5240301262706,0.0,True
+C-H3,convert,2035,PA owner gains tax; eligible retirement excluded,1780.9999260121433,1780.9999260121433,0.0,True
+C-H3,convert,2036,PA owner gains tax; eligible retirement excluded,2123.052814914621,2123.052814914621,0.0,True
+C-H3,convert,2037,PA owner gains tax; eligible retirement excluded,2550.91004303389,2550.91004303389,0.0,True
+C-H3,convert,2038,PA owner gains tax; eligible retirement excluded,3064.2056821686383,3064.2056821686383,0.0,True
+C-H3,convert,2039,PA owner gains tax; eligible retirement excluded,3680.9949548707023,3680.9949548707023,0.0,True
+C-H3,convert,2040,PA owner gains tax; eligible retirement excluded,4433.401511551635,4433.401511551635,0.0,True
+C-H3,convert,2041,PA owner gains tax; eligible retirement excluded,4857.206979896011,4857.206979896011,0.0,True
+C-H3,convert,2041,PA descendant inheritance and death-year gift addback,361286.8332587905,361286.8332587905,0.0,True
+C-H3,convert,2051,Saved terminal real wealth,6902999.727034227,6902999.727034227,0.0,True
+C-H3,gift,2026,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2027,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2028,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2029,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2030,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2031,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2032,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2033,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2034,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2035,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2036,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2037,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2038,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2039,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2040,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2041,PA owner gains tax; eligible retirement excluded,0.0,0.0,0.0,True
+C-H3,gift,2041,PA descendant inheritance and death-year gift addback,356735.70683370053,356735.70683370053,0.0,True
+C-H3,gift,2051,Saved terminal real wealth,6215049.6156252995,6215049.6156252995,0.0,True
+D-H1,hold,2026,NY owner income including per-person pension exclusion,137.98917528741163,137.98917528741163,0.0,True
+D-H1,hold,2027,NY owner income including per-person pension exclusion,430.90125000000006,430.90125000000006,0.0,True
+D-H1,hold,2028,NY owner income including per-person pension exclusion,511.598487132353,511.598487132353,0.0,True
+D-H1,hold,2029,NY owner income including per-person pension exclusion,590.2750605014796,590.2750605014796,0.0,True
+D-H1,hold,2030,NY owner income including per-person pension exclusion,674.5991147398948,674.5991147398948,0.0,True
+D-H1,hold,2031,NY owner income including per-person pension exclusion,754.6132148345939,754.6132148345939,0.0,True
+D-H1,hold,2032,NY owner income including per-person pension exclusion,860.4501001674269,860.4501001674269,0.0,True
+D-H1,hold,2033,NY owner income including per-person pension exclusion,973.8316701142429,973.8316701142429,0.0,True
+D-H1,hold,2034,NY owner income including per-person pension exclusion,1095.0720943006122,1095.0720943006122,0.0,True
+D-H1,hold,2035,NY owner income including per-person pension exclusion,1210.7814210933104,1210.7814210933104,0.0,True
+D-H1,hold,2036,NY owner income including per-person pension exclusion,1366.4585315369764,1366.4585315369764,0.0,True
+D-H1,hold,2037,NY owner income including per-person pension exclusion,1508.354331251052,1508.354331251052,0.0,True
+D-H1,hold,2038,NY owner income including per-person pension exclusion,1688.9105700673217,1688.9105700673217,0.0,True
+D-H1,hold,2039,NY owner income including per-person pension exclusion,1852.3683838318893,1852.3683838318893,0.0,True
+D-H1,hold,2040,NY owner income including per-person pension exclusion,2023.53780863679,2023.53780863679,0.0,True
+D-H1,hold,2041,NY owner income including per-person pension exclusion,3928.9233680752354,3928.9233680752354,0.0,True
+D-H1,hold,2042,NY owner income including per-person pension exclusion,4184.88759438082,4184.88759438082,0.0,True
+D-H1,hold,2043,NY owner income including per-person pension exclusion,4452.647355124303,4452.647355124303,0.0,True
+D-H1,hold,2044,NY owner income including per-person pension exclusion,4677.200038695606,4677.200038695606,0.0,True
+D-H1,hold,2045,NY owner income including per-person pension exclusion,4963.4316746644145,4963.4316746644145,0.0,True
+D-H1,hold,2046,NY owner income including per-person pension exclusion,5193.401903361444,5193.401903361444,0.0,True
+D-H1,hold,2046,NY D below projected estate exclusion,0.0,0.0,0.0,True
+D-H1,hold,2056,Saved terminal real wealth,4129580.2750233356,4129580.2750233356,0.0,True
+D-H1,convert,2026,NY owner income including per-person pension exclusion,137.98917528741163,137.98917528741163,0.0,True
+D-H1,convert,2027,NY owner income including per-person pension exclusion,430.90125000000006,430.90125000000006,0.0,True
+D-H1,convert,2028,NY owner income including per-person pension exclusion,5214.463118921263,5214.463118921263,0.0,True
+D-H1,convert,2029,NY owner income including per-person pension exclusion,4369.882198419126,4369.882198419126,0.0,True
+D-H1,convert,2030,NY owner income including per-person pension exclusion,4527.014463845735,4527.014463845735,0.0,True
+D-H1,convert,2031,NY owner income including per-person pension exclusion,4712.154179595805,4712.154179595805,0.0,True
+D-H1,convert,2032,NY owner income including per-person pension exclusion,4912.226904067381,4912.226904067381,0.0,True
+D-H1,convert,2033,NY owner income including per-person pension exclusion,5140.554853418371,5140.554853418371,0.0,True
+D-H1,convert,2034,NY owner income including per-person pension exclusion,5397.925317023078,5397.925317023078,0.0,True
+D-H1,convert,2035,NY owner income including per-person pension exclusion,5702.208500711631,5702.208500711631,0.0,True
+D-H1,convert,2036,NY owner income including per-person pension exclusion,6058.101293855408,6058.101293855408,0.0,True
+D-H1,convert,2037,NY owner income including per-person pension exclusion,6495.006599646229,6495.006599646229,0.0,True
+D-H1,convert,2038,NY owner income including per-person pension exclusion,6987.812156401978,6987.812156401978,0.0,True
+D-H1,convert,2039,NY owner income including per-person pension exclusion,7579.171068888099,7579.171068888099,0.0,True
+D-H1,convert,2040,NY owner income including per-person pension exclusion,8268.410157436272,8268.410157436272,0.0,True
+D-H1,convert,2041,NY owner income including per-person pension exclusion,867.5240198536839,867.5240198536839,0.0,True
+D-H1,convert,2042,NY owner income including per-person pension exclusion,5383.141048410463,5383.141048410463,0.0,True
+D-H1,convert,2043,NY owner income including per-person pension exclusion,5842.857219590295,5842.857219590295,0.0,True
+D-H1,convert,2044,NY owner income including per-person pension exclusion,6360.414812690507,6360.414812690507,0.0,True
+D-H1,convert,2045,NY owner income including per-person pension exclusion,6963.515160529364,6963.515160529364,0.0,True
+D-H1,convert,2046,NY owner income including per-person pension exclusion,2504.5847101708,2504.5847101708,0.0,True
+D-H1,convert,2046,NY D below projected estate exclusion,0.0,0.0,0.0,True
+D-H1,convert,2056,Saved terminal real wealth,4326668.752422407,4326668.752422407,0.0,True
+D-H1,gift,2026,NY owner income including per-person pension exclusion,137.98917528741163,137.98917528741163,0.0,True
+D-H1,gift,2027,NY owner income including per-person pension exclusion,552.685497,552.685497,0.0,True
+D-H1,gift,2028,NY owner income including per-person pension exclusion,630.437280918097,630.437280918097,0.0,True
+D-H1,gift,2029,NY owner income including per-person pension exclusion,705.4654936549473,705.4654936549473,0.0,True
+D-H1,gift,2030,NY owner income including per-person pension exclusion,791.5485312897162,791.5485312897162,0.0,True
+D-H1,gift,2031,NY owner income including per-person pension exclusion,873.6424765178444,873.6424765178444,0.0,True
+D-H1,gift,2032,NY owner income including per-person pension exclusion,972.5917000963759,972.5917000963759,0.0,True
+D-H1,gift,2033,NY owner income including per-person pension exclusion,1077.8185287875174,1077.8185287875174,0.0,True
+D-H1,gift,2034,NY owner income including per-person pension exclusion,1194.7772860155299,1194.7772860155299,0.0,True
+D-H1,gift,2035,NY owner income including per-person pension exclusion,1309.30755953971,1309.3075595397104,4.547473508864641e-13,True
+D-H1,gift,2036,NY owner income including per-person pension exclusion,1450.7057086690058,1450.7057086690058,0.0,True
+D-H1,gift,2037,NY owner income including per-person pension exclusion,1578.3099821582955,1578.3099821582962,6.821210263296962e-13,True
+D-H1,gift,2038,NY owner income including per-person pension exclusion,1742.0907827301119,1742.0907827301119,0.0,True
+D-H1,gift,2039,NY owner income including per-person pension exclusion,1885.3593649832035,1885.3593649832035,0.0,True
+D-H1,gift,2040,NY owner income including per-person pension exclusion,2034.2467154255987,2034.2467154255987,0.0,True
+D-H1,gift,2041,NY owner income including per-person pension exclusion,4025.7423280590897,4025.7423280590897,0.0,True
+D-H1,gift,2042,NY owner income including per-person pension exclusion,4224.283128900671,4224.283128900671,0.0,True
+D-H1,gift,2043,NY owner income including per-person pension exclusion,4420.081588072539,4420.081588072539,0.0,True
+D-H1,gift,2044,NY owner income including per-person pension exclusion,4591.585347251114,4591.585347251114,0.0,True
+D-H1,gift,2045,NY owner income including per-person pension exclusion,4839.351873528917,4839.351873528917,0.0,True
+D-H1,gift,2046,NY owner income including per-person pension exclusion,5030.961040962962,5030.961040962962,0.0,True
+D-H1,gift,2046,NY D below projected estate exclusion,0.0,0.0,0.0,True
+D-H1,gift,2056,Saved terminal real wealth,4127765.550152945,4127765.550152945,0.0,True
+D-H2,hold,2026,NY owner income including per-person pension exclusion,137.98917528741163,137.98917528741163,0.0,True
+D-H2,hold,2027,NY owner income including per-person pension exclusion,430.90125000000006,430.90125000000006,0.0,True
+D-H2,hold,2028,NY owner income including per-person pension exclusion,511.598487132353,511.598487132353,0.0,True
+D-H2,hold,2029,NY owner income including per-person pension exclusion,590.2750605014796,590.2750605014796,0.0,True
+D-H2,hold,2030,NY owner income including per-person pension exclusion,674.5991147398948,674.5991147398948,0.0,True
+D-H2,hold,2031,NY owner income including per-person pension exclusion,754.6132148345939,754.6132148345939,0.0,True
+D-H2,hold,2032,NY owner income including per-person pension exclusion,860.4501001674269,860.4501001674269,0.0,True
+D-H2,hold,2033,NY owner income including per-person pension exclusion,973.8316701142429,973.8316701142429,0.0,True
+D-H2,hold,2034,NY owner income including per-person pension exclusion,1095.0720943006122,1095.0720943006122,0.0,True
+D-H2,hold,2035,NY owner income including per-person pension exclusion,1210.7814210933104,1210.7814210933104,0.0,True
+D-H2,hold,2036,NY owner income including per-person pension exclusion,1366.4585315369764,1366.4585315369764,0.0,True
+D-H2,hold,2037,NY owner income including per-person pension exclusion,1508.354331251052,1508.354331251052,0.0,True
+D-H2,hold,2038,NY owner income including per-person pension exclusion,1688.9105700673217,1688.9105700673217,0.0,True
+D-H2,hold,2039,NY owner income including per-person pension exclusion,1852.3683838318893,1852.3683838318893,0.0,True
+D-H2,hold,2040,NY owner income including per-person pension exclusion,2023.53780863679,2023.53780863679,0.0,True
+D-H2,hold,2041,NY owner income including per-person pension exclusion,3928.9233680752354,3928.9233680752354,0.0,True
+D-H2,hold,2042,NY owner income including per-person pension exclusion,4184.88759438082,4184.88759438082,0.0,True
+D-H2,hold,2043,NY owner income including per-person pension exclusion,4452.647355124303,4452.647355124303,0.0,True
+D-H2,hold,2044,NY owner income including per-person pension exclusion,4677.200038695606,4677.200038695606,0.0,True
+D-H2,hold,2045,NY owner income including per-person pension exclusion,4963.4316746644145,4963.4316746644145,0.0,True
+D-H2,hold,2046,NY owner income including per-person pension exclusion,5193.401903361444,5193.401903361444,0.0,True
+D-H2,hold,2046,NY D below projected estate exclusion,0.0,0.0,0.0,True
+D-H2,hold,2056,Saved terminal real wealth,3921579.408471338,3921579.408471338,0.0,True
+D-H2,convert,2026,NY owner income including per-person pension exclusion,137.98917528741163,137.98917528741163,0.0,True
+D-H2,convert,2027,NY owner income including per-person pension exclusion,5151.7843773673685,5151.7843773673685,0.0,True
+D-H2,convert,2028,NY owner income including per-person pension exclusion,5311.219461781341,5311.219461781341,0.0,True
+D-H2,convert,2029,NY owner income including per-person pension exclusion,4508.098163399984,4508.098163399984,0.0,True
+D-H2,convert,2030,NY owner income including per-person pension exclusion,4687.975674667407,4687.975674667407,0.0,True
+D-H2,convert,2031,NY owner income including per-person pension exclusion,4898.084589398251,4898.084589398251,0.0,True
+D-H2,convert,2032,NY owner income including per-person pension exclusion,5127.016428644422,5127.016428644422,0.0,True
+D-H2,convert,2033,NY owner income including per-person pension exclusion,5387.856280652141,5387.856280652141,0.0,True
+D-H2,convert,2034,NY owner income including per-person pension exclusion,5690.20756685441,5690.20756685441,0.0,True
+D-H2,convert,2035,NY owner income including per-person pension exclusion,6061.886128277868,6061.886128277868,0.0,True
+D-H2,convert,2036,NY owner income including per-person pension exclusion,6479.768381216197,6479.768381216197,0.0,True
+D-H2,convert,2037,NY owner income including per-person pension exclusion,6976.194872165171,6976.194872165171,0.0,True
+D-H2,convert,2038,NY owner income including per-person pension exclusion,7539.939489945419,7539.939489945419,0.0,True
+D-H2,convert,2039,NY owner income including per-person pension exclusion,8209.203820729594,8209.203820729594,0.0,True
+D-H2,convert,2040,NY owner income including per-person pension exclusion,8988.59337306125,8988.59337306125,0.0,True
+D-H2,convert,2041,NY owner income including per-person pension exclusion,1178.393982083426,1178.393982083426,0.0,True
+D-H2,convert,2042,NY owner income including per-person pension exclusion,1376.060899582295,1376.060899582295,0.0,True
+D-H2,convert,2043,NY owner income including per-person pension exclusion,1572.3934606718192,1572.3934606718192,0.0,True
+D-H2,convert,2044,NY owner income including per-person pension exclusion,1769.9785748824909,1769.9785748824909,0.0,True
+D-H2,convert,2045,NY owner income including per-person pension exclusion,6867.238596461001,6867.238596461001,0.0,True
+D-H2,convert,2046,NY owner income including per-person pension exclusion,4381.926651015418,4381.926651015418,0.0,True
+D-H2,convert,2046,NY D below projected estate exclusion,0.0,0.0,0.0,True
+D-H2,convert,2056,Saved terminal real wealth,4282307.016359724,4282307.016359724,0.0,True
+D-H2,gift,2026,NY owner income including per-person pension exclusion,137.98917528741163,137.98917528741163,0.0,True
+D-H2,gift,2027,NY owner income including per-person pension exclusion,552.685497,552.685497,0.0,True
+D-H2,gift,2028,NY owner income including per-person pension exclusion,630.437280918097,630.437280918097,0.0,True
+D-H2,gift,2029,NY owner income including per-person pension exclusion,705.4654936549473,705.4654936549473,0.0,True
+D-H2,gift,2030,NY owner income including per-person pension exclusion,791.5485312897162,791.5485312897162,0.0,True
+D-H2,gift,2031,NY owner income including per-person pension exclusion,873.6424765178444,873.6424765178444,0.0,True
+D-H2,gift,2032,NY owner income including per-person pension exclusion,972.5917000963759,972.5917000963759,0.0,True
+D-H2,gift,2033,NY owner income including per-person pension exclusion,1077.8185287875174,1077.8185287875174,0.0,True
+D-H2,gift,2034,NY owner income including per-person pension exclusion,1194.7772860155299,1194.7772860155299,0.0,True
+D-H2,gift,2035,NY owner income including per-person pension exclusion,1309.30755953971,1309.3075595397104,4.547473508864641e-13,True
+D-H2,gift,2036,NY owner income including per-person pension exclusion,1450.7057086690058,1450.7057086690058,0.0,True
+D-H2,gift,2037,NY owner income including per-person pension exclusion,1578.3099821582955,1578.3099821582962,6.821210263296962e-13,True
+D-H2,gift,2038,NY owner income including per-person pension exclusion,1742.0907827301119,1742.0907827301119,0.0,True
+D-H2,gift,2039,NY owner income including per-person pension exclusion,1885.3593649832035,1885.3593649832035,0.0,True
+D-H2,gift,2040,NY owner income including per-person pension exclusion,2034.2467154255987,2034.2467154255987,0.0,True
+D-H2,gift,2041,NY owner income including per-person pension exclusion,4025.7423280590897,4025.7423280590897,0.0,True
+D-H2,gift,2042,NY owner income including per-person pension exclusion,4224.283128900671,4224.283128900671,0.0,True
+D-H2,gift,2043,NY owner income including per-person pension exclusion,4420.081588072539,4420.081588072539,0.0,True
+D-H2,gift,2044,NY owner income including per-person pension exclusion,4591.585347251114,4591.585347251114,0.0,True
+D-H2,gift,2045,NY owner income including per-person pension exclusion,4839.351873528917,4839.351873528917,0.0,True
+D-H2,gift,2046,NY owner income including per-person pension exclusion,5030.961040962962,5030.961040962962,0.0,True
+D-H2,gift,2046,NY D below projected estate exclusion,0.0,0.0,0.0,True
+D-H2,gift,2056,Saved terminal real wealth,3923626.479274471,3923626.479274471,0.0,True
+D-H3,hold,2026,NY owner income including per-person pension exclusion,137.98917528741163,137.98917528741163,0.0,True
+D-H3,hold,2027,NY owner income including per-person pension exclusion,430.90125000000006,430.90125000000006,0.0,True
+D-H3,hold,2028,NY owner income including per-person pension exclusion,511.598487132353,511.598487132353,0.0,True
+D-H3,hold,2029,NY owner income including per-person pension exclusion,590.2750605014796,590.2750605014796,0.0,True
+D-H3,hold,2030,NY owner income including per-person pension exclusion,674.5991147398948,674.5991147398948,0.0,True
+D-H3,hold,2031,NY owner income including per-person pension exclusion,754.6132148345939,754.6132148345939,0.0,True
+D-H3,hold,2032,NY owner income including per-person pension exclusion,860.4501001674269,860.4501001674269,0.0,True
+D-H3,hold,2033,NY owner income including per-person pension exclusion,973.8316701142429,973.8316701142429,0.0,True
+D-H3,hold,2034,NY owner income including per-person pension exclusion,1095.0720943006122,1095.0720943006122,0.0,True
+D-H3,hold,2035,NY owner income including per-person pension exclusion,1210.7814210933104,1210.7814210933104,0.0,True
+D-H3,hold,2036,NY owner income including per-person pension exclusion,1366.4585315369764,1366.4585315369764,0.0,True
+D-H3,hold,2037,NY owner income including per-person pension exclusion,1508.354331251052,1508.354331251052,0.0,True
+D-H3,hold,2038,NY owner income including per-person pension exclusion,1688.9105700673217,1688.9105700673217,0.0,True
+D-H3,hold,2039,NY owner income including per-person pension exclusion,1852.3683838318893,1852.3683838318893,0.0,True
+D-H3,hold,2040,NY owner income including per-person pension exclusion,2023.53780863679,2023.53780863679,0.0,True
+D-H3,hold,2041,NY owner income including per-person pension exclusion,3928.9233680752354,3928.9233680752354,0.0,True
+D-H3,hold,2042,NY owner income including per-person pension exclusion,4184.88759438082,4184.88759438082,0.0,True
+D-H3,hold,2043,NY owner income including per-person pension exclusion,4452.647355124303,4452.647355124303,0.0,True
+D-H3,hold,2044,NY owner income including per-person pension exclusion,4677.200038695606,4677.200038695606,0.0,True
+D-H3,hold,2045,NY owner income including per-person pension exclusion,4963.4316746644145,4963.4316746644145,0.0,True
+D-H3,hold,2046,NY owner income including per-person pension exclusion,5193.401903361444,5193.401903361444,0.0,True
+D-H3,hold,2046,NY D below projected estate exclusion,0.0,0.0,0.0,True
+D-H3,hold,2056,Saved terminal real wealth,3755573.347935444,3755573.347935444,0.0,True
+D-H3,convert,2026,NY owner income including per-person pension exclusion,137.98917528741163,137.98917528741163,0.0,True
+D-H3,convert,2027,NY owner income including per-person pension exclusion,5151.7843773673685,5151.7843773673685,0.0,True
+D-H3,convert,2028,NY owner income including per-person pension exclusion,5311.219461781341,5311.219461781341,0.0,True
+D-H3,convert,2029,NY owner income including per-person pension exclusion,4508.098163399984,4508.098163399984,0.0,True
+D-H3,convert,2030,NY owner income including per-person pension exclusion,4687.975674667407,4687.975674667407,0.0,True
+D-H3,convert,2031,NY owner income including per-person pension exclusion,4898.084589398251,4898.084589398251,0.0,True
+D-H3,convert,2032,NY owner income including per-person pension exclusion,5127.016428644422,5127.016428644422,0.0,True
+D-H3,convert,2033,NY owner income including per-person pension exclusion,5387.856280652141,5387.856280652141,0.0,True
+D-H3,convert,2034,NY owner income including per-person pension exclusion,5690.20756685441,5690.20756685441,0.0,True
+D-H3,convert,2035,NY owner income including per-person pension exclusion,6061.886128277868,6061.886128277868,0.0,True
+D-H3,convert,2036,NY owner income including per-person pension exclusion,6479.768381216197,6479.768381216197,0.0,True
+D-H3,convert,2037,NY owner income including per-person pension exclusion,6976.194872165171,6976.194872165171,0.0,True
+D-H3,convert,2038,NY owner income including per-person pension exclusion,7539.939489945419,7539.939489945419,0.0,True
+D-H3,convert,2039,NY owner income including per-person pension exclusion,8209.203820729594,8209.203820729594,0.0,True
+D-H3,convert,2040,NY owner income including per-person pension exclusion,8988.59337306125,8988.59337306125,0.0,True
+D-H3,convert,2041,NY owner income including per-person pension exclusion,1178.393982083426,1178.393982083426,0.0,True
+D-H3,convert,2042,NY owner income including per-person pension exclusion,1376.060899582295,1376.060899582295,0.0,True
+D-H3,convert,2043,NY owner income including per-person pension exclusion,1572.3934606718192,1572.3934606718192,0.0,True
+D-H3,convert,2044,NY owner income including per-person pension exclusion,1769.9785748824909,1769.9785748824909,0.0,True
+D-H3,convert,2045,NY owner income including per-person pension exclusion,6867.238596461001,6867.238596461001,0.0,True
+D-H3,convert,2046,NY owner income including per-person pension exclusion,4381.926651015418,4381.926651015418,0.0,True
+D-H3,convert,2046,NY D below projected estate exclusion,0.0,0.0,0.0,True
+D-H3,convert,2056,Saved terminal real wealth,4257103.191634511,4257103.191634511,0.0,True
+D-H3,gift,2026,NY owner income including per-person pension exclusion,2177.988098458209,2177.988098458209,0.0,True
+D-H3,gift,2027,NY owner income including per-person pension exclusion,3792.776618676741,3792.776618676741,0.0,True
+D-H3,gift,2028,NY owner income including per-person pension exclusion,3860.397001370661,3860.397001370661,0.0,True
+D-H3,gift,2029,NY owner income including per-person pension exclusion,4104.8696166074205,4104.8696166074205,0.0,True
+D-H3,gift,2030,NY owner income including per-person pension exclusion,4176.039037064649,4176.039037064649,0.0,True
+D-H3,gift,2031,NY owner income including per-person pension exclusion,4239.211749543163,4239.211749543163,0.0,True
+D-H3,gift,2032,NY owner income including per-person pension exclusion,4306.844071984899,4306.844071984899,0.0,True
+D-H3,gift,2033,NY owner income including per-person pension exclusion,4371.636677074935,4371.636677074935,0.0,True
+D-H3,gift,2034,NY owner income including per-person pension exclusion,4435.839880181721,4435.839880181721,0.0,True
+D-H3,gift,2035,NY owner income including per-person pension exclusion,4492.6717588357105,4492.6717588357105,0.0,True
+D-H3,gift,2036,NY owner income including per-person pension exclusion,4552.308429834197,4552.308429834197,0.0,True
+D-H3,gift,2037,NY owner income including per-person pension exclusion,4602.986917420619,4602.986917420619,0.0,True
+D-H3,gift,2038,NY owner income including per-person pension exclusion,4656.295913338849,4656.295913338849,0.0,True
+D-H3,gift,2039,NY owner income including per-person pension exclusion,4700.144693431414,4700.144693431414,0.0,True
+D-H3,gift,2040,NY owner income including per-person pension exclusion,4740.891670488963,4740.891670488963,0.0,True
+D-H3,gift,2041,NY owner income including per-person pension exclusion,4006.8108213453966,4006.8108213453966,0.0,True
+D-H3,gift,2042,NY owner income including per-person pension exclusion,4177.477021536512,4177.477021536512,0.0,True
+D-H3,gift,2043,NY owner income including per-person pension exclusion,4344.592549578233,4344.592549578233,0.0,True
+D-H3,gift,2044,NY owner income including per-person pension exclusion,4283.069466416456,4283.069466416456,0.0,True
+D-H3,gift,2045,NY owner income including per-person pension exclusion,3582.8940129666466,3582.8940129666466,0.0,True
+D-H3,gift,2046,NY owner income including per-person pension exclusion,3063.159949114085,3063.159949114085,0.0,True
+D-H3,gift,2046,NY D below projected estate exclusion,0.0,0.0,0.0,True
+D-H3,gift,2056,Saved terminal real wealth,3784023.6885966356,3784023.6885966356,0.0,True
