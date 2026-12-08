@@ -1,5 +1,9 @@
 # Roth strategy model — Household A checkpoint
 
+## Checkpoint 2 extension (December 8, 2026)
+
+The twelve-case research extension uses `engine_extended.py` and `tax_extended.py`; the historical Household A engine remains separate. See [checkpoint 2 report](reports/checkpoint2/Checkpoint2_Report.html), [winner/runner-up table](reports/checkpoint2/winner_runner_up.csv), and [assumptions](docs/extension_assumptions.md). The report folder includes `restore_checkpoint2.py`: run `python3 reports/checkpoint2/restore_checkpoint2.py --destination . --overwrite` from the repository root to restore the 36 saved ledgers and complete review evidence. See the report-folder README before replacing differing files. Run `python scripts/run_twelve_cases.py` to regenerate them, then `python scripts/prepare_checkpoint2.py` and `python scripts/checkpoint2_sensitivity.py`. This snapshot passes 141 tests and 621 selected independent formula checks, not a complete tax audit. Older A-only coverage statements below describe the historical checkpoint.
+
 ## Local employer-baseline review (December 4, 2026)
 
 The November 24 employer email selects RMD-only Hold as the primary baseline;
