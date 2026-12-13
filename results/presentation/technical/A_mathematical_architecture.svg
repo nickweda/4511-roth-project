@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#536b7c"/></marker></defs>
+<rect width="1600" height="900" fill="white"/>
+<text x="40" y="28" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" font-weight="bold" fill="#153654">
+<tspan x="40" y="59.16">A  |  Mathematical optimization architecture</tspan>
+</text>
+<text x="40" y="89" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="normal" fill="#536b7c">
+<tspan x="40" y="107.86">Simulation-defined policy optimization: maximize wealth over tested feasible policies</tspan>
+</text>
+<rect id="inputs" x="40" y="155" width="480" height="285" rx="12" fill="#f3f5f8" stroke="#93a5b5" stroke-width="2"/>
+<text x="58" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="58" y="190.86">Parameters θ</tspan>
+</text>
+<text x="58" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#25445b">
+<tspan x="58" y="235.4">Tᵢ, R, C, B, P: balances and basis</tspan>
+<tspan x="58" y="261.4">SS benefits, heir income, spending S₀</tspan>
+<tspan x="58" y="287.4">Birth years; fixed death ages; states</tspan>
+<tspan x="58" y="313.4">r = 6%; π = 2.5%; fₜ = 1.025^(t−2026)</tspan>
+<tspan x="58" y="339.4">Income, gift and estate tax parameters</tspan>
+<tspan x="58" y="365.4">Person / Household / Heirs / Scope</tspan>
+</text>
+<rect id="controls" x="560" y="155" width="480" height="285" rx="12" fill="#e9f5f2" stroke="#278078" stroke-width="2"/>
+<text x="578" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="578" y="190.86">Policy controls p</tspan>
+</text>
+<text x="578" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#25445b">
+<tspan x="578" y="235.4">Convert: bracket target bₜ → amount cₜ</tspan>
+<tspan x="578" y="261.4">Gift: fraction q + cap flag → gift gₜ</tspan>
+<tspan x="578" y="287.4">Heirs: even or RMD-then-lump pattern</tspan>
+<tspan x="578" y="313.4">Annual bₜ refined; q fixed across years</tspan>
+<tspan x="578" y="339.4">Funding order fixed: taxable → IRA → Roth</tspan>
+<tspan x="578" y="365.4">No free annual heir-withdrawal search</tspan>
+</text>
+<rect id="sim" x="1080" y="155" width="480" height="285" rx="12" fill="#edf4fc" stroke="#47719a" stroke-width="2"/>
+<text x="1098" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="1098" y="190.86">State trajectory • simulate(θ, p)</tspan>
+</text>
+<text x="1098" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#25445b">
+<tspan x="1098" y="235.4">xₜ = (Tᵢ, R, C, B, P, G, GB)ₜ</tspan>
+<tspan x="1098" y="261.4">Also: gifts, DSUE, tax/MAGI history, IRD</tspan>
+<tspan x="1098" y="287.4">Filing status and phase follow death dates</tspan>
+<tspan x="1098" y="313.4">Growth → transactions → taxes → death</tspan>
+<tspan x="1098" y="339.4">xₜ = Fₜ(xₜ₋₁, p; θ)</tspan>
+<tspan x="1098" y="365.4">Fₜ includes scalar tax-funding roots</tspan>
+</text>
+<rect id="feasible" x="40" y="510" width="480" height="285" rx="12" fill="#edf4fc" stroke="#47719a" stroke-width="2"/>
+<text x="58" y="527" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="58" y="545.86">Simulator feasibility</tspan>
+</text>
+<text x="58" y="574" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#25445b">
+<tspan x="58" y="590.4">RMDs taken before conversions</tspan>
+<tspan x="58" y="616.4">Spending + tax obligations fully funded</tspan>
+<tspan x="58" y="642.4">Account/basis checks ≥ −$0.02 tolerance</tspan>
+<tspan x="58" y="668.4">Hold: no extra owner IRA withdrawals</tspan>
+<tspan x="58" y="694.4">Inherited T and R empty by year 10</tspan>
+<tspan x="58" y="720.4">Reject unsupported estate funding/taxes</tspan>
+</text>
+<rect id="search" x="560" y="510" width="480" height="285" rx="12" fill="#e9f5f2" stroke="#278078" stroke-width="2"/>
+<text x="578" y="527" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="578" y="545.86">Best tested policy</tspan>
+</text>
+<text x="578" y="574" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#25445b">
+<tspan x="578" y="590.4">p* = argmax J(p), p ∈ tested feasible set</tspan>
+<tspan x="578" y="616.4">46 initial candidates + annual bₜ sweep</tspan>
+<tspan x="578" y="642.4">Search each strategy; compare 3 leaders</tspan>
+<tspan x="578" y="668.4">Simulator returns Result(policy, annual,</tspan>
+<tspan x="578" y="694.4">nominal, real); reject infeasible policies</tspan>
+<tspan x="578" y="720.4">No LP, dynamic program or MIP here</tspan>
+</text>
+<rect id="objective" x="1080" y="510" width="480" height="285" rx="12" fill="#f3f5f8" stroke="#93a5b5" stroke-width="2"/>
+<text x="1098" y="527" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="1098" y="545.86">After-tax terminal objective</tspan>
+</text>
+<text x="1098" y="574" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#25445b">
+<tspan x="1098" y="590.4">H = final owner death year + 10</tspan>
+<tspan x="1098" y="616.4">J(p) = (G_H+C_H+P_H) / 1.025^(H−2025)</tspan>
+<tspan x="1098" y="642.4">At H: T_H = R_H = 0; C_H = P_H = 0</tspan>
+<tspan x="1098" y="668.4">J(p) = G_H / 1.025^(H−2025)</tspan>
+<tspan x="1098" y="694.4">Full taxable sale; incremental taxes paid</tspan>
+<tspan x="1098" y="720.4">G aggregates wealth of both equal heirs</tspan>
+</text>
+<polyline points="520,295 560,295" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="1040,295 1080,295" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="1320,440 1320,510" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="1080,650 1040,650" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="520,650 560,650" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="1100,440 1100,475 280,475 280,510" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<text x="675" y="450" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b7c">
+<tspan x="675" y="466.4">Feasibility</tspan>
+</text>
+<polyline points="800,510 800,440" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<text x="820" y="471" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b7c">
+<tspan x="820" y="487.4">Next policy</tspan>
+</text>
+<text x="40" y="863" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" fill="#536b7c">
+<tspan x="40" y="878.58">Sources: scope_v2.load_workbook_scope; engine_extended.simulate / _settle; run_twelve_cases.run. Not the historical V1 formulation.</tspan>
+</text>
+</svg>

@@ -1,0 +1,131 @@
+{
+  "src/rothopt/optimize.py": {
+    "Solution": 10,
+    "Solution.wealth": 15,
+    "optimize": 19
+  },
+  "src/rothopt/tax.py": {
+    "tax_lines": 5,
+    "income_tax": 27,
+    "incremental_tax": 34,
+    "bracket_room": 40
+  },
+  "src/rothopt/tax_v2.py": {
+    "progressive": 16,
+    "rmd_age": 24,
+    "after_rbd": 30,
+    "inherited_minimum": 35,
+    "Taxes": 47,
+    "Taxes.__post_init__": 55,
+    "Taxes.factor": 61,
+    "Taxes.deduction": 64,
+    "Taxes.federal": 73,
+    "Taxes.state": 91,
+    "Taxes.ny_heir": 102,
+    "Taxes.income": 122,
+    "Taxes.irmaa": 126,
+    "Taxes.ma_estate": 136,
+    "Taxes.estate": 149
+  },
+  "src/rothopt/search_household_a.py": {
+    "broaden": 13
+  },
+  "src/rothopt/validation_v2.py": {
+    "validate_checkpoint": 7
+  },
+  "src/rothopt/__init__.py": {},
+  "src/rothopt/audit_household_a.py": {
+    "slice_tax": 18,
+    "reference_federal": 24,
+    "reference_ny": 41,
+    "reference_irmaa": 63,
+    "reference_ma_estate": 72,
+    "audit": 87
+  },
+  "src/rothopt/model.py": {
+    "Scenario": 15,
+    "Scenario.owner_years": 35,
+    "Scenario.years": 39,
+    "Scenario.value": 42,
+    "Scenario.validate": 46,
+    "load_scenario": 96,
+    "owner_divisor": 106,
+    "checked_divisor": 111,
+    "inherited_divisor": 118,
+    "tax_context": 126,
+    "simulate": 134,
+    "terminal_wealth": 180
+  },
+  "src/rothopt/scope_v2.py": {
+    "Person": 13,
+    "Person.death_year": 21,
+    "Household": 25,
+    "Household.death_year": 38,
+    "Heirs": 42,
+    "Scope": 51,
+    "load_workbook_scope": 59
+  },
+  "src/rothopt/engine_extended.py": {
+    "FundingError": 9,
+    "Policy": 13,
+    "Policy.label": 27,
+    "Result": 34,
+    "_settle": 41,
+    "simulate": 82,
+    "compare": 362
+  },
+  "src/rothopt/benchmarks.py": {
+    "benchmark": 8
+  },
+  "src/rothopt/engine_v2.py": {
+    "FundingError": 8,
+    "Policy": 12,
+    "Policy.label": 26,
+    "Result": 33,
+    "_settle": 40,
+    "simulate": 81,
+    "compare": 341
+  },
+  "src/rothopt/tax_extended.py": {
+    "ExtendedTaxes": 6,
+    "ExtendedTaxes.deduction": 8,
+    "ExtendedTaxes.state": 15,
+    "ExtendedTaxes.ny_estate": 31,
+    "ExtendedTaxes.estate": 40
+  },
+  "src/rothopt/validation.py": {
+    "sliced_income_tax": 5,
+    "audit_ledger": 17
+  },
+  "scripts/review_household_a.py": {
+    "main": 21
+  },
+  "scripts/run_sensitivity.py": {
+    "main": 10
+  },
+  "scripts/checkpoint2_sensitivity.py": {
+    "run": 9
+  },
+  "scripts/build_registry.py": {
+    "build": 53
+  },
+  "scripts/validate_v1.py": {
+    "main": 16
+  },
+  "scripts/run_twelve_cases.py": {
+    "run": 10
+  },
+  "scripts/run_example.py": {
+    "main": 16
+  },
+  "scripts/prepare_checkpoint2.py": {
+    "marginal": 10,
+    "ma_death": 14,
+    "ny_income": 20,
+    "run": 40
+  },
+  "scripts/checkpoint_v2.py": {
+    "serial": 18,
+    "main": 23
+  }
+}

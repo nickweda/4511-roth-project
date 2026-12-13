@@ -1,0 +1,238 @@
+{
+  "passed": true,
+  "model_or_search_rerun": false,
+  "archive_read_in_memory_only": true,
+  "saved_ledger_formula_checks": [
+    {
+      "case": "A-H1",
+      "strategy": "hold",
+      "years": 39,
+      "passed": true
+    },
+    {
+      "case": "A-H1",
+      "strategy": "convert",
+      "years": 39,
+      "passed": true
+    },
+    {
+      "case": "A-H1",
+      "strategy": "gift",
+      "years": 39,
+      "passed": true
+    },
+    {
+      "case": "A-H2",
+      "strategy": "hold",
+      "years": 39,
+      "passed": true
+    },
+    {
+      "case": "A-H2",
+      "strategy": "convert",
+      "years": 39,
+      "passed": true
+    },
+    {
+      "case": "A-H2",
+      "strategy": "gift",
+      "years": 39,
+      "passed": true
+    },
+    {
+      "case": "A-H3",
+      "strategy": "hold",
+      "years": 39,
+      "passed": true
+    },
+    {
+      "case": "A-H3",
+      "strategy": "convert",
+      "years": 39,
+      "passed": true
+    },
+    {
+      "case": "A-H3",
+      "strategy": "gift",
+      "years": 39,
+      "passed": true
+    },
+    {
+      "case": "B-H1",
+      "strategy": "hold",
+      "years": 34,
+      "passed": true
+    },
+    {
+      "case": "B-H1",
+      "strategy": "convert",
+      "years": 34,
+      "passed": true
+    },
+    {
+      "case": "B-H1",
+      "strategy": "gift",
+      "years": 34,
+      "passed": true
+    },
+    {
+      "case": "B-H2",
+      "strategy": "hold",
+      "years": 34,
+      "passed": true
+    },
+    {
+      "case": "B-H2",
+      "strategy": "convert",
+      "years": 34,
+      "passed": true
+    },
+    {
+      "case": "B-H2",
+      "strategy": "gift",
+      "years": 34,
+      "passed": true
+    },
+    {
+      "case": "B-H3",
+      "strategy": "hold",
+      "years": 34,
+      "passed": true
+    },
+    {
+      "case": "B-H3",
+      "strategy": "convert",
+      "years": 34,
+      "passed": true
+    },
+    {
+      "case": "B-H3",
+      "strategy": "gift",
+      "years": 34,
+      "passed": true
+    },
+    {
+      "case": "C-H1",
+      "strategy": "hold",
+      "years": 26,
+      "passed": true
+    },
+    {
+      "case": "C-H1",
+      "strategy": "convert",
+      "years": 26,
+      "passed": true
+    },
+    {
+      "case": "C-H1",
+      "strategy": "gift",
+      "years": 26,
+      "passed": true
+    },
+    {
+      "case": "C-H2",
+      "strategy": "hold",
+      "years": 26,
+      "passed": true
+    },
+    {
+      "case": "C-H2",
+      "strategy": "convert",
+      "years": 26,
+      "passed": true
+    },
+    {
+      "case": "C-H2",
+      "strategy": "gift",
+      "years": 26,
+      "passed": true
+    },
+    {
+      "case": "C-H3",
+      "strategy": "hold",
+      "years": 26,
+      "passed": true
+    },
+    {
+      "case": "C-H3",
+      "strategy": "convert",
+      "years": 26,
+      "passed": true
+    },
+    {
+      "case": "C-H3",
+      "strategy": "gift",
+      "years": 26,
+      "passed": true
+    },
+    {
+      "case": "D-H1",
+      "strategy": "hold",
+      "years": 31,
+      "passed": true
+    },
+    {
+      "case": "D-H1",
+      "strategy": "convert",
+      "years": 31,
+      "passed": true
+    },
+    {
+      "case": "D-H1",
+      "strategy": "gift",
+      "years": 31,
+      "passed": true
+    },
+    {
+      "case": "D-H2",
+      "strategy": "hold",
+      "years": 31,
+      "passed": true
+    },
+    {
+      "case": "D-H2",
+      "strategy": "convert",
+      "years": 31,
+      "passed": true
+    },
+    {
+      "case": "D-H2",
+      "strategy": "gift",
+      "years": 31,
+      "passed": true
+    },
+    {
+      "case": "D-H3",
+      "strategy": "hold",
+      "years": 31,
+      "passed": true
+    },
+    {
+      "case": "D-H3",
+      "strategy": "convert",
+      "years": 31,
+      "passed": true
+    },
+    {
+      "case": "D-H3",
+      "strategy": "gift",
+      "years": 31,
+      "passed": true
+    }
+  ],
+  "initial_candidates_per_case": 46,
+  "pptx_slides": 4,
+  "native_shapes_per_slide": [
+    32,
+    29,
+    30,
+    32
+  ],
+  "raster_images_in_pptx": 0,
+  "editable_svgs": 4,
+  "png_dimensions": [
+    3840,
+    2160
+  ],
+  "validation_scope": "Saved-result accounting/policy equations, structural algorithm literals and presentation structure; not a tax audit or search optimality proof."
+}

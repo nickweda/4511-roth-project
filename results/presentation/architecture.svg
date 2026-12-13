@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1382.4pt" height="777.6pt" viewBox="0 0 1382.4 777.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-12T09:10:16.350643</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 777.6 
+L 1382.4 777.6 
+L 1382.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 56.16 180 
+L 325.44 180 
+Q 338.4 180 338.4 192.96 
+L 338.4 620.64 
+Q 338.4 633.6 325.44 633.6 
+L 56.16 633.6 
+Q 43.2 633.6 43.2 620.64 
+L 43.2 192.96 
+Q 43.2 180 56.16 180 
+z
+" clip-path="url(#pa132862a0c)" style="fill: #f3f6fa; stroke: #a5b6c6; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 394.56 180 
+L 937.44 180 
+Q 950.4 180 950.4 192.96 
+L 950.4 383.04 
+Q 950.4 396 937.44 396 
+L 394.56 396 
+Q 381.6 396 381.6 383.04 
+L 381.6 192.96 
+Q 381.6 180 394.56 180 
+z
+" clip-path="url(#pa132862a0c)" style="fill: #eef4fb; stroke: #4c7197; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 394.56 482.4 
+L 937.44 482.4 
+Q 950.4 482.4 950.4 495.36 
+L 950.4 656.64 
+Q 950.4 669.6 937.44 669.6 
+L 394.56 669.6 
+Q 381.6 669.6 381.6 656.64 
+L 381.6 495.36 
+Q 381.6 482.4 394.56 482.4 
+z
+" clip-path="url(#pa132862a0c)" style="fill: #eaf5f3; stroke: #278078; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 1020.96 180 
+L 1326.24 180 
+Q 1339.2 180 1339.2 192.96 
+L 1339.2 383.04 
+Q 1339.2 396 1326.24 396 
+L 1020.96 396 
+Q 1008 396 1008 383.04 
+L 1008 192.96 
+Q 1008 180 1020.96 180 
+z
+" clip-path="url(#pa132862a0c)" style="fill: #eef4fb; stroke: #4c7197; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 1020.96 482.4 
+L 1326.24 482.4 
+Q 1339.2 482.4 1339.2 495.36 
+L 1339.2 656.64 
+Q 1339.2 669.6 1326.24 669.6 
+L 1020.96 669.6 
+Q 1008 669.6 1008 656.64 
+L 1008 495.36 
+Q 1008 482.4 1020.96 482.4 
+z
+" clip-path="url(#pa132862a0c)" style="fill: #f3f6fa; stroke: #4c7197; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 340.40127 284.4 
+Q 360.001093 284.4 377.364848 284.4 
+" clip-path="url(#pa132862a0c)" style="fill: none; stroke: #536b7c; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 370.564848 281 
+L 377.364848 284.4 
+L 370.564848 287.8 
+z
+" clip-path="url(#pa132862a0c)" style="fill: #536b7c; stroke: #536b7c; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 340.40127 590.4 
+Q 360.001093 590.4 377.364848 590.4 
+" clip-path="url(#pa132862a0c)" style="fill: none; stroke: #536b7c; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 370.564848 587 
+L 377.364848 590.4 
+L 370.564848 593.8 
+z
+" clip-path="url(#pa132862a0c)" style="fill: #536b7c; stroke: #536b7c; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 475.2 480.39873 
+Q 475.2 439.200003 475.2 400.237344 
+" clip-path="url(#pa132862a0c)" style="fill: none; stroke: #278078; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 471.8 407.037344 
+L 475.2 400.237344 
+L 478.6 407.037344 
+z
+" clip-path="url(#pa132862a0c)" style="fill: #278078; stroke: #278078; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 806.4 398.00127 
+Q 806.4 439.199997 806.4 478.162656 
+" clip-path="url(#pa132862a0c)" style="fill: none; stroke: #536b7c; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 809.8 471.362656 
+L 806.4 478.162656 
+L 803 471.362656 
+z
+" clip-path="url(#pa132862a0c)" style="fill: #536b7c; stroke: #536b7c; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 1173.6 422.799609 
+Q 1173.6 410.399229 1173.6 400.234916 
+" clip-path="url(#pa132862a0c)" style="fill: none; stroke: #278078; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 1170.2 407.034916 
+L 1173.6 400.234916 
+L 1177 407.034916 
+z
+" clip-path="url(#pa132862a0c)" style="fill: #278078; stroke: #278078; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 1267.2 398.00127 
+Q 1267.2 439.199997 1267.2 478.162656 
+" clip-path="url(#pa132862a0c)" style="fill: none; stroke: #536b7c; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 1270.6 471.362656 
+L 1267.2 478.162656 
+L 1263.8 471.362656 
+z
+" clip-path="url(#pa132862a0c)" style="fill: #536b7c; stroke: #536b7c; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 43.2 136.8 
+L 69.12 136.8 
+" clip-path="url(#pa132862a0c)" style="fill: none; stroke: #a5b6c6; stroke-width: 7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 345.6 136.8 
+L 371.52 136.8 
+" clip-path="url(#pa132862a0c)" style="fill: none; stroke: #4c7197; stroke-width: 7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 763.2 136.8 
+L 789.12 136.8 
+" clip-path="url(#pa132862a0c)" style="fill: none; stroke: #278078; stroke-width: 7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 950.4 568.8 
+L 977.76 568.8 
+" clip-path="url(#pa132862a0c)" style="fill: none; stroke: #278078; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 977.76 568.8 
+L 977.76 424.8 
+" clip-path="url(#pa132862a0c)" style="fill: none; stroke: #278078; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 977.76 424.8 
+L 1173.6 424.8 
+" clip-path="url(#pa132862a0c)" style="fill: none; stroke: #278078; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 34.56px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #153654" x="43.2" y="65.1294" transform="rotate(-0 43.2 65.1294)">From family finances to an inheritance strategy</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 20.88px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b7c" x="43.2" y="100.970888" transform="rotate(-0 43.2 100.970888)">Roth conversion, withdrawal sequencing &amp; lifetime gifting  |  12 completed base cases</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b7c" x="80.64" y="143.2746" transform="rotate(-0 80.64 143.2746)">INPUTS / OUTPUTS</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b7c" x="383.04" y="143.95365" transform="rotate(-0 383.04 143.95365)">FINANCIAL CALCULATIONS</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b7c" x="800.64" y="143.2746" transform="rotate(-0 800.64 143.2746)">POLICY DECISIONS / SEARCH</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 25.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #153654" x="61.92" y="221.243625" transform="rotate(-0 61.92 221.243625)">1  Model Inputs</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 20.88px; font-family: 'DejaVu Sans'; fill: #25445b" transform="translate(61.92 266.678325)">4 households ×</text>
+    <text style="font-size: 20.88px; font-family: 'DejaVu Sans'; fill: #25445b" transform="translate(61.92 292.843575)">3 heir profiles (12 cases)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 20.88px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="61.92" y="337.613119" transform="rotate(-0 61.92 337.613119)">Balances, basis &amp; income</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 20.88px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="61.92" y="387.775575" transform="rotate(-0 61.92 387.775575)">Ages, deaths &amp; spending</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 20.88px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="61.92" y="440.918325" transform="rotate(-0 61.92 440.918325)">Federal &amp; state tax rules</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 20.88px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="61.92" y="490.973119" transform="rotate(-0 61.92 490.973119)">6% return; 2.5% inflation</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 20.88px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="61.92" y="541.135575" transform="rotate(-0 61.92 541.135575)">Estate &amp; gift tax exposure</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b7c" x="61.92" y="600.316875" transform="rotate(-0 61.92 600.316875)">Fixed returns and death ages</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 25.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #153654" x="400.32" y="221.145188" transform="rotate(-0 400.32 221.145188)">2  Financial Simulation Engine</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 21.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="400.32" y="257.42025" transform="rotate(-0 400.32 257.42025)">Annual balances, growth &amp; funded spending</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 21.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="400.32" y="291.98025" transform="rotate(-0 400.32 291.98025)">RMDs, income taxes &amp; Medicare surcharges</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 21.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="400.32" y="326.54025" transform="rotate(-0 400.32 326.54025)">Spousal rollover &amp; estate transfers</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 21.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="400.32" y="361.10025" transform="rotate(-0 400.32 361.10025)">Heirs: 10-year IRA window; tax &amp; reinvestment</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 25.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #153654" x="400.32" y="523.545188" transform="rotate(-0 400.32 523.545188)">3  Optimization Engine</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="400.32" y="557.0109" transform="rotate(-0 400.32 557.0109)">Search conversion, gift &amp; heir withdrawal policies</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="400.32" y="590.1309" transform="rotate(-0 400.32 590.1309)">Finite policy grid + one annual conversion sweep</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="400.32" y="623.2509" transform="rotate(-0 400.32 623.2509)">Require funded spending, RMDs &amp; year-10 clearance</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="400.32" y="656.3709" transform="rotate(-0 400.32 656.3709)">Retain the best feasible tested policies</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 20.88px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #153654" x="1026.72" y="217.054013" transform="rotate(-0 1026.72 217.054013)">4  Strategy Comparison</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="1026.72" y="256.0509" transform="rotate(-0 1026.72 256.0509)">Hold (owner RMDs only)</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="1026.72" y="287.451675" transform="rotate(-0 1026.72 287.451675)">Roth conversions / Gifts</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="1026.72" y="318.4839" transform="rotate(-0 1026.72 318.4839)">After-tax terminal wealth</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="1026.72" y="348.7239" transform="rotate(-0 1026.72 348.7239)">Same date within each case</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="1026.72" y="377.0109" transform="rotate(-0 1026.72 377.0109)">2026 purchasing power</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 20.88px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #153654" x="1026.72" y="519.535575" transform="rotate(-0 1026.72 519.535575)">5  Final Outputs</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="1026.72" y="557.0109" transform="rotate(-0 1026.72 557.0109)">12 winners; $ / % gain vs Hold</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="1026.72" y="587.9709" transform="rotate(-0 1026.72 587.9709)">36 annual policy ledgers</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="1026.72" y="618.9309" transform="rotate(-0 1026.72 618.9309)">Sensitivity replays</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 20.16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #25445b" x="1026.72" y="651.8439" transform="rotate(-0 1026.72 651.8439)">Advisor framework*</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #278078" transform="translate(368.775 436.460625)">Candidate</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #278078" transform="translate(393.0075 459.016875)">policies</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #536b7c" transform="translate(821.52 436.460625)">Wealth &amp;</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #536b7c" transform="translate(821.52 459.016875)">feasibility</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #278078" x="982.8" y="419.6322" transform="rotate(-0 982.8 419.6322)">Best tested per strategy</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b7c" x="1282.32" y="437.831775" transform="rotate(-0 1282.32 437.831775)">Results</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b7c" x="43.2" y="718.396875" transform="rotate(-0 43.2 718.396875)">Best tested policies; no global optimum claimed. Sensitivities replay saved policies without reoptimization.</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b7c" x="43.2" y="749.3922" transform="rotate(-0 43.2 749.3922)">*Advisor framework is a presentation summary of existing results, not an automated model component.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa132862a0c">
+   <rect x="0" y="0" width="1382.4" height="777.6"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#536b7c"/></marker></defs>
+<rect width="1600" height="900" fill="white"/>
+<text x="40" y="28" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" font-weight="bold" fill="#153654">
+<tspan x="40" y="59.16">C  |  Finite grid + one annual conversion sweep</tspan>
+</text>
+<text x="40" y="89" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="normal" fill="#536b7c">
+<tspan x="40" y="107.86">Exact twelve-case runner • outer loop: four households × three heir profiles</tspan>
+</text>
+<rect id="grid" x="40" y="155" width="480" height="285" rx="12" fill="#e9f5f2" stroke="#278078" stroke-width="2"/>
+<text x="58" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="58" y="190.86">1  Generate 46 initial policies</tspan>
+</text>
+<text x="58" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#25445b">
+<tspan x="58" y="235.4">For pattern in {even, rmd_lump}:</tspan>
+<tspan x="58" y="261.4">  Hold: 1</tspan>
+<tspan x="58" y="287.4">  Convert: b ∈ {12,22,24,32}% → 4</tspan>
+<tspan x="58" y="313.4">  Gift: 2 cap flags × 9 fractions → 18</tspan>
+<tspan x="58" y="339.4">Total = 2 × (1 + 4 + 18) = 46</tspan>
+<tspan x="58" y="365.4">q ∈ {.0025,.005,.01,.025,.05,.1,.2,.5,1}</tspan>
+</text>
+<rect id="eval" x="560" y="155" width="480" height="285" rx="12" fill="#edf4fc" stroke="#47719a" stroke-width="2"/>
+<text x="578" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="578" y="190.86">2  Evaluate through simulation</tspan>
+</text>
+<text x="578" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#25445b">
+<tspan x="578" y="235.4">Hold sets hold_rmd_only = True</tspan>
+<tspan x="578" y="261.4">Each call builds a full annual ledger</tspan>
+<tspan x="578" y="287.4">FundingError / NotImplementedError:</tspan>
+<tspan x="578" y="313.4">  log rejected policy; return None</tspan>
+<tspan x="578" y="339.4">Feasible result: append to candidates</tspan>
+<tspan x="578" y="365.4">Other errors propagate; no silent repair</tspan>
+</text>
+<rect id="best" x="1080" y="155" width="480" height="285" rx="12" fill="#e9f5f2" stroke="#278078" stroke-width="2"/>
+<text x="1098" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="1098" y="190.86">3  Rank within each strategy</tspan>
+</text>
+<text x="1098" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#25445b">
+<tspan x="1098" y="235.4">best[s] = max(feasible candidates of s,</tspan>
+<tspan x="1098" y="261.4">                       key = Result.real)</tspan>
+<tspan x="1098" y="287.4">s ∈ {hold, convert, gift}</tspan>
+<tspan x="1098" y="313.4">current ← best[convert]</tspan>
+<tspan x="1098" y="339.4">targets ← [current.bracket] × N</tspan>
+<tspan x="1098" y="365.4">N = d − 2026 + 1 owner years</tspan>
+</text>
+<rect id="export" x="40" y="510" width="480" height="285" rx="12" fill="#f3f5f8" stroke="#93a5b5" stroke-width="2"/>
+<text x="58" y="527" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="58" y="545.86">6  Compare, export, next case</tspan>
+</text>
+<text x="58" y="574" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#25445b">
+<tspan x="58" y="590.4">best[convert] ← current</tspan>
+<tspan x="58" y="616.4">Winner = max wealth among 3 leaders</tspan>
+<tspan x="58" y="642.4">$ gain = J(strategy) − J(hold)</tspan>
+<tspan x="58" y="668.4">% gain = 100 × (J(strategy)/J(hold) − 1)</tspan>
+<tspan x="58" y="694.4">Save policies + 36 ledgers across 12 cases</tspan>
+<tspan x="58" y="720.4">B: 9 extra saved-policy no-IRD replays</tspan>
+</text>
+<rect id="accept" x="560" y="510" width="480" height="285" rx="12" fill="#e9f5f2" stroke="#278078" stroke-width="2"/>
+<text x="578" y="527" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="578" y="545.86">5  Accept strict improvements</tspan>
+</text>
+<text x="578" y="574" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#25445b">
+<tspan x="578" y="590.4">If feasible and trial.real &gt; current.real</tspan>
+<tspan x="578" y="616.4">                                      + $0.01:</tspan>
+<tspan x="578" y="642.4">  current ← trial; targets ← trial targets</tspan>
+<tspan x="578" y="668.4">Else retain incumbent unchanged</tspan>
+<tspan x="578" y="694.4">Continue b, then advance owner year i</tspan>
+<tspan x="578" y="720.4">No second sweep; no global certificate</tspan>
+</text>
+<rect id="sweep" x="1080" y="510" width="480" height="285" rx="12" fill="#e9f5f2" stroke="#278078" stroke-width="2"/>
+<text x="1098" y="527" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="1098" y="545.86">4  Annual conversion sweep</tspan>
+</text>
+<text x="1098" y="574" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#25445b">
+<tspan x="1098" y="590.4">For i = 0,…,N−1:</tspan>
+<tspan x="1098" y="616.4">  For b in {0,12,22,24,32}%:</tspan>
+<tspan x="1098" y="642.4">    skip if b == targets[i]</tspan>
+<tspan x="1098" y="668.4">    trial ← targets; trial[i] ← b</tspan>
+<tspan x="1098" y="694.4">    evaluate(replace(current.policy,</tspan>
+<tspan x="1098" y="720.4">                              targets = trial))</tspan>
+</text>
+<polyline points="520,295 560,295" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="1040,295 1080,295" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="1320,440 1320,510" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="1080,650 1040,650" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="560,650 520,650" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="800,795 800,825 1320,825 1320,795" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<text x="975" y="828" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b7c">
+<tspan x="975" y="844.4">Next b / i</tspan>
+</text>
+<text x="40" y="863" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" fill="#536b7c">
+<tspan x="40" y="878.58">4–5 trials/year → 46 + [4N,5N] main calls/case. SciPy brentq: scalar roots inside simulation only. No DP, MIP or SciPy search solver.</tspan>
+</text>
+</svg>

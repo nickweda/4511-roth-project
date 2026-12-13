@@ -1,0 +1,23 @@
+---
+config:
+  theme: base
+  themeVariables:
+    background: "#ffffff"
+    primaryTextColor: "#153654"
+    fontFamily: Arial
+---
+flowchart LR
+    open["1  Snapshot opening state → grow assets → branch by year<br/>Save opening Tᵢ, R, C, P, G. Grow Tᵢ, R, C, G by 1.06; P by 1.025; B and GB do not grow.<br/>Owner branch if t ≤ d (including death year); otherwise heir year k = t − d ∈ {1,…,10}."]:::gray
+    owner["2A  Owner / survivor branch<br/>Alive set → status, SS, Sₜ = S₀fₜ, lagged IRMAA<br/>RMDᵢ = opening Tᵢ / Uniform(ageᵢ); deduct first<br/>Generate cₜ or gₜ; allocate IRA removals pro rata<br/>_settle: solve taxable-sale / extra-IRA tax loops<br/>Tₜ = 1.06Tₜ₋₁ − RMD − cₜ − gₜ − eₜ<br/>Rₜ = 1.06Rₜ₋₁ + cₜ − Roth funding draw<br/>C ← C⁺ − s + z; B ← B − s(1−α) + z<br/>G ← G⁺ + gₜ; GB ← GB + gₜ"]:::blue
+    heir["2B  Heir branch • ten-year window<br/>Move grown C to G once in year 1; transfer B to GB<br/>Compute inherited minimum mₖ on opening T<br/>Choose wₖ; k = 10 forces w₁₀ = grown T<br/>Roth draw vₖ = 0 for k < 10; v₁₀ = grown R<br/>Compute IRMAA → IRD deduction → incremental tax<br/>Sell G if funding shortfall; sell all G at k = 10<br/>Tₜ = 1.06Tₜ₋₁ − wₖ; Rₜ = 1.06Rₜ₋₁ − vₖ<br/>G ← G − s + z; GB ← GB − s(1−α) + z"]:::blue
+    death["3A  After settlement: apply death-year events<br/>First death: rollover; half taxable gain step-up<br/>Final death: estate tax → IRD pool → liquidity check<br/>Then C ← C + P − estate tax; P = 0; B = C"]:::blue
+    ledger["4  Reconcile → append ledger → next year<br/>Check family conservation and nonnegative states<br/>Record balances, basis, flows, taxes and transfers<br/>Advance year; at H verify inherited T = R = 0"]:::gray
+    open -->|"t ≤ d"| owner
+    open -->|"t > d"| heir
+    owner --> death
+    heir --> ledger
+    death --> ledger
+    ledger --> open
+    classDef gray fill:#f3f5f8,stroke:#93a5b5,color:#153654,stroke-width:2px;
+    classDef blue fill:#edf4fc,stroke:#47719a,color:#153654,stroke-width:2px;
+    classDef teal fill:#e9f5f2,stroke:#278078,color:#153654,stroke-width:2px;

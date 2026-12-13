@@ -1,0 +1,28 @@
+{
+  "sources_sha256": {
+    "src/rothopt/engine_extended.py": "c974df987b41683aeab437d0b8d3f228f575569b704ac538b51344b263687e55",
+    "src/rothopt/tax_extended.py": "61f12c0ddbe7ebc4d1d595428c37b44b71e4e8624b705671784235abe09836c1",
+    "src/rothopt/tax_v2.py": "8919c6f22fb38a2cd917c19784d2bb892b7bb5af9399b07ca8c3e4ca01dc3468",
+    "src/rothopt/scope_v2.py": "239bdc6947b18663cff9ef091920ebaf8cad4fe1e5336938e3ccaa4d4f9292e4",
+    "scripts/run_twelve_cases.py": "13e1e372e91f9d8e54da66530116c140c7b4977d2fde96fed337b1eb90e00364",
+    "scripts/checkpoint2_sensitivity.py": "241031693feb296d8c731c8f64db9941a2ce957bf6a004bbb3497e31c7fb4a61",
+    "docs/model.md": "fac37d09af8b1524fae3e155e65a22a4e1d70b9116957261987d033a71fb75c3",
+    "docs/extension_assumptions.md": "2d1322a07f661999fcdcf98d970a98bf9a114d1ab988d9c44e519c7ded9c8f5c",
+    "reports/checkpoint2/comparison.csv": "7f0b46f30d131d4e6403bf7576e9ea76f2e9fe90e3662e17b937a3dc1a2d4f88",
+    "reports/checkpoint2/verification.json": "0b21467c68639413c747b62770445ea561b153a57db6e0c79b4eed5f1c4e5750",
+    "data/ProjectC_Scope_and_Sample_Data_v2.xlsx": "97fee645bbd89ce6bb7ea25144d5e7f25a48758469c701443b5183017c85eead"
+  },
+  "model_or_search_executed": false,
+  "slides": 4,
+  "png_dimensions": [
+    3840,
+    2160
+  ],
+  "text_fit_problems": {
+    "A_mathematical_architecture": [],
+    "B_annual_simulation": [],
+    "C_search_algorithm": [],
+    "D_tax_inheritance": []
+  },
+  "pptx_contains_raster_images": false
+}

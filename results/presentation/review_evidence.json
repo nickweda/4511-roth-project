@@ -1,0 +1,322 @@
+{
+  "prepared_date": "2026-12-12",
+  "scope": "Twelve-case checkpoint 2 extension",
+  "archive_sha256": "e9645e7f66d90afc78839ed55392009f3922e0b7382019b027e1a347049df5bc",
+  "archive_read_only": true,
+  "saved_comparison_matches_archive": true,
+  "workbook_checksum_matches_saved_controls": true,
+  "saved_ledger_checks": [
+    {
+      "case": "A-H1",
+      "strategy": "hold",
+      "annual_rows": 39,
+      "terminal_year": 2064,
+      "passed": true
+    },
+    {
+      "case": "A-H1",
+      "strategy": "convert",
+      "annual_rows": 39,
+      "terminal_year": 2064,
+      "passed": true
+    },
+    {
+      "case": "A-H1",
+      "strategy": "gift",
+      "annual_rows": 39,
+      "terminal_year": 2064,
+      "passed": true
+    },
+    {
+      "case": "A-H2",
+      "strategy": "hold",
+      "annual_rows": 39,
+      "terminal_year": 2064,
+      "passed": true
+    },
+    {
+      "case": "A-H2",
+      "strategy": "convert",
+      "annual_rows": 39,
+      "terminal_year": 2064,
+      "passed": true
+    },
+    {
+      "case": "A-H2",
+      "strategy": "gift",
+      "annual_rows": 39,
+      "terminal_year": 2064,
+      "passed": true
+    },
+    {
+      "case": "A-H3",
+      "strategy": "hold",
+      "annual_rows": 39,
+      "terminal_year": 2064,
+      "passed": true
+    },
+    {
+      "case": "A-H3",
+      "strategy": "convert",
+      "annual_rows": 39,
+      "terminal_year": 2064,
+      "passed": true
+    },
+    {
+      "case": "A-H3",
+      "strategy": "gift",
+      "annual_rows": 39,
+      "terminal_year": 2064,
+      "passed": true
+    },
+    {
+      "case": "B-H1",
+      "strategy": "hold",
+      "annual_rows": 34,
+      "terminal_year": 2059,
+      "passed": true
+    },
+    {
+      "case": "B-H1",
+      "strategy": "convert",
+      "annual_rows": 34,
+      "terminal_year": 2059,
+      "passed": true
+    },
+    {
+      "case": "B-H1",
+      "strategy": "gift",
+      "annual_rows": 34,
+      "terminal_year": 2059,
+      "passed": true
+    },
+    {
+      "case": "B-H2",
+      "strategy": "hold",
+      "annual_rows": 34,
+      "terminal_year": 2059,
+      "passed": true
+    },
+    {
+      "case": "B-H2",
+      "strategy": "convert",
+      "annual_rows": 34,
+      "terminal_year": 2059,
+      "passed": true
+    },
+    {
+      "case": "B-H2",
+      "strategy": "gift",
+      "annual_rows": 34,
+      "terminal_year": 2059,
+      "passed": true
+    },
+    {
+      "case": "B-H3",
+      "strategy": "hold",
+      "annual_rows": 34,
+      "terminal_year": 2059,
+      "passed": true
+    },
+    {
+      "case": "B-H3",
+      "strategy": "convert",
+      "annual_rows": 34,
+      "terminal_year": 2059,
+      "passed": true
+    },
+    {
+      "case": "B-H3",
+      "strategy": "gift",
+      "annual_rows": 34,
+      "terminal_year": 2059,
+      "passed": true
+    },
+    {
+      "case": "C-H1",
+      "strategy": "hold",
+      "annual_rows": 26,
+      "terminal_year": 2051,
+      "passed": true
+    },
+    {
+      "case": "C-H1",
+      "strategy": "convert",
+      "annual_rows": 26,
+      "terminal_year": 2051,
+      "passed": true
+    },
+    {
+      "case": "C-H1",
+      "strategy": "gift",
+      "annual_rows": 26,
+      "terminal_year": 2051,
+      "passed": true
+    },
+    {
+      "case": "C-H2",
+      "strategy": "hold",
+      "annual_rows": 26,
+      "terminal_year": 2051,
+      "passed": true
+    },
+    {
+      "case": "C-H2",
+      "strategy": "convert",
+      "annual_rows": 26,
+      "terminal_year": 2051,
+      "passed": true
+    },
+    {
+      "case": "C-H2",
+      "strategy": "gift",
+      "annual_rows": 26,
+      "terminal_year": 2051,
+      "passed": true
+    },
+    {
+      "case": "C-H3",
+      "strategy": "hold",
+      "annual_rows": 26,
+      "terminal_year": 2051,
+      "passed": true
+    },
+    {
+      "case": "C-H3",
+      "strategy": "convert",
+      "annual_rows": 26,
+      "terminal_year": 2051,
+      "passed": true
+    },
+    {
+      "case": "C-H3",
+      "strategy": "gift",
+      "annual_rows": 26,
+      "terminal_year": 2051,
+      "passed": true
+    },
+    {
+      "case": "D-H1",
+      "strategy": "hold",
+      "annual_rows": 31,
+      "terminal_year": 2056,
+      "passed": true
+    },
+    {
+      "case": "D-H1",
+      "strategy": "convert",
+      "annual_rows": 31,
+      "terminal_year": 2056,
+      "passed": true
+    },
+    {
+      "case": "D-H1",
+      "strategy": "gift",
+      "annual_rows": 31,
+      "terminal_year": 2056,
+      "passed": true
+    },
+    {
+      "case": "D-H2",
+      "strategy": "hold",
+      "annual_rows": 31,
+      "terminal_year": 2056,
+      "passed": true
+    },
+    {
+      "case": "D-H2",
+      "strategy": "convert",
+      "annual_rows": 31,
+      "terminal_year": 2056,
+      "passed": true
+    },
+    {
+      "case": "D-H2",
+      "strategy": "gift",
+      "annual_rows": 31,
+      "terminal_year": 2056,
+      "passed": true
+    },
+    {
+      "case": "D-H3",
+      "strategy": "hold",
+      "annual_rows": 31,
+      "terminal_year": 2056,
+      "passed": true
+    },
+    {
+      "case": "D-H3",
+      "strategy": "convert",
+      "annual_rows": 31,
+      "terminal_year": 2056,
+      "passed": true
+    },
+    {
+      "case": "D-H3",
+      "strategy": "gift",
+      "annual_rows": 31,
+      "terminal_year": 2056,
+      "passed": true
+    }
+  ],
+  "model_search_rerun": false,
+  "source_sha256": {
+    "README.md": "0446fda471b31ca1fa1fd7589bdec6fa8cac313d9097fcf970655a11ef41e202",
+    "config/example.json": "576ff18c9c6c632d5cf7c243542fc44bd9fbbd747d6a1d4ae5eaaffba067d0e9",
+    "config/ny_heir_tax_2026.json": "c4ab08d9ed83623c3b01b0e4a7dd161f9b2d85030c8b47d1c8808c076ff44951",
+    "config/rmd_tables.json": "5700a6b48263f0eb909fbb342a62184a59e2213994b8c5863e9e69e15fd1bd40",
+    "config/tax_2026.json": "0309e958082f0d4157d01c89707f53c54aa855d37117c8110820cabb258bec02",
+    "data/Columbia_Roth_Project_Model_Variables.xlsx": "dc0a03165bea751c3bca27289f25ebc4e357d58fd2a0571497c56f2c3520ce30",
+    "data/ProjectC_Scope_and_Sample_Data_v2.xlsx": "97fee645bbd89ce6bb7ea25144d5e7f25a48758469c701443b5183017c85eead",
+    "docs/extension_assumptions.md": "2d1322a07f661999fcdcf98d970a98bf9a114d1ab988d9c44e519c7ded9c8f5c",
+    "docs/gap_analysis.csv": "b0759e94cca4c84e82019d7210a27837dc199f7cfb025651a63f54748298f048",
+    "docs/gap_analysis.md": "8f306fde8331bec6be99fe9bb80d9261f7ce8aa0419ee1c82a4832b54d2a91a9",
+    "docs/model.md": "fac37d09af8b1524fae3e155e65a22a4e1d70b9116957261987d033a71fb75c3",
+    "docs/sources.md": "ede79a38a6fef732422804ebc4c8f390690ccfbec7ebfb1c31320cf39e90c6b7",
+    "docs/v1_audit.md": "af5e7bec293ce0dafe0bad9dfcf2bab89bae043037bd6de2538031bdaa40eb6a",
+    "docs/v1_readme.md": "97783adfa0e4ceff4bbda2f62f4dcb9c6a91e82c508751e9ff632598e58b0bd7",
+    "docs/v2_assumptions.csv": "7ee01f766f7622157ba515d8d54841b2a09c76ab4bc7d67ffc5f358f9a19bd98",
+    "docs/v2_checkpoint.md": "4e5c980797c02dbfd4244ab771cd21bf22f1eaf83bfb16446f78ca449a49c4a3",
+    "docs/v2_gap_analysis.md": "0df41022392d835230821f3dc621ff3a839a93da851a44564d946b771058498a",
+    "docs/v2_household_a_audit.md": "94abe2db679308acb75f090d509ea0b063e752ab925b2f9da25dcce9e2999d27",
+    "docs/v2_sources.md": "25c93eb74c134227d462caa3cd21a4b9a93dd79adeea8ba9d9416a6a68f680b2",
+    "reports/checkpoint2/Checkpoint2_Report.html": "07cb786874f44d40e3606397c1728e82469c3311ee0601be658c2fcc3836b3a5",
+    "reports/checkpoint2/comparison.csv": "7f0b46f30d131d4e6403bf7576e9ea76f2e9fe90e3662e17b937a3dc1a2d4f88",
+    "reports/checkpoint2/restore_checkpoint2.py": "2bf82eaf7dbefc4cf2421cef4c6b58ebd162a7a8b41f352c0b12af39fad2d7b5",
+    "reports/checkpoint2/same_controls_sensitivity.csv": "96c87f343fe639610c4d328811a2b02415bff29e3650e2d0ae056b1bfdd0d292",
+    "reports/checkpoint2/sensitivity_winners.csv": "aa6d0dbf2230345b35d3f01735a118b2a0af77dff330d58206f90e55bac5add9",
+    "reports/checkpoint2/targeted_tax_review.csv": "9e8c32122f4a55509ee5317b6a66130c213e2b6fd5cf88e627750be293db63fd",
+    "reports/checkpoint2/verification.json": "0b21467c68639413c747b62770445ea561b153a57db6e0c79b4eed5f1c4e5750",
+    "scripts/build_registry.py": "957d2f934d6b9c4ec4ff900569135ffb71e34ce4b1ed0db0ab9d48cf784d46e7",
+    "scripts/checkpoint2_sensitivity.py": "241031693feb296d8c731c8f64db9941a2ce957bf6a004bbb3497e31c7fb4a61",
+    "scripts/checkpoint_v2.py": "981e723ebf52c8c135bcbed9cfa8f15575146c160352a24114d510702382e366",
+    "scripts/prepare_checkpoint2.py": "f1c1c4cb76bab829cbd26f608fe1fe082a3c29b9a1aa726f89a3b04e21b2547b",
+    "scripts/review_household_a.py": "97be7b715f86733afb902e96de6a09c476a2964a5c4ac69a6eb8e2ae9f3a7130",
+    "scripts/run_example.py": "5fae857d09028ee86213a841dc8cdafe582df0ab3c43e6debadd122cc33c27e7",
+    "scripts/run_sensitivity.py": "fd82793e6d3473ef549c6dd3e09e6910a759f79c2d4a7e958f34e717ee219a06",
+    "scripts/run_twelve_cases.py": "13e1e372e91f9d8e54da66530116c140c7b4977d2fde96fed337b1eb90e00364",
+    "scripts/validate_v1.py": "bc7a950f5fc496773048e159c2eef225060920af532e7c6589957ebe28a81d19",
+    "src/rothopt/__init__.py": "8a8e01a4463cd97d230b3ac186c407510d4fda2cf24c76ec74885fa83316e977",
+    "src/rothopt/audit_household_a.py": "67e6346d0ceb93c6a6c4c7b386d0e680ca2db19c95a5468774bae9161ec20054",
+    "src/rothopt/benchmarks.py": "9b1101d98702a4169fafb9bb68300f636769d3426322c643da3dde72c004062e",
+    "src/rothopt/engine_extended.py": "c974df987b41683aeab437d0b8d3f228f575569b704ac538b51344b263687e55",
+    "src/rothopt/engine_v2.py": "668223df08f7993d2f117b8b5a9dfc6d423e921b9e9ad4cb19218bfe05689bf9",
+    "src/rothopt/model.py": "7d88af41d1ad8a76d75d6f1a3a285c3add10baa401bde00da6de3e461914b1cf",
+    "src/rothopt/optimize.py": "074423c80ffd1ae9aa1a1562811e9e69005dd302777663910b64f67dd486c5c1",
+    "src/rothopt/scope_v2.py": "239bdc6947b18663cff9ef091920ebaf8cad4fe1e5336938e3ccaa4d4f9292e4",
+    "src/rothopt/search_household_a.py": "b0d77e644e9e4d19162b14815e632c75abad965b3e4970ee0dd7031ce490ed1d",
+    "src/rothopt/tax.py": "99e7199578b8dce51d86044f94b5b9b2573a7c7c357ad977579aaa09ad9109c2",
+    "src/rothopt/tax_extended.py": "61f12c0ddbe7ebc4d1d595428c37b44b71e4e8624b705671784235abe09836c1",
+    "src/rothopt/tax_v2.py": "8919c6f22fb38a2cd917c19784d2bb892b7bb5af9399b07ca8c3e4ca01dc3468",
+    "src/rothopt/validation.py": "33346b5e4cab253d96b88165f93e7eccb43138b8f6f724ac2b49c24511c50343",
+    "src/rothopt/validation_v2.py": "b2449cd304ed0fd3342496e5de84c94625703bd5f085d34e4a3312db219659e3",
+    "tests/fixtures/rmd_reference_2025.json": "fb4bb37cfce625e612df2964d5e56126e4d325648414e264cd6ac99dfb80a529",
+    "tests/test_audit.py": "d52fe37b915b1ae00a12fe851257139b4ee05b1c39bfa9ffd8ef84b90409a209",
+    "tests/test_checkpoint2_review.py": "cd452b6983745e5bf3cf70d1c06ea77aca8af7cf8649bb452c2f001de472ed91",
+    "tests/test_extension.py": "1c21339a4daac2629da77bbb0cecf66acd55c1aa8cd5966d190d32870d81db98",
+    "tests/test_hold_rmd_only.py": "43d5cbd84b65a25651c97ec79ce67fc8ebd62692403f1bf45104be273d261416",
+    "tests/test_model.py": "216fbe38a2d25d707728a7b48732897000285ce51e4c94de05e8cc38c996099b",
+    "tests/test_v2.py": "0c0cc2baf7272211f4f46a81a9740c63a7fb21dfc11ae438fc327e7db635e971"
+  },
+  "limitations": "Presentation checks confirm saved-data consistency, not independent tax correctness or global optimality."
+}

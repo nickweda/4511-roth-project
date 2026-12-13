@@ -1,0 +1,36 @@
+---
+config:
+  theme: base
+  themeVariables:
+    background: '#ffffff'
+    primaryTextColor: '#153654'
+    lineColor: '#536b7c'
+    fontFamily: Arial
+    fontSize: 24px
+  flowchart:
+    htmlLabels: false
+    curve: linear
+---
+flowchart LR
+    I["1. Model Inputs<br/>4 households × 3 heir profiles<br/>Balances, basis, income & spending<br/>Owner/heir ages & fixed deaths<br/>Federal/state income & estate rules<br/>6% return; 2.5% inflation"]
+    S["2. Financial Simulation Engine<br/>Annual balances, growth & funded spending<br/>RMDs, income taxes & Medicare surcharges<br/>Spousal rollover & estate transfers<br/>Heirs: 10-year IRA window; tax & reinvestment"]
+    O["3. Optimization Engine<br/>Search conversion, gift & heir withdrawal policies<br/>Finite policy grid + one annual conversion sweep<br/>Require funded spending, RMDs & year-10 IRA clearance<br/>Retain the best feasible tested policies"]
+    C["4. Strategy Comparison<br/>Hold (owner RMDs only) / Convert / Gift<br/>Rank after-tax terminal wealth<br/>Same date within each case<br/>January 1, 2026 purchasing power"]
+    F["5. Final Outputs<br/>12 winners; dollar & percent gain vs Hold<br/>36 annual policy ledgers<br/>Saved-policy sensitivity replays<br/>Advisor framework* (presentation summary)"]
+    I --> S
+    I --> O
+    O -->|"Candidate policies"| S
+    S -->|"After-tax wealth & feasibility"| O
+    O -->|"Best tested policy per strategy"| C
+    C --> F
+    classDef inputs fill:#f3f6fa,stroke:#a5b6c6,color:#153654,stroke-width:2px;
+    classDef calculations fill:#eef4fb,stroke:#4c7197,color:#153654,stroke-width:2px;
+    classDef decisions fill:#eaf5f3,stroke:#278078,color:#153654,stroke-width:2px;
+    classDef outputs fill:#f3f6fa,stroke:#4c7197,color:#153654,stroke-width:2px;
+    class I inputs;
+    class S,C calculations;
+    class O decisions;
+    class F outputs;
+%% Best tested policies are not proven global optima. Sensitivities are not reoptimized.
+%% *Advisor framework is a new presentation synthesis, not an automated model component.
+%% Companion SVG/PNG uses a manual 16:9 layout of this same five-stage graph.

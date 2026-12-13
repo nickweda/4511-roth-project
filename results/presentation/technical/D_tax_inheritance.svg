@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#536b7c"/></marker></defs>
+<rect width="1600" height="900" fill="white"/>
+<text x="40" y="28" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" font-weight="bold" fill="#153654">
+<tspan x="40" y="59.16">D  |  Tax and inheritance mechanics</tspan>
+</text>
+<text x="40" y="89" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="normal" fill="#536b7c">
+<tspan x="40" y="107.86">Account identity matters: traditional IRA is pretax; qualified Roth is tax-free; taxable assets carry basis</tspan>
+</text>
+<rect id="original" x="40" y="155" width="350" height="245" rx="12" fill="#edf4fc" stroke="#47719a" stroke-width="2"/>
+<text x="58" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="58" y="190.86">Original owner(s)</tspan>
+</text>
+<text x="58" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="normal" fill="#25445b">
+<tspan x="58" y="236.22">MFJ; Single after first death</tspan>
+<tspan x="58" y="263.52">Household C starts Single</tspan>
+<tspan x="58" y="290.82">RMD → policy → funding</tspan>
+<tspan x="58" y="318.12">IRA ordinary income taxable</tspan>
+<tspan x="58" y="345.42">Convert: T → R</tspan>
+<tspan x="58" y="372.72">Gift: T → taxed cash → G</tspan>
+</text>
+<rect id="survivor" x="430" y="155" width="350" height="245" rx="12" fill="#edf4fc" stroke="#47719a" stroke-width="2"/>
+<text x="448" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="448" y="190.86">Spouse • if applicable</tspan>
+</text>
+<text x="448" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="normal" fill="#25445b">
+<tspan x="448" y="236.22">Death-year MFJ; then Single</tspan>
+<tspan x="448" y="263.52">Roll decedent T to survivor T</tspan>
+<tspan x="448" y="290.82">B ← B + (C − B)/2</tspan>
+<tspan x="448" y="318.12">Freeze federal DSUE</tspan>
+<tspan x="448" y="345.42">Keep larger SS benefit</tspan>
+</text>
+<rect id="heirs" x="820" y="155" width="350" height="245" rx="12" fill="#edf4fc" stroke="#47719a" stroke-width="2"/>
+<text x="838" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="838" y="190.86">Heirs • years 1–10</tspan>
+</text>
+<text x="838" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="normal" fill="#25445b">
+<tspan x="838" y="236.22">Two equal heirs; fixed status</tspan>
+<tspan x="838" y="263.52">T: post-RBD annual minima</tspan>
+<tspan x="838" y="290.82">Even or RMD/lump schedule</tspan>
+<tspan x="838" y="318.12">Roth: all out in year 10</tspan>
+<tspan x="838" y="345.42">G/GB: taxable assets + gifts</tspan>
+</text>
+<rect id="terminal" x="1210" y="155" width="350" height="245" rx="12" fill="#f3f5f8" stroke="#93a5b5" stroke-width="2"/>
+<text x="1228" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="1228" y="190.86">Terminal • d + 10</tspan>
+</text>
+<text x="1228" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="normal" fill="#25445b">
+<tspan x="1228" y="236.22">T and R fully distributed</tspan>
+<tspan x="1228" y="263.52">All G sold; gains realized</tspan>
+<tspan x="1228" y="290.82">Income tax + IRMAA settled</tspan>
+<tspan x="1228" y="318.12">J = G_H / 1.025^(H−2025)</tspan>
+<tspan x="1228" y="345.42">Combined heirs; same date</tspan>
+<tspan x="1228" y="372.72">within each case</tspan>
+</text>
+<rect id="estate" x="40" y="495" width="740" height="320" rx="12" fill="#edf4fc" stroke="#47719a" stroke-width="2"/>
+<text x="58" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="58" y="530.86">At final death • estate funding and §691(c)</tspan>
+</text>
+<text x="58" y="559" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="normal" fill="#25445b">
+<tspan x="58" y="577.04">Estate E = T + R + C + P; taxable gifts added to federal base</tspan>
+<tspan x="58" y="605.64">Federal: 40% above projected exclusion + frozen DSUE</tspan>
+<tspan x="58" y="634.24">MA: table/credit; NY: exclusion + 105% cliff; PA: 4.5%</tspan>
+<tspan x="58" y="662.8399999999999">PA also adds current death-year gifts above $3k per child</tspan>
+<tspan x="58" y="691.4399999999999">Fund estate tax from C + P; reject a liquidity shortfall</tspan>
+<tspan x="58" y="720.04">P liquidated; remaining C gets full step-up (B = C)</tspan>
+<tspan x="58" y="748.64">IRD pool = max(0, federal estate tax − tax without T)</tspan>
+<tspan x="58" y="777.24">Heir deduction = remaining pool × wₖ / grown T</tspan>
+</text>
+<rect id="tax" x="820" y="495" width="740" height="320" rx="12" fill="#edf4fc" stroke="#47719a" stroke-width="2"/>
+<text x="838" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="838" y="530.86">Tax dependencies • income, gains and Medicare</tspan>
+</text>
+<text x="838" y="559" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="normal" fill="#25445b">
+<tspan x="838" y="577.04">Federal ordinary brackets + 0/15/20% stacked gains</tspan>
+<tspan x="838" y="605.64">Senior deductions; NY recapture/pension exclusions</tspan>
+<tspan x="838" y="634.24">MA flat + surtax; PA eligible owner IRA income exempt</tspan>
+<tspan x="838" y="662.8399999999999">IRMAA: step tiers; 2-year MAGI/status history; age ≥ 65</tspan>
+<tspan x="838" y="691.4399999999999">Heirs pay 2 × [tax(base + inherited income/gains) − tax(base)]</tspan>
+<tspan x="838" y="720.04">§691(c): itemized alternative, with modeled §68 limit</tspan>
+<tspan x="838" y="748.64">Only sale gains taxed; appreciation-only portfolio assumed</tspan>
+<tspan x="838" y="777.24">SS taxation and NIIT excluded; future indexing is projected</tspan>
+</text>
+<polyline points="390,275 430,275" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="780,275 820,275" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="1170,275 1210,275" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="605,400 605,495" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<text x="620" y="436" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b7c">
+<tspan x="620" y="452.4">Final death</tspan>
+</text>
+<polyline points="780,570 800,570 800,435 995,435 995,400" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<text x="920" y="443" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b7c">
+<tspan x="920" y="459.4">Net estate</tspan>
+</text>
+<polyline points="1100,495 1100,400" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<text x="40" y="863" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" fill="#536b7c">
+<tspan x="40" y="878.58">C skips the spousal stage. Paid-gift-tax estates rejected. No traditional IRA basis step-up. Source: simulate; Taxes; ExtendedTaxes.</tspan>
+</text>
+</svg>
