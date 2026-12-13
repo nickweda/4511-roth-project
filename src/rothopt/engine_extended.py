@@ -23,6 +23,9 @@ class Policy:
     withdrawal_fractions: tuple | None = None  # 9 fractions of available inherited IRA
     roth_fractions: tuple | None = None  # 10 fractions, terminal balance always cleared
 
+    gift_fractions: tuple | None = None  # annual fractions of post-RMD IRA
+    conversion_fractions: tuple | None = None  # annual fractions of post-RMD IRA
+
     @property
     def label(self):
         if self.strategy=='hold':
@@ -81,7 +84,7 @@ def _settle(tax, year, state, status, ages, ira, cash, basis, ordinary, cash_inc
 
 def simulate(h, heirs, policy=Policy(), tax=None, nominal_return=.06,
              ira_tax_funding=False, funding_order='taxable_first',
-             taxable_realization='terminal', keep_ledger=True, hold_rmd_only=False, use_ird=True):
+             taxable_realization='terminal', keep_ledger=True, hold_rmd_only=False, use_ird=True, allow_age_gap=False):
 
     tax = tax or Taxes()
     if hold_rmd_only and (policy.strategy != 'hold' or
@@ -103,11 +106,19 @@ def simulate(h, heirs, policy=Policy(), tax=None, nominal_return=.06,
         raise ValueError('Conversion bracket must be 0/12/22/24/32%')
     if ira_tax_funding and tax.mode != 'flat':
         raise ValueError('IRA conversion withholding is a flat-tax validation control')
-    if heirs.count != 2 or heirs.age_gap != 30:
+    if heirs.count != 2 or (heirs.age_gap != 30 and not allow_age_gap):
         raise ValueError('Checkpoint requires two equal adult heirs with a 30-year age gap')
+    if allow_age_gap and (not isinstance(heirs.age_gap,int) or not 15 <= heirs.age_gap <= 45):
+        raise ValueError('Sensitivity age gap must be an integer from 15 to 45')
+    if policy.gift_fractions is not None and policy.strategy!='gift':
+        raise ValueError('Only gift strategy may supply gift fractions')
+    if policy.conversion_fractions is not None and policy.strategy!='convert':
+        raise ValueError('Only convert strategy may supply conversion fractions')
+    if policy.conversion_fractions is not None and policy.conversion_amounts is not None:
+        raise ValueError('Specify conversion amounts or fractions, not both')
     if policy.targets is not None and len(policy.targets)!=h.death_year-2026+1:
         raise ValueError('One conversion target required per owner year')
-    for name,length in (('owner_distribution_amounts',h.death_year-2026+1),('conversion_amounts',h.death_year-2026+1),('withdrawal_fractions',9),('roth_fractions',10)):
+    for name,length in (('owner_distribution_amounts',h.death_year-2026+1),('conversion_amounts',h.death_year-2026+1),('withdrawal_fractions',9),('roth_fractions',10),('gift_fractions',h.death_year-2026+1),('conversion_fractions',h.death_year-2026+1)):
         values=getattr(policy,name)
         if values is not None and (len(values)!=length or any(not math.isfinite(x) or x<0 or ('fractions' in name and x>1) for x in values)):
             raise ValueError(f'Invalid {name} schedule')
@@ -171,7 +182,9 @@ def simulate(h, heirs, policy=Policy(), tax=None, nominal_return=.06,
             elective=min(sum(T),policy.owner_distribution_amounts[year-2026]*f) if policy.owner_distribution_amounts else 0.
             withdrawal=required+elective
             target=policy.targets[year-2026] if policy.targets is not None else policy.bracket
-            if policy.strategy=='convert' and policy.conversion_amounts is not None:
+            if policy.strategy=='convert' and policy.conversion_fractions is not None:
+                conversion=sum(T)*policy.conversion_fractions[year-2026]
+            elif policy.strategy=='convert' and policy.conversion_amounts is not None:
                 conversion=min(sum(T),policy.conversion_amounts[year-2026]*f)
             elif policy.strategy=='convert' and target:
                 idx=FEDERAL['rates'].index(target)
@@ -192,7 +205,8 @@ def simulate(h, heirs, policy=Policy(), tax=None, nominal_return=.06,
                 elif ceiling_error(sum(T))<=0: conversion=sum(T)
                 else: conversion=brentq(ceiling_error,0.,sum(T),xtol=1e-7)
             if policy.strategy=='gift':
-                gift=min(sum(T),sum(T)*policy.fraction)
+                gift_fraction=policy.gift_fractions[year-2026] if policy.gift_fractions is not None else policy.fraction
+                gift=min(sum(T),sum(T)*gift_fraction)
                 if policy.capped: gift=min(gift,19000*f*heirs.count*len(alive))
                 withdrawal+=gift
                 for j in alive:
