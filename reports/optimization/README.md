@@ -2,7 +2,7 @@
 
 Branch: `research/optimization`, based on `review/household-a-rmd-only` at `47a5e1fdfc36ab3f320cd889a9d4ee5e1747a095`.
 
-Start with [English report](Optimization_Report.html), [winner summary](winner_summary.csv), [factor scenarios](factor_scenarios.csv), and [verification](verification.json). Snapshot time and in-progress statuses are explicit in verification.json. This snapshot is frozen; ongoing local annealing is not represented as completed.
+Start with [English report](Optimization_Report.html), [winner summary](winner_summary.csv), [factor scenarios](factor_scenarios.csv), and [verification](verification.json). Snapshot time and in-progress statuses are explicit in verification.json. This snapshot is frozen. Stage statuses in verification.json distinguish the completed annealing campaign from any continuing annual search.
 
 ## Reproduce
 
