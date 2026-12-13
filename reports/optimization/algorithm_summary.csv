@@ -1,0 +1,9 @@
+phase,method,runs,improving_runs,evaluations,seconds
+annealing_campaign,anneal_powell,7,3,28672,52.404384124994976
+annealing_campaign,dual_annealing,21,1,86016,144.2025607929827
+annual_search,dual_annealing,3000,0,12288000,14543.822133784211
+annual_search,full_annual_pattern,3000,185,12288000,16536.276967579266
+annual_search,powell,3000,254,2584300,3579.943628359353
+block_search,coordinate_pattern,576,105,1179648,1553.0806190111616
+block_search,differential_evolution,576,27,1179648,1548.83964049918
+block_search,sobol_local,576,15,1179648,1443.8835064151936
