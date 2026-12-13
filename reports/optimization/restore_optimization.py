@@ -4,7 +4,7 @@ Usage: python reports/optimization/restore_optimization.py --destination . --ove
 """
 from pathlib import Path
 import argparse,base64,hashlib,io,zipfile
-SHA256 = 'b6e6bd2b90a9de7deb7c8c5fb67bd203a035f768cdab498c87dfe0eeea2ec838'
+SHA256 = 'd8f14cedf23a98cbe0d3e9a4ae7d5fafcc7676fb905a6b04e1c2f1d8864fef11'
 PARTS = ['optimization_bundle.part01.b64', 'optimization_bundle.part02.b64', 'optimization_bundle.part03.b64', 'optimization_bundle.part04.b64']
 DATA = "".join(Path(__file__).with_name(name).read_text() for name in PARTS)
 def restore(destination,overwrite=False):
