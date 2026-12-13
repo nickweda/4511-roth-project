@@ -1,5 +1,13 @@
 # Roth strategy model — optimization research
 
+## Current findings and fast screening (December 13 update)
+
+Start with [current findings](reports/optimization/Current_Findings.md), the [updated English report](reports/optimization/Optimization_Report.html), and [controlled algorithm comparison](reports/optimization/controlled_algorithm_comparison.csv). The new comparison uses five methods under identical controls and reports **mean** wealth gaps, improvements over the initial rule-search winner, and measured runtime.
+
+Use `scripts/fast_client_screen.py` for quick rule-seeded, cached screening, `scripts/compare_search_methods.py` for the five-method comparison, and `scripts/benchmark_search_acceleration.py` for both acceleration pilots. Reproduction commands and checksum-verified raw results are in [the report-folder README](reports/optimization/README.md). The existing model support restrictions still apply.
+
+Redundant embedded source copies and an obsolete patch in the historical Household A report have been removed. Canonical source files, regression tests, historical results and the original frozen research bundle remain available. The former separate warm-start/cache pilot wrappers were consolidated into one maintained command.
+
 ## Optimization research (December 13, 2026)
 
 This branch, `research/optimization`, extends the checkpoint 2 review. Start with the [optimization report and snapshot package](reports/optimization/README.md), [winner comparison](reports/optimization/winner_summary.csv), and [factor study](reports/optimization/factor_scenarios.csv). Source scripts and annual policy controls are saved at their normal paths; the complete frozen results and provenance are in a checksum-verified restore bundle.
