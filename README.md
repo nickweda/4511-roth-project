@@ -1,4 +1,10 @@
-# Roth strategy model — Household A checkpoint
+# Roth strategy model — optimization research
+
+## Optimization research (December 13, 2026)
+
+This branch, `research/optimization`, extends the checkpoint 2 review. Start with the [optimization report and snapshot package](reports/optimization/README.md), [winner comparison](reports/optimization/winner_summary.csv), and [factor study](reports/optimization/factor_scenarios.csv). Source scripts and annual policy controls are saved at their normal paths; the complete frozen results and provenance are in a checksum-verified restore bundle.
+
+The snapshot replays all 36 saved policies and passes 147 tests. Conversions lead in A/C/D and gifting in B for the base cases; asset-size changes cause pathway switches in B-H2/H3 within the tested range. These are best-found feasible schedules, not full-model global optima. LP certificates apply only to simplified surrogate models. Later annealing runs remain in progress and are not represented as complete. Earlier checkpoint reports below are historical comparisons.
 
 ## Checkpoint 2 extension (December 8, 2026)
 
