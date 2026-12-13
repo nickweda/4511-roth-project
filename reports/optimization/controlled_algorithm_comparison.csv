@@ -1,0 +1,6 @@
+Method,Mean seconds/client,Mean wealth gap (%),Cases improved /12,Path matches /12
+Coordinate search,9.76,0.69,12,12
+Differential evolution,9.51,1.18,3,12
+Dual annealing,8.68,1.2,0,12
+Powell,4.28,1.16,3,12
+Sobol,8.93,1.2,0,12
