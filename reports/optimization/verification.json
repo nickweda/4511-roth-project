@@ -1,19 +1,19 @@
 {
-  "snapshot_time": "2026-12-13T13:09:48.119206-05:00",
+  "snapshot_time": "2026-12-13T14:28:00.908156-05:00",
   "workbook_sha256": "97fee645bbd89ce6bb7ea25144d5e7f25a48758469c701443b5183017c85eead",
   "source_updated": [
     "2026-12-13T08:26:44.667716+00:00",
-    "2026-12-13T13:09:45.366250-05:00",
-    "2026-12-13T13:09:38.737685-05:00"
+    "2026-12-13T14:27:57.690994-05:00",
+    "2026-12-13T14:12:06.770049-05:00"
   ],
   "source_status": [
     "completed",
     "running",
-    "running"
+    "completed"
   ],
   "verified_ledgers": 36,
   "max_accounting_error": 2.9802322387695312e-08,
   "tests": "147 tests passed before this snapshot; see tests.xml",
   "scope": "Full simulation best-found results; LP certificates apply to a different simplified model only",
-  "ongoing_annealing": true
+  "ongoing_annealing": false
 }
