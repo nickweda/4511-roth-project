@@ -8,7 +8,7 @@ English report responding to James's November 24 Hold-baseline direction.
 - annual_ledgers/: twelve annual ledgers (A/H1-H3, four policies each).
 - validation/: 116-test record and 15 employer checks plus independent replay evidence.
 - assumptions.md: scope and modeling conventions.
-- code_changes/: modified code snapshots, patch and reproduction instructions.
+- Canonical source: `scripts/review_household_a.py`, `src/rothopt/engine_v2.py`, and `tests/test_hold_rmd_only.py`. Redundant embedded code copies and the obsolete patch were removed in the December 13 cleanup. Historical snapshots remain recoverable in Git history.
 
 This is saved-policy replay, not new optimization or tax-law certification. Main executable files are also changed at their original repository paths.
 
