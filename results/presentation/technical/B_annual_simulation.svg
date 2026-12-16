@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#536b7c"/></marker></defs>
+<rect width="1600" height="900" fill="white"/>
+<text x="40" y="28" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" font-weight="bold" fill="#153654">
+<tspan x="40" y="59.16">B  |  Annual simulation: actual execution order</tspan>
+</text>
+<text x="40" y="89" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="normal" fill="#536b7c">
+<tspan x="40" y="107.86">One policy evaluation spans 2026 through final death + 10; all flows and deaths occur at year end</tspan>
+</text>
+<rect id="open" x="40" y="145" width="1520" height="140" rx="12" fill="#f3f5f8" stroke="#93a5b5" stroke-width="2"/>
+<text x="58" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="bold" fill="#153654">
+<tspan x="58" y="182.5">1  Snapshot opening state → grow assets → branch by year</tspan>
+</text>
+<text x="58" y="209" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="normal" fill="#25445b">
+<tspan x="58" y="228.68">Save opening Tᵢ, R, C, P, G. Grow Tᵢ, R, C, G by 1.06; P by 1.025; B and GB do not grow.</tspan>
+<tspan x="58" y="259.88">Owner branch if t ≤ d (including death year); otherwise heir year k = t − d ∈ {1,…,10}.</tspan>
+</text>
+<rect id="owner" x="40" y="320" width="720" height="305" rx="12" fill="#edf4fc" stroke="#47719a" stroke-width="2"/>
+<text x="58" y="337" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="58" y="355.86">2A  Owner / survivor branch</tspan>
+</text>
+<text x="58" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="normal" fill="#25445b">
+<tspan x="58" y="402.04">Alive set → status, SS, Sₜ = S₀fₜ, lagged IRMAA</tspan>
+<tspan x="58" y="430.64000000000004">RMDᵢ = opening Tᵢ / Uniform(ageᵢ); deduct first</tspan>
+<tspan x="58" y="459.24">Generate cₜ or gₜ; allocate IRA removals pro rata</tspan>
+<tspan x="58" y="487.84000000000003">_settle: solve taxable-sale / extra-IRA tax loops</tspan>
+<tspan x="58" y="516.44">Tₜ = 1.06Tₜ₋₁ − RMD − cₜ − gₜ − eₜ</tspan>
+<tspan x="58" y="545.04">Rₜ = 1.06Rₜ₋₁ + cₜ − Roth funding draw</tspan>
+<tspan x="58" y="573.64">C ← C⁺ − s + z; B ← B − s(1−α) + z</tspan>
+<tspan x="58" y="602.24">G ← G⁺ + gₜ; GB ← GB + gₜ</tspan>
+</text>
+<rect id="heir" x="840" y="320" width="720" height="305" rx="12" fill="#edf4fc" stroke="#47719a" stroke-width="2"/>
+<text x="858" y="337" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="858" y="355.86">2B  Heir branch • ten-year window</tspan>
+</text>
+<text x="858" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="normal" fill="#25445b">
+<tspan x="858" y="402.04">Move grown C to G once in year 1; transfer B to GB</tspan>
+<tspan x="858" y="430.64000000000004">Compute inherited minimum mₖ on opening T</tspan>
+<tspan x="858" y="459.24">Choose wₖ; k = 10 forces w₁₀ = grown T</tspan>
+<tspan x="858" y="487.84000000000003">Roth draw vₖ = 0 for k &lt; 10; v₁₀ = grown R</tspan>
+<tspan x="858" y="516.44">Compute IRMAA → IRD deduction → incremental tax</tspan>
+<tspan x="858" y="545.04">Sell G if funding shortfall; sell all G at k = 10</tspan>
+<tspan x="858" y="573.64">Tₜ = 1.06Tₜ₋₁ − wₖ; Rₜ = 1.06Rₜ₋₁ − vₖ</tspan>
+<tspan x="858" y="602.24">G ← G − s + z; GB ← GB − s(1−α) + z</tspan>
+</text>
+<rect id="death" x="40" y="675" width="720" height="165" rx="12" fill="#edf4fc" stroke="#47719a" stroke-width="2"/>
+<text x="58" y="692" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="58" y="710.86">3A  After settlement: apply death-year events</tspan>
+</text>
+<text x="58" y="739" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="normal" fill="#25445b">
+<tspan x="58" y="757.86">First death: rollover; half taxable gain step-up</tspan>
+<tspan x="58" y="787.76">Final death: estate tax → IRD pool → liquidity check</tspan>
+<tspan x="58" y="817.66">Then C ← C + P − estate tax; P = 0; B = C</tspan>
+</text>
+<rect id="ledger" x="840" y="675" width="720" height="165" rx="12" fill="#f3f5f8" stroke="#93a5b5" stroke-width="2"/>
+<text x="858" y="692" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#153654">
+<tspan x="858" y="710.86">4  Reconcile → append ledger → next year</tspan>
+</text>
+<text x="858" y="739" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="normal" fill="#25445b">
+<tspan x="858" y="757.86">Check family conservation and nonnegative states</tspan>
+<tspan x="858" y="787.76">Record balances, basis, flows, taxes and transfers</tspan>
+<tspan x="858" y="817.66">Advance year; at H verify inherited T = R = 0</tspan>
+</text>
+<polyline points="400,285 400,320" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<text x="420" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b7c">
+<tspan x="420" y="305.4">t ≤ d</tspan>
+</text>
+<polyline points="1200,285 1200,320" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<text x="1220" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b7c">
+<tspan x="1220" y="305.4">t &gt; d</tspan>
+</text>
+<polyline points="400,625 400,675" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="1200,625 1200,675" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="760,750 840,750" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<polyline points="1560,750 1580,750 1580,125 800,125 800,145" fill="none" stroke="#536b7c" stroke-width="2" marker-end="url(#arr)"/>
+<text x="40" y="863" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" fill="#536b7c">
+<tspan x="40" y="878.58">Source: engine_extended.simulate / _settle. Taxes and funding are solved together; no later independent “tax payment” pass.</tspan>
+</text>
+</svg>

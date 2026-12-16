@@ -1,0 +1,24 @@
+---
+config:
+  theme: base
+  themeVariables:
+    background: "#ffffff"
+    primaryTextColor: "#153654"
+    fontFamily: Arial
+---
+flowchart LR
+    original["Original owner(s)<br/>MFJ; Single after first death<br/>Household C starts Single<br/>RMD → policy → funding<br/>IRA ordinary income taxable<br/>Convert: T → R<br/>Gift: T → taxed cash → G"]:::blue
+    survivor["Spouse • if applicable<br/>Death-year MFJ; then Single<br/>Roll decedent T to survivor T<br/>B ← B + (C − B)/2<br/>Freeze federal DSUE<br/>Keep larger SS benefit"]:::blue
+    heirs["Heirs • years 1–10<br/>Two equal heirs; fixed status<br/>T: post-RBD annual minima<br/>Even or RMD/lump schedule<br/>Roth: all out in year 10<br/>G/GB: taxable assets + gifts"]:::blue
+    terminal["Terminal • d + 10<br/>T and R fully distributed<br/>All G sold; gains realized<br/>Income tax + IRMAA settled<br/>J = G_H / 1.025^(H−2025)<br/>Combined heirs; same date<br/>within each case"]:::gray
+    estate["At final death • estate funding and §691(c)<br/>Estate E = T + R + C + P; taxable gifts added to federal base<br/>Federal: 40% above projected exclusion + frozen DSUE<br/>MA: table/credit; NY: exclusion + 105% cliff; PA: 4.5%<br/>PA also adds current death-year gifts above $3k per child<br/>Fund estate tax from C + P; reject a liquidity shortfall<br/>P liquidated; remaining C gets full step-up (B = C)<br/>IRD pool = max(0, federal estate tax − tax without T)<br/>Heir deduction = remaining pool × wₖ / grown T"]:::blue
+    tax["Tax dependencies • income, gains and Medicare<br/>Federal ordinary brackets + 0/15/20% stacked gains<br/>Senior deductions; NY recapture/pension exclusions<br/>MA flat + surtax; PA eligible owner IRA income exempt<br/>IRMAA: step tiers; 2-year MAGI/status history; age ≥ 65<br/>Heirs pay 2 × [tax(base + inherited income/gains) − tax(base)]<br/>§691(c): itemized alternative, with modeled §68 limit<br/>Only sale gains taxed; appreciation-only portfolio assumed<br/>SS taxation and NIIT excluded; future indexing is projected"]:::blue
+    original --> survivor
+    survivor --> heirs
+    heirs --> terminal
+    survivor -->|"Final death"| estate
+    estate -->|"Net estate"| heirs
+    tax --> heirs
+    classDef gray fill:#f3f5f8,stroke:#93a5b5,color:#153654,stroke-width:2px;
+    classDef blue fill:#edf4fc,stroke:#47719a,color:#153654,stroke-width:2px;
+    classDef teal fill:#e9f5f2,stroke:#278078,color:#153654,stroke-width:2px;

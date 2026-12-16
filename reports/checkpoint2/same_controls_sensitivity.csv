@@ -1,0 +1,109 @@
+scenario,case,strategy,wealth_2026,status
+baseline,A-H1,hold,5821507.6846655505,feasible
+baseline,A-H1,convert,6367721.439396505,feasible
+baseline,A-H1,gift,6189844.896649971,feasible
+baseline,A-H2,hold,5494985.741411122,feasible
+baseline,A-H2,convert,6323574.366276973,feasible
+baseline,A-H2,gift,5732646.591437755,feasible
+baseline,A-H3,hold,5152720.71231036,feasible
+baseline,A-H3,convert,6297721.706689696,feasible
+baseline,A-H3,gift,5516165.292343886,feasible
+baseline,B-H1,hold,44017203.59272178,feasible
+baseline,B-H1,convert,44708896.50844436,feasible
+baseline,B-H1,gift,47508876.7490253,feasible
+baseline,B-H2,hold,41530069.06320911,feasible
+baseline,B-H2,convert,43158058.42661524,feasible
+baseline,B-H2,gift,44431567.09286016,feasible
+baseline,B-H3,hold,41039035.46929084,feasible
+baseline,B-H3,convert,43084449.207103044,feasible
+baseline,B-H3,gift,44355315.52409176,feasible
+baseline,C-H1,hold,7006600.153281272,feasible
+baseline,C-H1,convert,7105108.819717469,feasible
+baseline,C-H1,gift,7006111.284407317,feasible
+baseline,C-H2,hold,6626439.771325824,feasible
+baseline,C-H2,convert,6963791.050722885,feasible
+baseline,C-H2,gift,6634989.582529039,feasible
+baseline,C-H3,hold,6164728.959605924,feasible
+baseline,C-H3,convert,6902999.727034227,feasible
+baseline,C-H3,gift,6215049.6156252995,feasible
+baseline,D-H1,hold,4129580.2750233356,feasible
+baseline,D-H1,convert,4326668.752422407,feasible
+baseline,D-H1,gift,4127765.550152945,feasible
+baseline,D-H2,hold,3921579.408471338,feasible
+baseline,D-H2,convert,4282307.016359724,feasible
+baseline,D-H2,gift,3923626.479274471,feasible
+baseline,D-H3,hold,3755573.347935444,feasible
+baseline,D-H3,convert,4257103.191634511,feasible
+baseline,D-H3,gift,3784023.6885966356,feasible
+state estate amounts held at 2026 levels,A-H1,hold,5553093.875857465,feasible
+state estate amounts held at 2026 levels,A-H1,convert,6114862.3148446875,feasible
+state estate amounts held at 2026 levels,A-H1,gift,6050336.60841167,feasible
+state estate amounts held at 2026 levels,A-H2,hold,5235478.035279235,feasible
+state estate amounts held at 2026 levels,A-H2,convert,6081323.804760066,feasible
+state estate amounts held at 2026 levels,A-H2,gift,5534175.383760581,feasible
+state estate amounts held at 2026 levels,A-H3,hold,4893213.006178472,feasible
+state estate amounts held at 2026 levels,A-H3,convert,6061512.204587379,feasible
+state estate amounts held at 2026 levels,A-H3,gift,5438627.0445873635,feasible
+state estate amounts held at 2026 levels,B-H1,hold,43810086.956498526,feasible
+state estate amounts held at 2026 levels,B-H1,convert,44501681.35292384,feasible
+state estate amounts held at 2026 levels,B-H1,gift,47301647.42818654,feasible
+state estate amounts held at 2026 levels,B-H2,hold,41333285.856471956,feasible
+state estate amounts held at 2026 levels,B-H2,convert,42961201.11083757,feasible
+state estate amounts held at 2026 levels,B-H2,gift,44234676.82355001,feasible
+state estate amounts held at 2026 levels,B-H3,hold,40842252.2625537,feasible
+state estate amounts held at 2026 levels,B-H3,convert,42887591.89132538,feasible
+state estate amounts held at 2026 levels,B-H3,gift,44158425.2547816,feasible
+state estate amounts held at 2026 levels,C-H1,hold,7006600.153281272,feasible
+state estate amounts held at 2026 levels,C-H1,convert,7105108.819717469,feasible
+state estate amounts held at 2026 levels,C-H1,gift,7006111.284407317,feasible
+state estate amounts held at 2026 levels,C-H2,hold,6626439.771325824,feasible
+state estate amounts held at 2026 levels,C-H2,convert,6963791.050722885,feasible
+state estate amounts held at 2026 levels,C-H2,gift,6634989.582529039,feasible
+state estate amounts held at 2026 levels,C-H3,hold,6164728.959605924,feasible
+state estate amounts held at 2026 levels,C-H3,convert,6902999.727034227,feasible
+state estate amounts held at 2026 levels,C-H3,gift,6215049.6156252995,feasible
+state estate amounts held at 2026 levels,D-H1,hold,4129580.2750233356,feasible
+state estate amounts held at 2026 levels,D-H1,convert,4326668.752422407,feasible
+state estate amounts held at 2026 levels,D-H1,gift,4127765.550152945,feasible
+state estate amounts held at 2026 levels,D-H2,hold,3921579.408471338,feasible
+state estate amounts held at 2026 levels,D-H2,convert,4282307.016359724,feasible
+state estate amounts held at 2026 levels,D-H2,gift,3923626.479274471,feasible
+state estate amounts held at 2026 levels,D-H3,hold,3755573.347935444,feasible
+state estate amounts held at 2026 levels,D-H3,convert,4257103.191634511,feasible
+state estate amounts held at 2026 levels,D-H3,gift,3784023.6885966356,feasible
+no 691(c) deduction,A-H1,hold,5821507.6846655505,feasible
+no 691(c) deduction,A-H1,convert,6367721.439396505,feasible
+no 691(c) deduction,A-H1,gift,6189844.896649971,feasible
+no 691(c) deduction,A-H2,hold,5494985.741411122,feasible
+no 691(c) deduction,A-H2,convert,6323574.366276973,feasible
+no 691(c) deduction,A-H2,gift,5732646.591437755,feasible
+no 691(c) deduction,A-H3,hold,5152720.71231036,feasible
+no 691(c) deduction,A-H3,convert,6297721.706689696,feasible
+no 691(c) deduction,A-H3,gift,5516165.292343886,feasible
+no 691(c) deduction,B-H1,hold,43670563.000587106,feasible
+no 691(c) deduction,B-H1,convert,44708896.50844436,feasible
+no 691(c) deduction,B-H1,gift,47508876.7490253,feasible
+no 691(c) deduction,B-H2,hold,41336618.386381574,feasible
+no 691(c) deduction,B-H2,convert,43158058.42661524,feasible
+no 691(c) deduction,B-H2,gift,44431567.09286016,feasible
+no 691(c) deduction,B-H3,hold,40815896.073175974,feasible
+no 691(c) deduction,B-H3,convert,43084449.207103044,feasible
+no 691(c) deduction,B-H3,gift,44355315.52409176,feasible
+no 691(c) deduction,C-H1,hold,7006600.153281272,feasible
+no 691(c) deduction,C-H1,convert,7105108.819717469,feasible
+no 691(c) deduction,C-H1,gift,7006111.284407317,feasible
+no 691(c) deduction,C-H2,hold,6626439.771325824,feasible
+no 691(c) deduction,C-H2,convert,6963791.050722885,feasible
+no 691(c) deduction,C-H2,gift,6634989.582529039,feasible
+no 691(c) deduction,C-H3,hold,6164728.959605924,feasible
+no 691(c) deduction,C-H3,convert,6902999.727034227,feasible
+no 691(c) deduction,C-H3,gift,6215049.6156252995,feasible
+no 691(c) deduction,D-H1,hold,4129580.2750233356,feasible
+no 691(c) deduction,D-H1,convert,4326668.752422407,feasible
+no 691(c) deduction,D-H1,gift,4127765.550152945,feasible
+no 691(c) deduction,D-H2,hold,3921579.408471338,feasible
+no 691(c) deduction,D-H2,convert,4282307.016359724,feasible
+no 691(c) deduction,D-H2,gift,3923626.479274471,feasible
+no 691(c) deduction,D-H3,hold,3755573.347935444,feasible
+no 691(c) deduction,D-H3,convert,4257103.191634511,feasible
+no 691(c) deduction,D-H3,gift,3784023.6885966356,feasible

@@ -1,0 +1,37 @@
+scenario,case,winner,feasible_pathways,margin_dollars
+baseline,A-H1,convert,3,177876.54274653457
+baseline,A-H2,convert,3,590927.7748392178
+baseline,A-H3,convert,3,781556.4143458102
+baseline,B-H1,gift,3,2799980.2405809388
+baseline,B-H2,gift,3,1273508.666244924
+baseline,B-H3,gift,3,1270866.316988714
+baseline,C-H1,convert,3,98508.6664361963
+baseline,C-H2,convert,3,328801.4681938458
+baseline,C-H3,convert,3,687950.1114089275
+baseline,D-H1,convert,3,197088.47739907168
+baseline,D-H2,convert,3,358680.5370852533
+baseline,D-H3,convert,3,473079.50303787505
+no 691(c) deduction,A-H1,convert,3,177876.54274653457
+no 691(c) deduction,A-H2,convert,3,590927.7748392178
+no 691(c) deduction,A-H3,convert,3,781556.4143458102
+no 691(c) deduction,B-H1,gift,3,2799980.2405809388
+no 691(c) deduction,B-H2,gift,3,1273508.666244924
+no 691(c) deduction,B-H3,gift,3,1270866.316988714
+no 691(c) deduction,C-H1,convert,3,98508.6664361963
+no 691(c) deduction,C-H2,convert,3,328801.4681938458
+no 691(c) deduction,C-H3,convert,3,687950.1114089275
+no 691(c) deduction,D-H1,convert,3,197088.47739907168
+no 691(c) deduction,D-H2,convert,3,358680.5370852533
+no 691(c) deduction,D-H3,convert,3,473079.50303787505
+state estate amounts held at 2026 levels,A-H1,convert,3,64525.70643301774
+state estate amounts held at 2026 levels,A-H2,convert,3,547148.4209994851
+state estate amounts held at 2026 levels,A-H3,convert,3,622885.160000015
+state estate amounts held at 2026 levels,B-H1,gift,3,2799966.075262703
+state estate amounts held at 2026 levels,B-H2,gift,3,1273475.712712437
+state estate amounts held at 2026 levels,B-H3,gift,3,1270833.3634562194
+state estate amounts held at 2026 levels,C-H1,convert,3,98508.6664361963
+state estate amounts held at 2026 levels,C-H2,convert,3,328801.4681938458
+state estate amounts held at 2026 levels,C-H3,convert,3,687950.1114089275
+state estate amounts held at 2026 levels,D-H1,convert,3,197088.47739907168
+state estate amounts held at 2026 levels,D-H2,convert,3,358680.5370852533
+state estate amounts held at 2026 levels,D-H3,convert,3,473079.50303787505

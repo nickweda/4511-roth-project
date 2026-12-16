@@ -1,0 +1,18 @@
+Checkpoint 2 targeted tax review — December 8, 2026
+
+Completed: 621 selected formula checks, maximum error < $0.000001; 141 automated tests including a deliberately corrupted PA tax ledger detected by the new review.
+Scope: saved-ledger tax channel reconstruction, not a full independent tax audit or professional certification.
+B: independently reconstruct MA estate tax, federal estate tax including cumulative taxable gifts and frozen DSUE, and annual allocation/exhaustion of the federal 691(c) deduction pool. Income-tax savings from this deduction are not independently replayed.
+C: independently reconstruct PA owner gains tax (eligible retirement excluded), 4.5% descendant inheritance tax, and death-year gift addback under end-year timing.
+D: independently reconstruct NY owner income tax for MFJ and survivor Single, including per-person pension exclusion. The supplied D estates are below the projected estate exclusion; annual base-case review does not exercise the estate cliff. Existing unit examples test that cliff separately.
+All cases: verify saved final wealth against the annual ledger and common real-dollar convention.
+
+Primary sources re-opened in this review:
+IRS Publication 559, Estate Tax Deduction (itemization; estate tax with vs without IRD; recipient allocation): https://www.irs.gov/publications/p559
+PA inheritance tax (adult direct descendants 4.5%): https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/inheritance-tax
+PA retirement income eligibility: https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/gross-compensation
+NY 2026 income tax schedules: https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf
+NY 2026 estate instructions: https://www.tax.ny.gov/forms/current-forms/et/et706i.htm
+See extension_assumptions.md for further sources and projection assumptions.
+
+Open: full independent federal/heir income-tax and IRMAA replay for B-D; professional review of IRD allocation/itemization and state tax eligibility; wider conversion/heir withdrawal search. State indexing is a model projection. No unsupported gift-tax-paid estate is accepted.

@@ -1,0 +1,14 @@
+Subject: Checkpoint 2 — twelve-case results and validation update
+
+Hi James,
+
+We have completed a deterministic baseline for all 12 household–heir cases, comparing RMD-only Hold, Roth conversions, and IRA-funded lifetime gifts. The attached summary reports the winning tested pathway and its dollar and percentage margin over the runner-up, in January 1, 2026 dollars at the end of the ten-year inherited withdrawal window.
+
+Conversions lead in A, C, and D; gifting leads in B. Margins over the runner-up range from about 1.4% to 14.2%. These are the best schedules found in a common finite search, not proven global optima. The smaller conversion advantage in C-H1 supports treating Hold as competitive. D-H1 and D-H2 show larger conversion advantages than the workbook hypotheses, so we would like to review those cases with you rather than treat the hypotheses as answers.
+
+The suite passes 141 automated tests. We also added 621 selected independent formula checks covering the new state-tax channels, terminal estate taxes, and allocation of B's federal estate-tax-on-IRD deduction. We replayed all 36 saved pathways with state amounts held fixed and with the IRD deduction disabled; these are same-controls sensitivities, not new optimizations. Full independent tax replay and professional tax review remain outstanding.
+
+Could we use checkpoint 2 to review the state-indexing projection, B's IRD treatment, and the D results? The assumptions log and detailed ledgers are included.
+
+Best,
+Chu and Nick

@@ -1,0 +1,24 @@
+---
+config:
+  theme: base
+  themeVariables:
+    background: "#ffffff"
+    primaryTextColor: "#153654"
+    fontFamily: Arial
+---
+flowchart LR
+    grid["1  Generate 46 initial policies<br/>For pattern in {even, rmd_lump}:<br/>  Hold: 1<br/>  Convert: b ∈ {12,22,24,32}% → 4<br/>  Gift: 2 cap flags × 9 fractions → 18<br/>Total = 2 × (1 + 4 + 18) = 46<br/>q ∈ {.0025,.005,.01,.025,.05,.1,.2,.5,1}"]:::teal
+    eval["2  Evaluate through simulation<br/>Hold sets hold_rmd_only = True<br/>Each call builds a full annual ledger<br/>FundingError / NotImplementedError:<br/>  log rejected policy; return None<br/>Feasible result: append to candidates<br/>Other errors propagate; no silent repair"]:::blue
+    best["3  Rank within each strategy<br/>best[s] = max(feasible candidates of s,<br/>                       key = Result.real)<br/>s ∈ {hold, convert, gift}<br/>current ← best[convert]<br/>targets ← [current.bracket] × N<br/>N = d − 2026 + 1 owner years"]:::teal
+    export["6  Compare, export, next case<br/>best[convert] ← current<br/>Winner = max wealth among 3 leaders<br/>$ gain = J(strategy) − J(hold)<br/>% gain = 100 × (J(strategy)/J(hold) − 1)<br/>Save policies + 36 ledgers across 12 cases<br/>B: 9 extra saved-policy no-IRD replays"]:::gray
+    accept["5  Accept strict improvements<br/>If feasible and trial.real > current.real<br/>                                      + $0.01:<br/>  current ← trial; targets ← trial targets<br/>Else retain incumbent unchanged<br/>Continue b, then advance owner year i<br/>No second sweep; no global certificate"]:::teal
+    sweep["4  Annual conversion sweep<br/>For i = 0,…,N−1:<br/>  For b in {0,12,22,24,32}%:<br/>    skip if b == targets[i]<br/>    trial ← targets; trial[i] ← b<br/>    evaluate(replace(current.policy,<br/>                              targets = trial))"]:::teal
+    grid --> eval
+    eval --> best
+    best --> sweep
+    sweep --> accept
+    accept --> export
+    accept -->|"Next b / i"| sweep
+    classDef gray fill:#f3f5f8,stroke:#93a5b5,color:#153654,stroke-width:2px;
+    classDef blue fill:#edf4fc,stroke:#47719a,color:#153654,stroke-width:2px;
+    classDef teal fill:#e9f5f2,stroke:#278078,color:#153654,stroke-width:2px;

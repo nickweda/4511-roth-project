@@ -1,0 +1,25 @@
+---
+config:
+  theme: base
+  themeVariables:
+    background: "#ffffff"
+    primaryTextColor: "#153654"
+    fontFamily: Arial
+---
+flowchart LR
+    inputs["Parameters θ<br/>Tᵢ, R, C, B, P: balances and basis<br/>SS benefits, heir income, spending S₀<br/>Birth years; fixed death ages; states<br/>r = 6%; π = 2.5%; fₜ = 1.025^(t−2026)<br/>Income, gift and estate tax parameters<br/>Person / Household / Heirs / Scope"]:::gray
+    controls["Policy controls p<br/>Convert: bracket target bₜ → amount cₜ<br/>Gift: fraction q + cap flag → gift gₜ<br/>Heirs: even or RMD-then-lump pattern<br/>Annual bₜ refined; q fixed across years<br/>Funding order fixed: taxable → IRA → Roth<br/>No free annual heir-withdrawal search"]:::teal
+    sim["State trajectory • simulate(θ, p)<br/>xₜ = (Tᵢ, R, C, B, P, G, GB)ₜ<br/>Also: gifts, DSUE, tax/MAGI history, IRD<br/>Filing status and phase follow death dates<br/>Growth → transactions → taxes → death<br/>xₜ = Fₜ(xₜ₋₁, p; θ)<br/>Fₜ includes scalar tax-funding roots"]:::blue
+    feasible["Simulator feasibility<br/>RMDs taken before conversions<br/>Spending + tax obligations fully funded<br/>Account/basis checks ≥ −$0.02 tolerance<br/>Hold: no extra owner IRA withdrawals<br/>Inherited T and R empty by year 10<br/>Reject unsupported estate funding/taxes"]:::blue
+    search["Best tested policy<br/>p* = argmax J(p), p ∈ tested feasible set<br/>46 initial candidates + annual bₜ sweep<br/>Search each strategy; compare 3 leaders<br/>Simulator returns Result(policy, annual,<br/>nominal, real); reject infeasible policies<br/>No LP, dynamic program or MIP here"]:::teal
+    objective["After-tax terminal objective<br/>H = final owner death year + 10<br/>J(p) = (G_H+C_H+P_H) / 1.025^(H−2025)<br/>At H: T_H = R_H = 0; C_H = P_H = 0<br/>J(p) = G_H / 1.025^(H−2025)<br/>Full taxable sale; incremental taxes paid<br/>G aggregates wealth of both equal heirs"]:::gray
+    inputs --> controls
+    controls --> sim
+    sim --> objective
+    objective --> search
+    feasible --> search
+    sim -->|"Feasibility"| feasible
+    search -->|"Next policy"| controls
+    classDef gray fill:#f3f5f8,stroke:#93a5b5,color:#153654,stroke-width:2px;
+    classDef blue fill:#edf4fc,stroke:#47719a,color:#153654,stroke-width:2px;
+    classDef teal fill:#e9f5f2,stroke:#278078,color:#153654,stroke-width:2px;
